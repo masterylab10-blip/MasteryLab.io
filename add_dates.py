@@ -38,10 +38,10 @@ if not soup.find(id='schedule'):
                         </h3>
                         <div style="height: 2px; width: 60px; background: var(--color-primary); margin: 0 auto 1.5rem;"></div>
                         <p style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 0.5rem;">
-                            Area4 Dance Center
+                            Baden, Switzerland
                         </p>
                         <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
-                            Mellingerstrasse 2, 5400 Baden
+                            Exact venue to be announced
                         </p>
                     </div>
                 </div>

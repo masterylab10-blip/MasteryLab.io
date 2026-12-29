@@ -13,7 +13,7 @@ def build(root):
     s=re.sub(r'<!-- EVENTS_GRID_START -->[\s\S]*?<!-- EVENTS_GRID_END -->','<!-- EVENTS_GRID_START -->\n<div class="season-grid">\n'+'\n'.join(cards)+'\n</div>\n<!-- EVENTS_GRID_END -->',s)
     homepage.write_text(s)
     explicit={
-      'bachata-dancers-lab':'Bachata Sensual Dancers Lab with Ale & Xidan and Aitor & Sara. 6–7 February 2027. Locations coming soon.',
+      'bachata-dancers-lab':'Bachata Sensual Dancers Lab with Ale & Xidan and Aitor & Sara. 6–7 February 2027 in Baden, Switzerland. Exact venue to be announced.',
       'man-lady-styling-lab':'Men & Lady Styling Lab with Micka, Gloria, Ramon and Angela. 26–27 June 2027. Explore Sensual, Fusion and Dominican styling.',
       'bachata-teachers-lab':'Bachata Sensual Teachers Education with Christina & Rebeca. Explore certification levels, training weekends and applications.',
       'bachata-sensual-lab':'Explore MasteryLab Bachata Sensual programs for dancers and teachers, with training and certification.',
@@ -59,7 +59,7 @@ def build(root):
       # Add clear event summary near the headline, using shared confirmed facts.
       event=next((event for event in events if event['url']==route),None)
       if event and slug.startswith('michael-mayra') and 'class="event-summary"'not in s:
-        summary=f'<div class="event-summary"><span>{html.escape(event["dateLabel"])}</span><span>Locations coming soon</span><span>{"10 hours"if"show-team"in slug else"9 hours"}</span></div>'
+        summary=f'<div class="event-summary"><span>{html.escape(event["dateLabel"])}</span><span>Baden, Switzerland (exact venue to be announced)</span><span>{"10 hours"if"show-team"in slug else"9 hours"}</span></div>'
         s=s.replace('</h1>','</h1>\n'+summary,1)
       page.write_text(s)
     sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>https://masterylab.ch'+route+'</loc></url>\n'for route in sorted(public))+'</urlset>\n'
