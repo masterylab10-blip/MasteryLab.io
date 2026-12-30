@@ -5,7 +5,25 @@ UTILITY={'profile','auth','auth-simple','auth-firebase','register','login','port
 def build(root):
     events=json.loads((root/'data/events.json').read_text())
     cards=[]
+    education_titles={
+        "Bachata Sensual Teacher Education": ("bs-lab", "/bachata-teachers-lab/#lab-start", "8 hours per Lab · Professional teaching methodology and pedagogy."),
+        "Bachata Dominican Teacher Education": ("dominican-teachers-2027", "/bachata-dominican-teacher-education/#lab-start", "Professional education in Dominican Bachata, musicality, movement and teaching methodology."),
+    }
+    rendered_education=set()
     for event in events:
+        title=event["title"]
+        if title in education_titles:
+            if title in rendered_education:
+                continue
+            rendered_education.add(title)
+            anchor,url,description=education_titles[title]
+            dates=[]
+            for session in events:
+                if session["title"]==title:
+                    dates.append(f'<a href="{html.escape(session["url"],quote=True)}">{html.escape(session["dateLabel"])}</a>')
+            e={key:html.escape(str(value),quote=True) for key,value in event.items()}
+            cards.append(f'<article class="season-card education-season-card" data-event-id="{e["id"]}" id="{anchor}"><p class="event-date">TEACHER EDUCATION · 2027</p><h3>{e["title"]}</h3><p class="artists">{e["artists"]}</p><p class="description">{html.escape(description)}</p><div class="season-teacher-dates">{"".join(dates)}</div><a class="event-link" href="{url}">EXPLORE THE PROGRAMME →</a></article>')
+            continue
         e={key:html.escape(str(value),quote=True)for key,value in event.items()}
         price = f'<p class="static-ticket-price">{e["priceLabel"]}</p>' if e.get("priceLabel") else ""
         anchor = f' id="{e["anchor"]}"' if e.get("anchor") else ""
