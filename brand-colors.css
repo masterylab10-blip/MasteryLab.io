@@ -85,3 +85,68 @@ body[data-ml-brand]#lab-start .september-ticket-grid .ticket-label{color:var(--m
 body[data-ml-brand]#lab-start .level-header-card .level-card-title:not(.ml-brand-artist-name){text-shadow:none!important}
 body[data-ml-brand]:not([data-ml-branch="teacher"]) .ml-lab-hero .ml-lab-kind,
 body[data-ml-brand]:not([data-ml-branch="teacher"]) .ml-lab-hero .ml-lab-artists{color:var(--ml-brand-red)!important}
+
+
+/* Consistent frame system: quiet graphite/white lines, interaction only in the brand accent.
+   Existing dimensions, ticket shapes, imagery and selected/disabled state are retained. */
+:root{--ml-frame-line:rgba(255,255,255,.22);--ml-control-line:rgba(255,255,255,.32)}
+body[data-ml-brand] :is(.teacher-home-card,.education-hero-card,.education-season-card,.mobile-teacher-ticket,.other-lab-card.education,.teacher-category,.teacher-artist,.hub-teacher-cta,.branch-card.education){
+ --ml-brand-accent:var(--ml-brand-violet);--ml-brand-tint:rgba(196,173,245,.12)
+}
+body[data-ml-branch="teacher"] .branch-card:not(.education){--ml-brand-accent:var(--ml-brand-red);--ml-brand-tint:rgba(214,0,28,.12)}
+body.memories-site[data-ml-brand]{--ml-brand-accent:var(--memories-accent,var(--ml-brand-red));--ml-brand-tint:var(--memories-tint,rgba(214,0,28,.12))}
+body.memories-site[data-ml-brand] .memories-event{--ml-brand-accent:var(--event-accent,var(--ml-brand-red));--ml-brand-tint:var(--event-tint,rgba(214,0,28,.12))}
+
+/* Cards and picture frames use one outline, not coloured glows. */
+body[data-ml-brand] :is(.hero-card,.other-lab-card,.teacher-home-card,.season-card,.mobile-ticket,.partner-card,.partners-card,.artist-section-wrapper,.v14-card,.v14-factbox,.journal-card,.journal-partner-card,.hub-topic,.hub-instrument-card,.hub-cta,.memories-card,.hotel-card,.outfit-product,.order-container,.order-shoe-frame,.price-badge-row,.ml-pass-promo,.path,.branch-card,.weekend,.outcome,.pending,.education-level-item,.level-header-card,.schedule-card,.teacher-details-card,.glass-card,.bio-info-card,.benefit-card,.adv-card,.september-artist,.september-date-card,.teacher-pricing-card,.pricing-col,.mm-pricing-status,.mm-register article,.september-ticket-grid article,.ticket-enquiry,.numbered-card,.feature-card,.partner-section-wrapper){
+ border-color:var(--ml-frame-line)!important;box-shadow:none!important;
+}
+body[data-ml-brand] :is(.hero-card,.other-lab-card,.teacher-home-card,.season-card,.mobile-ticket,.partner-card,.partners-card,.artist-section-wrapper,.v14-card,.v14-factbox,.journal-card,.journal-partner-card,.hub-topic,.hub-instrument-card,.hub-cta,.memories-card,.hotel-card,.outfit-product,.price-badge-row,.ml-pass-promo,.path,.branch-card,.weekend,.outcome,.pending,.education-level-item,.level-header-card,.schedule-card,.teacher-details-card,.glass-card,.bio-info-card,.benefit-card,.adv-card,.september-artist,.september-date-card,.teacher-pricing-card,.pricing-col,.mm-pricing-status,.mm-register article,.september-ticket-grid article,.ticket-enquiry,.numbered-card,.feature-card,.partner-section-wrapper):is(:hover,:focus-visible,:focus-within){
+ border-color:var(--ml-brand-accent)!important;box-shadow:none!important
+}
+/* More specific homepage layout rules must use the same frame colours. */
+body.home-page[data-ml-brand] :is(#about .hero-card[data-lab-color],#about .mobile-ticket[data-lab-color],#other-labs .other-lab-card[data-lab-color],#teacher-education .teacher-home-card[data-lab-color],#schedule-2027 .season-card[data-lab-color],#partners .partner-card){
+ border-color:var(--ml-frame-line)!important;box-shadow:none!important
+}
+body.home-page[data-ml-brand] :is(#about .hero-card[data-lab-color],#about .mobile-ticket[data-lab-color],#other-labs .other-lab-card[data-lab-color],#teacher-education .teacher-home-card[data-lab-color],#schedule-2027 .season-card[data-lab-color],#partners .partner-card):is(:hover,:focus-visible,:focus-within){
+ border-color:var(--ml-brand-accent)!important;box-shadow:none!important
+}
+body.home-page[data-ml-brand] .weekend-feature .lab-image img{border-color:var(--ml-frame-line)!important;box-shadow:none!important}
+body.home-page[data-ml-brand] .weekend-feature .lab-image a:is(:hover,:focus-visible) img{border-color:var(--ml-brand-red)!important}
+
+/* Preserve the photograph and its proportions; neutralise ornamental corner borders. */
+body[data-ml-brand] .photo-frame{
+ border-color:var(--ml-frame-line)!important;outline:1px solid var(--ml-frame-line);outline-offset:-1px;background:#101014!important;box-shadow:none!important;
+}
+body[data-ml-brand] .photo-frame:is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important;outline-color:var(--ml-brand-accent)}
+body[data-ml-brand] .photo-frame .corner{border-color:transparent!important;box-shadow:none!important}
+body[data-ml-brand] .artist-section-wrapper .image-collage img{box-shadow:0 0 0 1px var(--ml-frame-line)!important}
+body[data-ml-brand] .artist-section-wrapper .image-collage img:is(:hover,:active){box-shadow:0 0 0 1px var(--ml-brand-accent)!important}
+body[data-ml-brand] .september-artist-portrait{border-color:var(--ml-frame-line)!important}
+body[data-ml-brand] .september-artist:hover .september-artist-portrait{border-color:var(--ml-brand-accent)!important}
+
+/* Education date tiles with inline borders. */
+body[data-ml-branch="teacher"] #teacher-dates .container>div,
+body[data-ml-branch="teacher"] #teacher-dates div:has(>.static-ticket-price){
+ border-color:var(--ml-frame-line)!important;box-shadow:none!important
+}
+body[data-ml-branch="teacher"] #teacher-dates div:has(>.static-ticket-price):is(:hover,:focus-within){
+ border-color:var(--ml-brand-violet)!important
+}
+body[data-ml-branch="teacher"] :is(.level-divider,.schedule-card .pillar-border-glow){box-shadow:none!important}
+body[data-ml-branch="teacher"] .level-divider::before{box-shadow:none!important}
+
+/* Buttons, date chips, gallery controls: neutral until hover or focus.
+   Never reset selected, disabled or error states. */
+body[data-ml-brand] :is(.nav-btn-outline,.navbar .nav-links a,.btn-outline,.v14-btn,.ml-button,.lab-category-link,.teacher-programme-dates a,.hero-teacher-dates a,.mobile-teacher-dates a,.partners-link,.partners-contact,.outfit-button,.hotel-thumbnail,.btn-visit,.hotel-calendar-link,.model-thumb-btn,.memories-event,.memories-filter,.memories-lightbox-thumb,.memories-download,.memories-more button,.memories-back-to-top,.memories-lightbox-control,.memories-lightbox-download,.memories-lightbox-back,.social-btn-small,.social-icon,.contact-direct-links .btn-outline,.journal-button,.topnav a,.lab-flow-nav a,.ml-lab-actions a,.order-back):not(:disabled):not(.disabled):not(.active):not([aria-pressed="true"]):not([aria-selected="true"]):not([aria-current="true"]){
+ border-color:var(--ml-control-line)!important;box-shadow:none!important;
+}
+body[data-ml-brand] :is(.nav-btn-outline,.navbar .nav-links a,.btn-outline,.v14-btn,.ml-button,.lab-category-link,.teacher-programme-dates a,.hero-teacher-dates a,.mobile-teacher-dates a,.partners-link,.partners-contact,.outfit-button,.hotel-thumbnail,.btn-visit,.hotel-calendar-link,.model-thumb-btn,.memories-event,.memories-filter,.memories-lightbox-thumb,.memories-download,.memories-more button,.memories-back-to-top,.memories-lightbox-control,.memories-lightbox-download,.memories-lightbox-back,.social-btn-small,.social-icon,.contact-direct-links .btn-outline,.journal-button,.topnav a,.lab-flow-nav a,.ml-lab-actions a):not(:disabled):not(.disabled):is(:hover,:focus-visible){
+ border-color:var(--ml-brand-accent)!important;background-color:var(--ml-brand-tint)!important;outline-color:var(--ml-brand-accent);box-shadow:none!important
+}
+body[data-ml-brand] .navbar .nav-links a:is(:hover,:focus-visible){border-color:var(--ml-brand-red)!important;background-color:rgba(214,0,28,.12)!important;outline-color:var(--ml-brand-red)}
+body[data-ml-brand] :is(.hotel-thumbnail,.model-thumb-btn,.memories-filter,.memories-event,.memories-lightbox-thumb):is([aria-pressed="true"],[aria-selected="true"],[aria-current="true"],.active){border-color:var(--ml-brand-accent)!important;box-shadow:none!important}
+body[data-ml-brand] :is(.teacher-programme-dates a,.hero-teacher-dates a,.mobile-teacher-dates a):is(:hover,:focus-visible){border-color:var(--ml-brand-violet)!important;background-color:rgba(196,173,245,.12)!important;outline-color:var(--ml-brand-violet)}
+body[data-ml-brand] .ml-pass-promo .ml-button:is(:hover,:focus-visible){border-color:var(--ml-brand-red)!important;background-color:rgba(214,0,28,.12)!important}
+body[data-ml-brand] :is(.form-input,.mm-register input,.mm-register select,.mm-register textarea,.contact-form input,.contact-form select,.contact-form textarea):not([aria-invalid="true"]):not(:disabled){border-color:var(--ml-control-line)!important}
+body[data-ml-brand] :is(.form-input,.mm-register input,.mm-register select,.mm-register textarea,.contact-form input,.contact-form select,.contact-form textarea):not([aria-invalid="true"]):not(:disabled):focus{border-color:var(--ml-brand-accent)!important;outline-color:var(--ml-brand-accent)}
