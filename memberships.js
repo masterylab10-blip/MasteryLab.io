@@ -6,7 +6,7 @@
   const responses=await Promise.all(['/data/memberships.json','/data/events.json'].map(url=>fetch(url)));
   if(responses.some(r=>!r.ok))throw new Error('Configuration unavailable');
   const [config,events]=await Promise.all(responses.map(r=>r.json()));
-  const labs=events.filter(event=>!event.id.startsWith('teachers-'));
+  const labs=events.filter(event=>event.aboEligible===true);
   const selected=new Set();
   const money=n=>'CHF '+new Intl.NumberFormat('de-CH').format(n);
   let current='flex';

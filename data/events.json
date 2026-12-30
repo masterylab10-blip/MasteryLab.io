@@ -7,7 +7,22 @@
     "url": "/bachata-dancers-lab/",
     "description": "Bachata Sensual technique, body movement, connection and partnerwork.",
     "startDate": "2027-02-06",
-    "endDate": "2027-02-07"
+    "endDate": "2027-02-07",
+    "openLevel": true,
+    "aboEligible": true,
+    "bookingStatus": "open",
+    "earlyBirdStatus": "sold_out",
+    "bookingUrl": "/bachata-dancers-lab/#pricing",
+    "tickets": {
+      "couple": {
+        "price": 480,
+        "currency": "CHF"
+      },
+      "solo": {
+        "price": 250,
+        "currency": "CHF"
+      }
+    }
   },
   {
     "id": "teachers-feb-2027",
@@ -18,7 +33,8 @@
     "description": "8 hours of teacher certification training and anatomical pedagogy.",
     "startDate": "2027-02-27",
     "endDate": "2027-02-28",
-    "aboEligible": false
+    "aboEligible": false,
+    "openLevel": false
   },
   {
     "id": "mm-technique-may-2027",
@@ -32,21 +48,18 @@
     "bookingStatus": "open",
     "tickets": {
       "couple": {
-        "price": 420,
-        "limit": 3,
-        "checkout": "https://buy.stripe.com/28E3cx7K64K8erM5iOdEs0U"
+        "price": 480,
+        "currency": "CHF"
       },
-      "follower": {
-        "price": 220,
-        "limit": 3,
-        "checkout": "https://buy.stripe.com/fZucN70hE3G4bfA8v0dEs0V"
-      },
-      "leader": {
-        "price": 220,
-        "limit": 2,
-        "checkout": "https://buy.stripe.com/eVq5kF3tQ3G46Zk5iOdEs0W"
+      "solo": {
+        "price": 250,
+        "currency": "CHF"
       }
-    }
+    },
+    "openLevel": true,
+    "aboEligible": true,
+    "earlyBirdStatus": "sold_out",
+    "bookingUrl": "/michael-mayra-2027/#tickets"
   },
   {
     "id": "mm-show-team-may-2027",
@@ -58,7 +71,9 @@
     "startDate": "2027-05-14",
     "endDate": "2027-05-16",
     "bookingStatus": "enquiry",
-    "aboEligible": false
+    "aboEligible": false,
+    "openLevel": true,
+    "bookingUrl": "/michael-mayra-show-team-2027/#tickets"
   },
   {
     "id": "teachers-jun-2027",
@@ -67,17 +82,33 @@
     "dateLabel": "June 2027 · weekend to be confirmed",
     "url": "/bachata-teachers-lab/",
     "description": "8 hours of teacher methodology, partner mechanics and pedagogy. Planned for 12–13 or 19–20 June.",
-    "aboEligible": false
+    "aboEligible": false,
+    "openLevel": false
   },
   {
     "id": "styling-2027",
     "title": "Men & Lady Styling Lab",
-    "artists": "Micka · Gloria · Ramon · Angela",
+    "artists": "Gloria & Micka · Angela Mariano & Ramon",
     "dateLabel": "26–27 June 2027",
     "url": "/man-lady-styling-lab/",
     "description": "Sensual, Fusion and Dominican styling for men and ladies.",
     "startDate": "2027-06-26",
-    "endDate": "2027-06-27"
+    "endDate": "2027-06-27",
+    "openLevel": true,
+    "aboEligible": true,
+    "bookingStatus": "open",
+    "earlyBirdStatus": "sold_out",
+    "bookingUrl": "/man-lady-styling-lab/#pricing",
+    "tickets": {
+      "couple": {
+        "price": 480,
+        "currency": "CHF"
+      },
+      "solo": {
+        "price": 250,
+        "currency": "CHF"
+      }
+    }
   },
   {
     "id": "mm-technique-sep-2027",
@@ -90,7 +121,22 @@
     "endDate": "2027-09-19",
     "bookingStatus": "enquiry",
     "anchor": "september-2027",
-    "linkLabel": "EXPLORE THE LAB →"
+    "linkLabel": "EXPLORE THE LAB →",
+    "openLevel": true,
+    "aboEligible": true,
+    "bookingUrl": "/bachata-dominican-sensual-lab-2027/#tickets",
+    "tickets": {
+      "fullWeekend": {
+        "price": 250,
+        "currency": "CHF"
+      },
+      "earlyBird": {
+        "price": 240,
+        "currency": "CHF",
+        "allocation": 4,
+        "availability": "Confirm with MasteryLab"
+      }
+    }
   },
   {
     "id": "teachers-oct-2027",
@@ -101,6 +147,7 @@
     "description": "8 hours of intermediate and advanced Sensual teaching methodology.",
     "startDate": "2027-10-09",
     "endDate": "2027-10-10",
-    "aboEligible": false
+    "aboEligible": false,
+    "openLevel": false
   }
 ]
