@@ -138,6 +138,28 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 @media(max-width:900px){.about-page .about-programme-card{flex-basis:calc((100% - 14px)/2)}}
 @media(max-width:580px){.about-page .about-programme-card,.about-page .about-programme-card.about-teacher-card{flex-basis:100%}}
 </style>
+<style id="about-final-home-consistency">
+.about-page{--home-section-space:clamp(2.5rem,5vw,4.5rem);--home-neutral-border:rgba(255,255,255,.19);--home-red:#ff4054}
+.about-page :is(.about-philosophy,.about-programmes,.about-benefits){padding-block:var(--home-section-space)!important}
+.about-page #yearly-abos .v14-wrap{padding-block:clamp(1.75rem,3vw,2.5rem)}
+.about-page #yearly-abos .v14-factbox{margin-bottom:0}
+.about-page :is(.about-philosophy,.about-benefits) h2{margin-bottom:1rem!important}
+.about-page :is(.about-philosophy,.about-benefits) .grid-2{gap:clamp(1.5rem,4vw,3rem)!important}
+.about-page .v14-passes .v14-card{border-color:var(--home-neutral-border);transition:border-color .2s}
+.about-page .v14-passes .v14-card:is(:hover,:focus-within){border-color:var(--home-red)}
+.about-page .v14-passes .v14-featured{border-color:var(--home-neutral-border)}
+.about-page .v14-passes button.v14-btn:not(:disabled):is(:hover,:focus-visible){border-color:var(--home-red);background:rgba(214,0,28,.12);color:#fff!important;outline-color:var(--home-red)}
+.about-page .v14-passes button.v14-btn:focus-visible{outline:2px solid var(--home-red);outline-offset:2px}
+.about-page .about-philosophy .grid-2>div:last-child{border-color:var(--home-neutral-border)!important;transition:border-color .2s}
+.about-page .about-philosophy .grid-2>div:last-child:is(:hover,:focus-within){border-color:var(--home-red)!important}
+.about-page .about-benefits .lab-image{border:1px solid var(--home-neutral-border);border-radius:12px;padding:clamp(12px,2vw,24px);transition:border-color .2s}
+.about-page .about-benefits .lab-image:is(:hover,:focus-within){border-color:var(--home-red)}
+.about-page #lab-dialog .pass-lab-option{border-color:var(--home-neutral-border);transition:border-color .2s}
+.about-page #lab-dialog .pass-lab-option:not(:has(input:disabled)):is(:hover,:focus-within),.about-page #lab-dialog .pass-lab-option:has(input:checked){border-color:var(--home-red)!important}
+.about-page #lab-dialog #continue-to-checkout:not(:disabled):is(:hover,:focus-visible){border:1px solid var(--home-red);background:rgba(214,0,28,.12);color:#fff}
+.about-page #lab-dialog #close-lab-dialog:is(:hover,:focus-visible){color:var(--home-red);border-color:var(--home-red)}
+@media(prefers-reduced-motion:reduce){.about-page .v14-passes .v14-card,.about-page .about-benefits .lab-image,.about-page #lab-dialog .pass-lab-option{transition:none}}
+</style>
 </head>
 <body class="about-page" style="background: #050505; color: white;">
 <!-- Navigation -->
