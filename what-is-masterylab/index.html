@@ -198,15 +198,15 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 .pass-page footer a:is(:hover,:focus-visible){color:#ff4054!important}
 @media(prefers-reduced-motion:reduce){.v14-passes .v14-card,.v14-passes button.v14-btn,#lab-dialog .pass-lab-option,#lab-dialog #continue-to-checkout{transition:none}}
 </style>
-<style id="about-benefits-unified">
+<style id="about-benefits-unified" data-layout="list">
 .about-page .about-benefits{padding-block:var(--home-section-space)!important}
 .about-page .about-benefits-heading{margin:0 auto clamp(1.25rem,3vw,2rem)}
 .about-page .about-benefits-heading h2{font:400 clamp(2.4rem,5vw,3.5rem)/1.1 Anton,sans-serif;margin:0 0 .6rem!important}
 .about-page .about-benefits-heading p{font:400 1rem/1.55 Outfit,sans-serif;color:#c7c5ca;margin:0 auto;max-width:720px}
-.about-page .about-benefits-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.about-page .about-benefit-card{min-width:0;display:flex;align-items:center;gap:14px;padding:clamp(16px,2vw,24px);background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;transition:border-color .2s}
-.about-page .about-benefit-card:hover{border-color:#ff4054}
-.about-page .about-benefit-card span{font:700 1.2rem/1 Outfit,sans-serif;flex:none;color:#ff4054}
+.about-page .about-benefits-grid{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;max-width:1050px}
+.about-page .about-benefit-card{min-width:0;display:flex;align-items:flex-start;gap:12px;padding:4px 0;background:transparent;border:0;border-radius:0}
+
+.about-page .about-benefit-card span{font:700 1.2rem/1.25 Outfit,sans-serif;flex:none;color:#ff4054}
 .about-page .about-benefit-card p{margin:0;font:400 1rem/1.45 Outfit,sans-serif;color:#eee}
 .about-page .about-benefits-cta{margin-top:clamp(1.25rem,3vw,2rem)}
 .about-page .about-benefits-cta a{font-family:Outfit,sans-serif;border:1px solid rgba(255,255,255,.3);background:#101014;color:#fff!important;text-decoration:none}
