@@ -336,6 +336,19 @@
 #contact #contactSubmitBtn{min-width:220px}
 @media(max-width:640px){#contact .contact-fields{grid-template-columns:1fr}#contact .contact-direct-links{flex-direction:column}#contact #contactSubmitBtn{width:100%;min-width:0}}
 </style>
+<style id="home-card-hover-consistency">
+/* Consistent neutral outlines; MasteryLab red on pointer or keyboard interaction. */
+.home-page #about :is(.hero-card,.mobile-ticket)[data-lab-color],
+.home-page #other-labs .other-lab-card[data-lab-color],
+.home-page #teacher-education .teacher-home-card[data-lab-color],
+.home-page #schedule-2027 .season-card[data-lab-color],
+.home-page #partners .partner-card{border-color:rgba(255,255,255,.19)!important;transition:border-color .2s,transform .2s,box-shadow .2s}
+.home-page #about :is(.hero-card,.mobile-ticket)[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.home-page #other-labs .other-lab-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.home-page #teacher-education .teacher-home-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.home-page #schedule-2027 .season-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.home-page #partners .partner-card:is(:hover,:focus-visible,:focus-within){border-color:#ff4054!important}
+</style>
 </head>
 <body class="home-page">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
