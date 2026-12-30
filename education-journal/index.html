@@ -6,12 +6,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Education Journal | MasteryLab</title>
-<link href="/style.css?v=15" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Outfit:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/media/favicon.png" rel="icon" type="image/png"/>
 <script src="/site-forms.js?v=20261013"></script>
-<link rel="stylesheet" href="/site-ui.css?v=20261013">
-<script src="/site-ui.js?v=20261013" defer></script>
+<link rel="stylesheet" href="/site-ui.css?v=20261230-logo">
+<script src="/site-ui.js?v=20261230-logo" defer></script>
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Education Journal | MasteryLab">
@@ -31,32 +31,82 @@
 
 <meta name="description" content="Explore the MasteryLab Education Journal for ideas and insights about dance training, technique, teaching and community.">
 <link rel="stylesheet" href="/passes.css">
+<style id="journal-shared-navigation">
+@media (min-width:1280px) {
+  .journal-page .navbar .container{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;width:100%;max-width:none;padding-inline:24px}
+  .journal-page .navbar .logo{grid-column:2;grid-row:1;justify-self:center}
+  .journal-page .navbar .nav-links{display:contents}
+  .journal-page .navbar .nav-ticket-group{display:flex;gap:5px;align-items:center;min-width:0;grid-row:1}
+  .journal-page .navbar .nav-ticket-left{grid-column:1;justify-content:flex-start}
+  .journal-page .navbar .nav-ticket-right{grid-column:3;justify-content:flex-end}
+  .journal-page .navbar .nav-ticket-group a{padding-inline:clamp(5px,.45vw,9px);font-size:.65rem}
+}
+@media(min-width:1024px) and (max-width:1279px){.journal-page .navbar .nav-links{gap:4px}.journal-page .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
+</style>
+<style id="journal-brand-layout">
+.journal-page{--journal-red:#ff4054;--journal-border:rgba(255,255,255,.19);--journal-space:clamp(2.5rem,5vw,4.5rem);font-family:Outfit,sans-serif}
+.journal-page .navbar .nav-links a:is(:hover,:focus-visible),.journal-page footer .social-icon:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;color:#fff!important;outline-color:#ff4054}
+.journal-page .journal-header{text-align:center;padding-top:calc(var(--nav-height,85px) + 22px);padding-bottom:clamp(1.25rem,3vw,2rem)}
+.journal-page .journal-header h1{font:400 clamp(2.8rem,6vw,4.5rem)/1.08 Anton,sans-serif!important;margin:0 0 1rem!important}
+.journal-page .journal-header p{font:400 1.1rem/1.55 Outfit,sans-serif!important;color:#c7c5ca!important}
+.journal-page .journal-partner{margin-top:0;margin-bottom:0;padding-bottom:clamp(1.5rem,3vw,2.5rem)}
+.journal-page .journal-partner-card{display:flex;align-items:center;justify-content:space-between;gap:clamp(16px,3vw,32px);flex-wrap:wrap;background:#111116;border:1px solid var(--journal-border);border-radius:8px;padding:clamp(18px,3vw,32px);transition:border-color .2s}
+.journal-page .journal-partner-card:is(:hover,:focus-within),.journal-page .journal-card:is(:hover,:focus-within){border-color:var(--journal-red)}
+.journal-page .journal-partner-label{font:700 .8rem/1.4 Outfit,sans-serif;color:var(--journal-red);text-transform:uppercase;letter-spacing:.07em}
+.journal-page .journal-partner-card h3{font:400 clamp(1.65rem,3vw,2.25rem)/1.1 Anton,sans-serif!important;margin:.5rem 0 .65rem!important}
+.journal-page .journal-partner-card p{margin:0!important;font:400 1rem/1.55 Outfit,sans-serif!important}
+.journal-page .journal-button{font:700 .85rem/1.4 Outfit,sans-serif!important;background:#101014!important;color:white!important;border:1px solid rgba(255,255,255,.3)!important;box-shadow:none!important;text-align:center;white-space:normal}
+.journal-page .journal-button:is(:hover,:focus-visible){border-color:var(--journal-red)!important;background:rgba(214,0,28,.12)!important;color:#fff!important}
+.journal-page .journal-section{padding-block:clamp(1.75rem,3.5vw,3rem);background:#09090c;border-top:1px solid rgba(255,255,255,.06);margin:0}
+.journal-page .journal-section:nth-of-type(odd){background:#050505}
+.journal-page .journal-section-heading{text-align:center;margin:0 auto clamp(1.25rem,3vw,2rem);max-width:800px}
+.journal-page .journal-section-heading h2{font:400 clamp(2.1rem,4vw,3.1rem)/1.1 Anton,sans-serif!important;margin:0 0 .65rem!important;color:#fff!important}
+.journal-page .journal-section-heading p{font:400 1.05rem/1.55 Outfit,sans-serif!important;margin:.65rem auto 0!important;color:#c7c5ca!important}
+.journal-page .journal-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.journal-page .journal-card{min-width:0;background:#111116;border:1px solid var(--journal-border);border-radius:8px;padding:clamp(18px,2.2vw,25px);transition:border-color .2s}
+.journal-page .journal-card h3{font:400 clamp(1.35rem,2vw,1.75rem)/1.15 Anton,sans-serif!important;color:#ff4054!important;margin:0 0 .65rem!important;letter-spacing:.015em!important}
+.journal-page .journal-card p,.journal-page .journal-card li{font-family:Outfit,sans-serif;color:#ccc!important;line-height:1.55!important}
+.journal-page .journal-card ul{margin-bottom:0;padding-left:1.2rem}
+.journal-page .journal-instrument-grid{display:grid;gap:12px}
+.journal-page .journal-instrument{display:flex;align-items:flex-start;gap:16px}
+.journal-page .journal-instrument-index{display:flex;flex:0 0 40px;align-items:center;justify-content:center;height:40px;border:1px solid var(--journal-border);border-radius:5px;color:var(--journal-red);font:700 .85rem/1 Outfit,sans-serif}
+.journal-page .journal-instrument h3{font-size:1.45rem!important;color:#fff!important}
+.journal-page .journal-cta{text-align:center;padding:clamp(1.75rem,3.5vw,3rem) 0}
+.journal-page .journal-cta h2{font:400 clamp(2rem,4vw,3rem)/1.15 Anton,sans-serif!important;margin:0 0 1rem!important}
+@media(max-width:900px){.journal-page .journal-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.journal-page .journal-card-grid{grid-template-columns:1fr}.journal-page .journal-partner-card{gap:16px}.journal-page .journal-header{padding-top:calc(var(--nav-height,85px) + 16px)}.journal-page .journal-instrument{gap:12px}}
+@media(prefers-reduced-motion:reduce){.journal-page .journal-card,.journal-page .journal-partner-card{transition:none}}
+</style>
 </head>
-<body style="background: #050505; color: white;">
+<body class="journal-page" style="background: #050505; color: white;">
 <!-- Navigation -->
-<nav class="navbar" style="background: rgba(0,0,0,0.8); backdrop-filter: blur(10px);">
+<nav class="navbar">
 <div class="container">
-<a class="logo" href="/"><img decoding="async" height="486" width="2683" class="logo-wordmark" src="/media/site-optimized/logo-wordmark-d19671-960.webp" alt="MasteryLab" fetchpriority="high" srcset="/media/site-optimized/logo-wordmark-d19671-480.webp 480w, /media/site-optimized/logo-wordmark-d19671-960.webp 960w, /media/site-optimized/logo-wordmark-d19671-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 700px"></a>
-<div class="nav-links">
-<a class="nav-btn-outline ticket-shape" href="/" style="border-color: #555; color: #fff;">BACK TO HOME</a>
-<a class="nav-btn-outline ticket-shape" href="/dance-outfit/" style="color: var(--color-primary); border-color: var(--color-primary); box-shadow: 0 0 10px rgba(214,0,28,0.3);">DANCE OUTFIT</a>
-<a class="nav-btn-outline ticket-shape" href="/artists/" style="color: #e6af15; border-color: #e6af15; box-shadow: 0 0 10px rgba(230,175,21,0.3);">OUR ARTISTS</a>
-<a class="nav-btn-outline ticket-shape" href="/partners/" style="color: white; border-color: white;">PARTNERS</a>
-<a class="nav-btn-outline ticket-shape" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
-<a class="nav-btn-outline ticket-shape" href="/education-journal/">EDUCATION JOURNAL</a>
-</div>
+<a class="logo" href="/"><img decoding="async" height="220" width="465" class="logo-wordmark" src="/media/masterylab-header-wings-optimized.webp" alt="MasteryLab" fetchpriority="high"></a>
 <!-- Mobile Menu Button -->
 <button aria-label="Toggle navigation" class="mobile-menu-btn">
 <span></span>
 <span></span>
 <span></span>
 </button>
+<div class="nav-links" aria-label="Main navigation">
+<div class="nav-ticket-group nav-ticket-left">
+<a class="nav-btn-outline" href="/#schedule-2027">UPCOMING LABS</a>
+<a class="nav-btn-outline" href="/artists/">ARTISTS</a>
+<a class="nav-btn-outline" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
+</div>
+<div class="nav-ticket-group nav-ticket-right">
+<a class="nav-btn-outline" href="/education-journal/" aria-current="page">JOURNAL</a>
+<a class="nav-btn-outline" href="/memories/">MEMORIES</a>
+<a class="nav-btn-outline" href="/hotels/">HOTELS</a>
+<a class="nav-btn-outline" href="/dance-outfit/">DANCE OUTFIT</a>
+<a class="nav-btn-outline" href="/partners/">PARTNERS</a>
+</div>
+</div>
 </div>
 </nav>
 <!-- Header -->
-<header class="container" style="padding-top: 150px; text-align: center;">
-<span class="text-gradient-red" style="font-family: 'Outfit'; letter-spacing: 4px; text-transform: uppercase; font-weight: 700;">WEEKLY
-            INSIGHTS</span>
+<header class="container journal-header">
 <h1 class="glow-white-premium" style="font-family: 'Anton'; font-size: clamp(3rem, 8vw, 6rem); line-height: 1; margin: 1rem 0;">EDUCATION
             JOURNAL</h1>
 <p style="color: #aaa; max-width: 600px; margin: 0 auto; font-size: 1.2rem;">
@@ -66,10 +116,10 @@
 </header>
 
 <!-- Hub Credits -->
-<section class="container" style="margin-top: 3rem; margin-bottom: 5rem;">
-    <div style="background: rgba(15,15,20,0.8); border: 1px solid rgba(255,255,255,0.05); padding: 3rem; border-radius: 20px; backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+<section class="container journal-partner">
+    <div class="journal-partner-card">
         <div style="max-width: 600px;">
-            <span style="color: #e6af15; font-family: 'Outfit'; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem;">Educational Partner</span>
+            <span class="journal-partner-label">Educational Partner</span>
             <h3 style="font-family: 'Anton'; font-size: 2.5rem; color: #fff; margin: 0.5rem 0 1rem; letter-spacing: 1px;">AXCENT DANCE</h3>
             <p style="color: #ccc; font-size: 1.1rem; line-height: 1.6; margin-bottom: 1rem;">
                 This journal is curated by <strong>Ale & Xidan</strong> and provided in partnership with Axcent Dance.
@@ -77,18 +127,16 @@
             </p>
         </div>
         <div style="text-align: center;">
-            <a href="https://axcentdance.com/" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 1rem 2.5rem; border-radius: 50px; background: transparent; color: #e6af15; border: 2px solid #e6af15; text-decoration: none; font-weight: 600; font-family: 'Outfit'; font-size: 1rem; letter-spacing: 1px; transition: all 0.3s ease;" onmouseover="this.style.background='#e6af15'; this.style.color='#000';" onmouseout="this.style.background='transparent'; this.style.color='#e6af15';">VISIT AXCENT DANCE</a>
+            <a href="https://axcentdance.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline ticket-shape journal-button">VISIT AXCENT DANCE</a>
         </div>
     </div>
 </section>
 
 <!-- Roots of Bachata Section -->
-<section class="section-padding" id="history" style="position: relative; overflow: hidden; margin-bottom: 3rem;">
-    <div style="position: absolute; top: -50px; left: -50px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(230, 175, 21, 0.15) 0%, transparent 70%); z-index: 0; border-radius: 50%;"></div>
-
+<section class="journal-section" id="history">
     <div class="container" style="position: relative; z-index: 2; max-width: 1100px; margin: 0 auto;">
-        <div style="margin-bottom: 3rem; border-left: 4px solid #e6af15; padding-left: 1.5rem;">
-            <h2 class="glow-orange-premium" style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1;">
+        <div class="journal-section-heading">
+            <h2 class="glow-white-premium" style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1;">
                 HISTORY & ORIGINS
             </h2>
             <p style="font-size: 1.1rem; color: #ccc; max-width: 800px; line-height: 1.6; margin-top: 1rem;">
@@ -96,23 +144,20 @@
             </p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-            <div style="background: rgba(15, 15, 20, 0.6); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem; transition: transform 0.3s ease, border-color 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.borderColor='rgba(230, 175, 21, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.08)';">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🇩🇴</div>
+        <div class="journal-card-grid">
+            <div class="journal-card">
                 <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">THE ORIGINS</h3>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
                     Born in the Dominican Republic in the early 1960s after the fall of the Trujillo dictatorship. Its roots trace back to the Cuban Bolero, Son, and Troubadour traditions, infused with Dominican flair.
                 </p>
             </div>
-            <div style="background: rgba(15, 15, 20, 0.6); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem; transition: transform 0.3s ease, border-color 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.borderColor='rgba(214, 0, 28, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.08)';">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚫</div>
+            <div class="journal-card">
                 <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">THE PROHIBITION</h3>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
                     Originally known as <em>música de amargue</em> (music of bitterness), it was socially prohibited, stigmatized as "low-class," and banned from mainstream radio for decades. Yet, the people loved it.
                 </p>
             </div>
-            <div style="background: rgba(15, 15, 20, 0.6); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem; transition: transform 0.3s ease, border-color 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.borderColor='rgba(214, 0, 28, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.08)';">
-                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🌍</div>
+            <div class="journal-card">
                 <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">GLOBAL RISE</h3>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
                     From Juan Luis Guerra's Grammy-winning <em>Bachata Rosa</em> to Aventura modernizing the genre, Bachata conquered the world. In 2019, it was declared an Intangible Cultural Heritage of Humanity by UNESCO.
@@ -123,9 +168,9 @@
 </section>
 
 <!-- Styles Explained Section -->
-<section class="section-padding" id="styles" style="background: #0a0a0f; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 3rem;">
+<section class="journal-section" id="styles">
     <div class="container" style="max-width: 1100px; margin: 0 auto;">
-        <div style="margin-bottom: 3rem; text-align: center;">
+        <div class="journal-section-heading">
             <h2 style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1; color: #fff;">
                 BACHATA STYLES EXPLAINED
             </h2>
@@ -134,9 +179,9 @@
             </p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
-            <div style="background: rgba(20, 20, 25, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem;">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #e6af15; margin-bottom: 0.5rem; letter-spacing: 1px;">DOMINICAN (TRADITIONAL)</h3>
+        <div class="journal-card-grid">
+            <div class="journal-card">
+                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">DOMINICAN (TRADITIONAL)</h3>
                 <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Roots.</p>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">The original style danced in the DR. It focuses heavily on footwork rather than turns.</p>
                 <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
@@ -146,8 +191,8 @@
                 </ul>
             </div>
 
-            <div style="background: rgba(20, 20, 25, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem;">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #e85d46; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA SENSUAL</h3>
+            <div class="journal-card">
+                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA SENSUAL</h3>
                 <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Evolution.</p>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">Created in Cádiz, Spain, by Korke & Judith. It interprets the music through body isolations and waves.</p>
                 <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
@@ -157,8 +202,8 @@
                 </ul>
             </div>
 
-            <div style="background: rgba(20, 20, 25, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 2.5rem;">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #4e9bfa; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA FUSION</h3>
+            <div class="journal-card">
+                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA FUSION</h3>
                 <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Bridge.</p>
                 <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">It incorporates the turn patterns of Salsa and the basic steps of Traditional Bachata.</p>
                 <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
@@ -172,11 +217,9 @@
 </section>
 
 <!-- Musicality Section -->
-<section class="section-padding" id="musicality" style="position: relative; overflow: hidden; margin-bottom: 3rem;">
-    <div style="position: absolute; bottom: -50px; right: -50px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(214, 0, 28, 0.15) 0%, transparent 70%); z-index: 0; border-radius: 50%;"></div>
-
+<section class="journal-section" id="musicality">
     <div class="container" style="position: relative; z-index: 2; max-width: 1100px; margin: 0 auto;">
-        <div style="margin-bottom: 3rem; border-left: 4px solid #e85d46; padding-left: 1.5rem;">
+        <div class="journal-section-heading">
             <h2 style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1; color: #fff;">
                 MUSICALITY & INSTRUMENTS
             </h2>
@@ -185,41 +228,41 @@
             </p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-            <div style="background: rgba(255, 255, 255, 0.03); border-radius: 15px; padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
-                <div style="font-size: 2.5rem; background: rgba(230, 175, 21, 0.1); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #e6af15;">🎸</div>
+        <div class="journal-instrument-grid">
+            <div class="journal-card journal-instrument">
+                <span class="journal-instrument-index" aria-hidden="true">01</span>
                 <div>
                     <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">REQUINTO (LEAD GUITAR)</h3>
                     <p style="color: #aaa; line-height: 1.6; margin: 0;">The melodic leader. It plays the intro, the solos, and sets the mood. Dancers often follow the Requinto with their footwork.</p>
                 </div>
             </div>
 
-            <div style="background: rgba(255, 255, 255, 0.03); border-radius: 15px; padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
-                <div style="font-size: 2.5rem; background: rgba(230, 175, 21, 0.1); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #e6af15;">🎼</div>
+            <div class="journal-card journal-instrument">
+                <span class="journal-instrument-index" aria-hidden="true">02</span>
                 <div>
                     <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">SEGUNDA (RHYTHM GUITAR)</h3>
                     <p style="color: #aaa; line-height: 1.6; margin: 0;">Adds syncopation and harmony. It supports the Requinto and fills the rhythmic space.</p>
                 </div>
             </div>
 
-            <div style="background: rgba(255, 255, 255, 0.03); border-radius: 15px; padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
-                <div style="font-size: 2.5rem; background: rgba(230, 175, 21, 0.1); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #e6af15;">🔊</div>
+            <div class="journal-card journal-instrument">
+                <span class="journal-instrument-index" aria-hidden="true">03</span>
                 <div>
                     <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">BASS (BAJO)</h3>
                     <p style="color: #aaa; line-height: 1.6; margin: 0;">The heartbeat. It usually plays on beats 1, 3, and 4 (often holding the 4). It drives the energy and signals section changes.</p>
                 </div>
             </div>
 
-            <div style="background: rgba(255, 255, 255, 0.03); border-radius: 15px; padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
-                <div style="font-size: 2.5rem; background: rgba(230, 175, 21, 0.1); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #e6af15;">🥁</div>
+            <div class="journal-card journal-instrument">
+                <span class="journal-instrument-index" aria-hidden="true">04</span>
                 <div>
                     <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">BONGO</h3>
                     <p style="color: #aaa; line-height: 1.6; margin: 0;">The rhythmic engine. The heavy hit on the 4th beat (the "Macho" drum) is what gives Bachata its drive.</p>
                 </div>
             </div>
 
-            <div style="background: rgba(255, 255, 255, 0.03); border-radius: 15px; padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
-                <div style="font-size: 2.5rem; background: rgba(230, 175, 21, 0.1); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #e6af15;">✨</div>
+            <div class="journal-card journal-instrument">
+                <span class="journal-instrument-index" aria-hidden="true">05</span>
                 <div>
                     <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">GÜIRA</h3>
                     <p style="color: #aaa; line-height: 1.6; margin: 0;">The metal scraper. It keeps the timing and adds the high-frequency texture that makes the music danceable.</p>
@@ -230,21 +273,48 @@
 </section>
 
 <!-- Footer CTA -->
-<section class="bio-cta-section" style="padding: 4rem 0 6rem 0; text-align: center; position: relative;">
-    <div class="bio-cta-glow" style="background: radial-gradient(circle, rgba(205, 127, 50, 0.2) 0%, transparent 70%);"></div>
+<section class="journal-cta">
     <div class="container" style="position: relative; z-index: 2;">
         <h2 style="font-family: 'Anton'; font-size: 2.5rem; margin-bottom: 2rem; text-transform: uppercase;">WANT TO DIVE DEEPER?</h2>
-        <a href="https://axcentdance.com/education" target="_blank" class="nav-btn-outline ticket-shape" style="display: inline-block; padding: 1.2rem 3rem; font-size: 1.2rem; background: rgba(255,255,255,0.05);">
+        <a href="https://axcentdance.com/education" target="_blank" rel="noopener noreferrer" class="btn btn-outline ticket-shape journal-button">
             EXPLORE THE FULL AXCENT KNOWLEDGE HUB
         </a>
     </div>
 </section>
 
 <!-- Footer -->
-<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Five planned Labs to choose from. Select your 3- or 4-Lab pass.</p></div><a class="ml-button" href="/passes/">Explore passes ↗</a></aside>
-<footer class="footer" style="padding: 3rem 0; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
+<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Five planned Labs to choose from. Select your 3- or 4-Lab pass.</p></div><a class="ml-button" href="/passes/#pass-options">Explore passes ↗</a></aside>
+<footer>
 <div class="container">
-<p style="color: #444;">© 2026–2027 MasteryLab. All rights reserved.</p>
+<div class="footer-logo text-primary">MASTERYLAB</div>
+<div class="social-links">
+<a aria-label="Instagram" class="btn-outline social-icon" href="https://www.instagram.com/masterylab_official?igsh=MWZsMTdrcTZjOGc3cg%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z">
+</path>
+</svg>
+</a>
+<a aria-label="Facebook" class="btn-outline social-icon" href="https://www.facebook.com/profile.php?id=61583504608619&amp;mibextid=wwXIfr&amp;rdid=QUklf6J7nAVyyMVr&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17iq83iPgM%2F%3Fmibextid%3DwwXIfr%26ref%3D1" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+</path>
+</svg>
+</a>
+<a aria-label="YouTube" class="btn-outline social-icon" href="https://www.youtube.com/@Matrikstudio" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.017 3.017 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
+</path>
+</svg>
+</a>
+</div>
+<div style="margin-top: 1rem; font-size: 0.9rem;">
+<a href="/partners/" style="color: #D6001C; text-decoration: none; margin: 0 10px;">Partners</a> |
+                <a href="/terms-of-service/" style="color: #666; text-decoration: none; margin: 0 10px;">Terms of
+                    Service</a> |
+                <a href="/privacy-policy/" style="color: #666; text-decoration: none; margin: 0 10px;">Privacy
+                    Policy</a>
+</div>
+<p class="copy">© 2026 MasteryLab. All rights reserved. <br/>Designed for Dancers.</p>
 </div>
 </footer>
 <script src="/script.js?v=fix1"></script>
