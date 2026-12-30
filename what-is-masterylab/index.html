@@ -160,6 +160,44 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 .about-page #lab-dialog #close-lab-dialog:is(:hover,:focus-visible){color:var(--home-red);border-color:var(--home-red)}
 @media(prefers-reduced-motion:reduce){.about-page .v14-passes .v14-card,.about-page .about-benefits .lab-image,.about-page #lab-dialog .pass-lab-option{transition:none}}
 </style>
+<style id="pass-mastery-consistent-design">
+.v14-passes{font-family:Outfit,Arial,sans-serif!important;--v14-red:#ff4054;--v14-line:rgba(255,255,255,.19);--v14-panel:#111116}
+.v14-passes :is(h1,h2,h3){font-family:Anton,Impact,sans-serif!important;font-weight:400!important;letter-spacing:.025em}
+.v14-passes .v14-price{font-family:Anton,Impact,sans-serif!important;font-weight:400}
+.v14-passes .v14-eyebrow{font-weight:700}
+.v14-passes .v14-card,.v14-passes .v14-featured{background:#111116!important;border:1px solid rgba(255,255,255,.19)!important;border-radius:8px;transition:border-color .2s}
+.v14-passes .v14-card:is(:hover,:focus-within){border-color:#ff4054!important}
+.v14-passes .v14-body{padding:clamp(18px,2vw,24px)}
+.v14-passes .v14-pill{background:rgba(214,0,28,.1);color:#ff7583;border:1px solid rgba(255,64,84,.30);font-size:12px}
+.v14-passes .v14-card .v14-saving{color:#ff4054;font-weight:700}
+.v14-passes button.v14-btn,.v14-passes button.v14-secondary{font-family:Outfit,Arial,sans-serif!important;letter-spacing:.035em!important;background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff!important;transition:background-color .2s,border-color .2s;box-shadow:none!important;border-radius:7px}
+.v14-passes button.v14-btn:not(:disabled):is(:hover,:focus-visible){background:rgba(214,0,28,.12)!important;border-color:#ff4054!important;color:#fff!important;outline-color:#ff4054}
+.v14-passes button.v14-btn:disabled{background:#101014!important;border-color:rgba(255,255,255,.15)!important}
+.v14-passes button.v14-btn:focus-visible{outline:2px solid #ff4054;outline-offset:2px}
+.v14-passes .v14-factbox{border:1px solid rgba(255,255,255,.19);background:#111116;transition:border-color .2s;border-radius:8px}
+.v14-passes .v14-factbox:hover{border-color:#ff4054}
+#lab-dialog{font-family:Outfit,Arial,sans-serif!important;background:#111116;border-color:rgba(255,255,255,.19)}
+#lab-dialog h2{font-family:Anton,Impact,sans-serif!important;font-weight:400}
+#lab-dialog .abo-kind{font-family:Outfit,Arial,sans-serif!important;color:#ff4054}
+#lab-dialog .pass-lab-option{padding:12px;gap:10px;margin:0 0 8px;border:1px solid rgba(255,255,255,.19);border-radius:6px;background:#101014;transition:border-color .2s}
+#lab-dialog .pass-lab-option:not(:has(input:disabled)):is(:hover,:focus-within),#lab-dialog .pass-lab-option:has(input:checked){border-color:#ff4054!important}
+#lab-dialog .pass-lab-option:has(input:checked){background:rgba(214,0,28,.12)}
+#lab-dialog .pass-lab-option strong{font-weight:700}
+#lab-dialog .pass-lab-option input{accent-color:#ff4054}
+#lab-dialog #continue-to-checkout{font-family:Outfit,Arial,sans-serif!important;font-weight:700;background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff;transition:border-color .2s,background-color .2s}
+#lab-dialog #continue-to-checkout:not(:disabled):is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;outline-color:#ff4054}
+#lab-dialog #close-lab-dialog{border:1px solid rgba(255,255,255,.19);border-radius:6px;transition:border-color .2s,color .2s}
+#lab-dialog #close-lab-dialog:is(:hover,:focus-visible){border-color:#ff4054;color:#ff4054}
+.about-page .ml-pass-promo .ml-button,.about-page .about-hero .btn{background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:none!important;color:#fff!important}
+.about-page .ml-pass-promo .ml-button:is(:hover,:focus-visible),.about-page .about-hero .btn:is(:hover,:focus-visible){background:rgba(214,0,28,.12)!important;border-color:#ff4054!important}
+.about-page .about-benefits li span{color:#ff4054!important}
+.pass-page{font-family:Outfit,Arial,sans-serif!important;letter-spacing:normal}
+.pass-page main.v14-passes{padding-top:var(--nav-height,85px)}
+.pass-page .v14-passes .v14-wrap{padding-block:clamp(1.75rem,3vw,2.5rem)}
+.pass-page .navbar .nav-links a:is(:hover,:focus-visible),.pass-page footer .social-icon:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;color:#fff!important}
+.pass-page footer a:is(:hover,:focus-visible){color:#ff4054!important}
+@media(prefers-reduced-motion:reduce){.v14-passes .v14-card,.v14-passes button.v14-btn,#lab-dialog .pass-lab-option,#lab-dialog #continue-to-checkout{transition:none}}
+</style>
 </head>
 <body class="about-page" style="background: #050505; color: white;">
 <!-- Navigation -->
@@ -215,9 +253,9 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <div class="grid-2" style="align-items: center; gap: 4rem;">
 <div>
 <h2 class="glow-white-premium" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 2rem;">
-                        WHAT IS MASTERY LAB?</h2>
+                        WHAT IS MASTERYLAB?</h2>
 <p style="font-size: 1.2rem; line-height: 1.8; color: #aaa; margin-bottom: 1.5rem;">
-<strong style="color: white;">Mastery Lab</strong> is a high-level, continuous dance educational
+<strong style="color: white;">MasteryLab</strong> is a high-level, continuous dance educational
                         lab offering intensive
                         weekend programs for dancers and teachers.
                     </p>
@@ -226,7 +264,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
                         recognized artists and world-leading technical and creative educators.
                     </p>
 <p style="font-size: 1.2rem; line-height: 1.8; color: white; border-left: 3px solid #D6001C; padding-left: 1.5rem;">
-                        Mastery Lab is where training goes deeper — beyond regular workshops — to support real artistic
+                        MasteryLab is where training goes deeper — beyond regular workshops — to support real artistic
                         and professional growth.
                     </p>
 </div>
@@ -266,32 +304,32 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
                     </p>
 <ul style="list-style: none; padding: 0;">
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Multiple Hours of High-Level
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Multiple Hours of High-Level
                             Education with main artists
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Spain-Level Training Material
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Spain-Level Training Material
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Optional Follow-Up Program Between Labs (priced separately)
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Optional Follow-Up Program Between Labs (priced separately)
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Professional Media (High-Quality
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Professional Media (High-Quality
                             Video)
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> 50% Discount on Party Tickets
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> 50% Discount on Party Tickets
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> High-Quality Dance Background
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> High-Quality Dance Background
                             (Stand Out)
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Access to Professional Dance
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Access to Professional Dance
                             Community
                         </li>
 <li style="margin-bottom: 1rem; display: flex; align-items: center; font-size: 1.1rem; color: #ccc;">
-<span style="color: #D6001C; margin-right: 1rem;">✅</span> Teacher certification after completing the required training and passing the final evaluation
+<span style="color: #D6001C; margin-right: 1rem;">✓</span> Teacher certification after completing the required training and passing the final evaluation
                         </li>
 </ul>
 <a class="nav-btn-outline ticket-shape" href="/#schedule-2027" style="margin-top: 2rem; display: inline-block;">EXPLORE PROGRAMS</a>

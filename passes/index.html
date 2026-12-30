@@ -58,15 +58,124 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <meta name="twitter:title" content="MasteryLab Multi-Lab Passes 2027 | Switzerland">
 <meta name="twitter:description" content="Train more, save more. Compare the Master Pro and Master Elite passes, choose your eligible Bachata Labs and pay in full or in two parts.">
 <meta name="twitter:image" content="https://masterylab.ch/media/logo-wings-large.webp">
+<link href="/style.css?v=16" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="/site-ui.css?v=20261230-logo">
+<style id="pass-shared-navigation">
+@media (min-width:1280px) {
+  .pass-page .navbar .container{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;width:100%;max-width:none;padding-inline:24px}
+  .pass-page .navbar .logo{grid-column:2;grid-row:1;justify-self:center}
+  .pass-page .navbar .nav-links{display:contents}
+  .pass-page .navbar .nav-ticket-group{display:flex;gap:5px;align-items:center;min-width:0;grid-row:1}
+  .pass-page .navbar .nav-ticket-left{grid-column:1;justify-content:flex-start}
+  .pass-page .navbar .nav-ticket-right{grid-column:3;justify-content:flex-end}
+  .pass-page .navbar .nav-ticket-group a{padding-inline:clamp(5px,.45vw,9px);font-size:.65rem}
+}
+@media(min-width:1024px) and (max-width:1279px){.pass-page .navbar .nav-links{gap:4px}.pass-page .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
+</style>
+<style id="pass-mastery-consistent-design">
+.v14-passes{font-family:Outfit,Arial,sans-serif!important;--v14-red:#ff4054;--v14-line:rgba(255,255,255,.19);--v14-panel:#111116}
+.v14-passes :is(h1,h2,h3){font-family:Anton,Impact,sans-serif!important;font-weight:400!important;letter-spacing:.025em}
+.v14-passes .v14-price{font-family:Anton,Impact,sans-serif!important;font-weight:400}
+.v14-passes .v14-eyebrow{font-weight:700}
+.v14-passes .v14-card,.v14-passes .v14-featured{background:#111116!important;border:1px solid rgba(255,255,255,.19)!important;border-radius:8px;transition:border-color .2s}
+.v14-passes .v14-card:is(:hover,:focus-within){border-color:#ff4054!important}
+.v14-passes .v14-body{padding:clamp(18px,2vw,24px)}
+.v14-passes .v14-pill{background:rgba(214,0,28,.1);color:#ff7583;border:1px solid rgba(255,64,84,.30);font-size:12px}
+.v14-passes .v14-card .v14-saving{color:#ff4054;font-weight:700}
+.v14-passes button.v14-btn,.v14-passes button.v14-secondary{font-family:Outfit,Arial,sans-serif!important;letter-spacing:.035em!important;background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff!important;transition:background-color .2s,border-color .2s;box-shadow:none!important;border-radius:7px}
+.v14-passes button.v14-btn:not(:disabled):is(:hover,:focus-visible){background:rgba(214,0,28,.12)!important;border-color:#ff4054!important;color:#fff!important;outline-color:#ff4054}
+.v14-passes button.v14-btn:disabled{background:#101014!important;border-color:rgba(255,255,255,.15)!important}
+.v14-passes button.v14-btn:focus-visible{outline:2px solid #ff4054;outline-offset:2px}
+.v14-passes .v14-factbox{border:1px solid rgba(255,255,255,.19);background:#111116;transition:border-color .2s;border-radius:8px}
+.v14-passes .v14-factbox:hover{border-color:#ff4054}
+#lab-dialog{font-family:Outfit,Arial,sans-serif!important;background:#111116;border-color:rgba(255,255,255,.19)}
+#lab-dialog h2{font-family:Anton,Impact,sans-serif!important;font-weight:400}
+#lab-dialog .abo-kind{font-family:Outfit,Arial,sans-serif!important;color:#ff4054}
+#lab-dialog .pass-lab-option{padding:12px;gap:10px;margin:0 0 8px;border:1px solid rgba(255,255,255,.19);border-radius:6px;background:#101014;transition:border-color .2s}
+#lab-dialog .pass-lab-option:not(:has(input:disabled)):is(:hover,:focus-within),#lab-dialog .pass-lab-option:has(input:checked){border-color:#ff4054!important}
+#lab-dialog .pass-lab-option:has(input:checked){background:rgba(214,0,28,.12)}
+#lab-dialog .pass-lab-option strong{font-weight:700}
+#lab-dialog .pass-lab-option input{accent-color:#ff4054}
+#lab-dialog #continue-to-checkout{font-family:Outfit,Arial,sans-serif!important;font-weight:700;background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff;transition:border-color .2s,background-color .2s}
+#lab-dialog #continue-to-checkout:not(:disabled):is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;outline-color:#ff4054}
+#lab-dialog #close-lab-dialog{border:1px solid rgba(255,255,255,.19);border-radius:6px;transition:border-color .2s,color .2s}
+#lab-dialog #close-lab-dialog:is(:hover,:focus-visible){border-color:#ff4054;color:#ff4054}
+.about-page .ml-pass-promo .ml-button,.about-page .about-hero .btn{background:#101014!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:none!important;color:#fff!important}
+.about-page .ml-pass-promo .ml-button:is(:hover,:focus-visible),.about-page .about-hero .btn:is(:hover,:focus-visible){background:rgba(214,0,28,.12)!important;border-color:#ff4054!important}
+.about-page .about-benefits li span{color:#ff4054!important}
+.pass-page{font-family:Outfit,Arial,sans-serif!important;letter-spacing:normal}
+.pass-page main.v14-passes{padding-top:var(--nav-height,85px)}
+.pass-page .v14-passes .v14-wrap{padding-block:clamp(1.75rem,3vw,2.5rem)}
+.pass-page .navbar .nav-links a:is(:hover,:focus-visible),.pass-page footer .social-icon:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;color:#fff!important}
+.pass-page footer a:is(:hover,:focus-visible){color:#ff4054!important}
+@media(prefers-reduced-motion:reduce){.v14-passes .v14-card,.v14-passes button.v14-btn,#lab-dialog .pass-lab-option,#lab-dialog #continue-to-checkout{transition:none}}
+</style>
 </head>
 <body class="pass-page">
-<header class="pass-nav"><a class="wordmark" href="/" aria-label="MasteryLab home"><img class="pass-brand-logo" src="/media/masterylab-header-wings-optimized.webp" alt="MasteryLab" width="465" height="220"></a><a href="/#schedule-2027">Explore the Labs ↗</a></header>
+<nav class="navbar">
+<div class="container">
+<a class="logo" href="/"><img decoding="async" height="220" width="465" class="logo-wordmark" src="/media/masterylab-header-wings-optimized.webp" alt="MasteryLab" fetchpriority="high"></a>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle navigation" class="mobile-menu-btn">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" aria-label="Main navigation">
+<div class="nav-ticket-group nav-ticket-left">
+<a class="nav-btn-outline" href="/#schedule-2027">UPCOMING LABS</a>
+<a class="nav-btn-outline" href="/artists/">ARTISTS</a>
+<a class="nav-btn-outline" href="/what-is-masterylab/" aria-current="page">ABOUT &amp; YEARLY ABOS</a>
+</div>
+<div class="nav-ticket-group nav-ticket-right">
+<a class="nav-btn-outline" href="/education-journal/">JOURNAL</a>
+<a class="nav-btn-outline" href="/memories/">MEMORIES</a>
+<a class="nav-btn-outline" href="/hotels/">HOTELS</a>
+<a class="nav-btn-outline" href="/dance-outfit/">DANCE OUTFIT</a>
+<a class="nav-btn-outline" href="/partners/">PARTNERS</a>
+</div>
+</div>
+</div>
+</nav>
 <main class="v14-passes" id="passes"><div class="v14-wrap"><div class="v14-eyebrow">MasteryLab 2027</div><h1>Multi-Lab Passes.</h1><p class="v14-lead">Train more. Save more.</p><div class="v14-grid">
 <article class="v14-card"><div class="v14-body"><span class="v14-pill">Save 9.3%</span><h3>Master Pro</h3><p>3 Labs · 24 hours of training</p><s>Regular CHF 750</s><div class="v14-price">CHF 680</div><p class="v14-saving">Save CHF 70</p><p>Pay in full or in 2 installments<br><small class="v14-fees">CHF 700.20 total incl. fees · 2 × CHF 350.10</small></p><div class="v14-passactions"><button class="v14-btn abo-select-button" type="button" data-pass="pro" data-checkout="https://buy.stripe.com/3cIcN74xUa4s1F09z4dEs1j">Choose &amp; pay in full</button><button class="v14-btn abo-select-button v14-secondary" type="button" data-pass="pro-2" data-checkout="https://buy.stripe.com/9B65kF2pMfoM4Rc12ydEs1p">Choose &amp; pay in 2 parts</button></div></div></article>
 <article class="v14-card v14-featured"><div class="v14-body"><span class="v14-pill">Save 12%</span><h3>Master Elite</h3><p>4 Labs · 32 hours of training</p><s>Regular CHF 1,000</s><div class="v14-price">CHF 880</div><p class="v14-saving">Save CHF 120</p><p>Pay in full or in 2 installments<br><small class="v14-fees">CHF 905.82 total incl. fees · 2 × CHF 452.91</small></p><div class="v14-passactions"><button class="v14-btn abo-select-button" type="button" data-pass="elite" data-checkout="https://buy.stripe.com/6oU3cx5BY6Sg0AWeTodEs1k">Choose &amp; pay in full</button><button class="v14-btn abo-select-button v14-secondary" type="button" data-pass="elite-2" data-checkout="https://buy.stripe.com/3cI8wRc0m3G4fvQfXsdEs1o">Choose &amp; pay in 2 parts</button></div></div></article>
 <article class="v14-card"><div class="v14-body"><span class="v14-pill">Coming soon</span><h3>Master Complete</h3><p>5 Labs · 40 hours of training</p><s>Regular CHF 1,250</s><div class="v14-price">CHF 1,050</div><p class="v14-saving">Save CHF 200</p><p>The fifth Lab is planned for October. Date and booking details to be confirmed.<br><small class="v14-fees">Planned price · subject to confirmation</small></p><button class="v14-btn" type="button" disabled>Coming soon</button></div></article>
 </div><div class="v14-factbox"><h3>Your pass. Your training.</h3><ul class="v14-learning"><li>Choose from five planned eligible Labs; the September Dominican &amp; Sensual event counts as one Lab. The proposed October Dancers Lab date is not yet confirmed.</li><li>Pay in full or 2 installments</li><li>Pass prices and savings above are before checkout fees. Current final payments are shown on each available pass.</li><li>Teacher Education &amp; Show Team Lab excluded</li></ul></div></div></main>
-<footer class="pass-footer"><a class="wordmark" href="/">MASTERYLAB</a><span>Your journey. Your choice. Your mastery.</span></footer>
+<footer>
+<div class="container">
+<div class="footer-logo text-primary">MASTERYLAB</div>
+<div class="social-links">
+<a aria-label="Instagram" class="btn-outline social-icon" href="https://www.instagram.com/masterylab_official?igsh=MWZsMTdrcTZjOGc3cg%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z">
+</path>
+</svg>
+</a>
+<a aria-label="Facebook" class="btn-outline social-icon" href="https://www.facebook.com/profile.php?id=61583504608619&amp;mibextid=wwXIfr&amp;rdid=QUklf6J7nAVyyMVr&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17iq83iPgM%2F%3Fmibextid%3DwwXIfr%26ref%3D1" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+</path>
+</svg>
+</a>
+<a aria-label="YouTube" class="btn-outline social-icon" href="https://www.youtube.com/@Matrikstudio" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.017 3.017 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
+</path>
+</svg>
+</a>
+</div>
+<div style="margin-top: 1rem; font-size: 0.9rem;">
+<a href="/partners/" style="color: #D6001C; text-decoration: none; margin: 0 10px;">Partners</a> |
+                <a href="/terms-of-service/" style="color: #666; text-decoration: none; margin: 0 10px;">Terms of
+                    Service</a> |
+                <a href="/privacy-policy/" style="color: #666; text-decoration: none; margin: 0 10px;">Privacy
+                    Policy</a>
+</div>
+<p class="copy">© 2026 MasteryLab. All rights reserved. <br/>Designed for Dancers.</p>
+</div>
+</footer>
 <dialog id="lab-dialog" aria-labelledby="lab-dialog-title">
 <div class="lab-dialog-header"><div><span class="abo-kind">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
 <p id="lab-dialog-help" class="lab-dialog-help"></p>
@@ -107,5 +216,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
   });
 })();
 </script>
+<script src="/script.js?v=fix1" defer></script>
+<script src="/site-ui.js?v=20261230-logo" defer></script>
 </body>
 </html>
