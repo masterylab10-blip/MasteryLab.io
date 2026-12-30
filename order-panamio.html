@@ -256,12 +256,12 @@
 .order-site .order-shoe-frame>div:first-child{height:auto!important;aspect-ratio:1.55}
 .order-site #mainShoeImg{width:100%;height:100%;object-fit:contain;filter:none!important;transition:none!important}
 .order-site #shoeModelLabel{font:400 1.3rem/1.2 Anton,sans-serif!important;text-shadow:none!important;margin-top:.5rem!important}
-.order-site .order-models{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:0 0 1rem!important}
+.order-site .order-models{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;margin:0 0 1rem!important}
 .order-site .model-thumb-btn{border:1px solid rgba(255,255,255,.19)!important;border-radius:6px!important;background:#101014!important;box-shadow:none!important;min-width:0;padding:8px 3px!important}
 .order-site .model-thumb-btn:is(.active,:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important}
 .order-site .model-thumb-btn span{font:600 .75rem/1.35 Outfit,sans-serif!important;color:#fff!important}
 .order-site .product-price{margin:0 0 1rem!important}.order-site .price-discounted{font:400 2rem/1.2 Anton,sans-serif!important;color:#fff;text-shadow:none}
-.order-site .product-features{margin:0!important}.order-site .product-features li{padding-left:1.5rem;margin-bottom:.65rem;font:400 .95rem/1.45 Outfit,sans-serif;color:#c7c5ca}
+.order-site .order-features{margin-top:1.25rem}.order-site .order-features h3{font:400 1.35rem/1.2 Anton,sans-serif;margin:0 0 .8rem;text-transform:uppercase}.order-site .product-features{margin:0!important}.order-site .product-features li{padding-left:1.5rem;margin-bottom:.65rem;font:400 .95rem/1.45 Outfit,sans-serif;color:#c7c5ca}
 .order-site .product-features li::before{color:#ff4054;text-shadow:none;font-size:1rem}
 .order-site .order-layout>div:nth-child(2) h2{font:400 clamp(1.6rem,3vw,2.4rem)/1.15 Anton,sans-serif!important;margin:0 0 1rem!important;letter-spacing:normal}
 .order-site #manual-order-notice{background:#101014!important;border:1px solid rgba(255,255,255,.19)!important;border-radius:8px!important;padding:1.25rem!important}
@@ -326,11 +326,12 @@
                         </div>
 
                         <!-- Model Selection Thumbnails (Large) -->
-                        <div id="model-unavailable" hidden style="color:#c7c5ca;margin:0 0 .8rem;">This model is no longer available. Please choose an available model below.</div><div class="order-models" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div id="model-unavailable" hidden style="color:#c7c5ca;margin:0 0 .8rem;">This model is no longer available. Please choose an available model below.</div><div class="order-models" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
                             <button type="button" onclick="selectModel('Pure White', '/media/panamio_pure_white_bg.png', this)" class="model-thumb-btn active" aria-pressed="true" style="background: rgba(255,255,255,0.05); border: 1.5px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 8px 4px; cursor: pointer; transition: all 0.2s;">
                                 <img decoding="async" height="1024" width="1024" src="/media/site-optimized/panamio-pure-white-bg-76aec7-960.webp" alt="Pure White" style="width: 100%; height: 50px; object-fit: contain;" srcset="/media/site-optimized/panamio-pure-white-bg-76aec7-480.webp 480w, /media/site-optimized/panamio-pure-white-bg-76aec7-960.webp 960w, /media/site-optimized/panamio-pure-white-bg-76aec7-1024.webp 1024w" sizes="(max-width: 767px) 90vw, 700px">
                                 <span style="display: block; font-size: 0.75rem; color: #aaa; font-weight: 800; margin-top: 4px; letter-spacing: 0.5px;">WHITE</span>
                             </button>
+<button type="button" onclick="selectModel('Pink Low', '/media/site-optimized/panamio-pink-low.webp', this)" class="model-thumb-btn" aria-pressed="false"><img decoding="async" height="900" width="900" src="/media/site-optimized/panamio-pink-low.webp" alt="Pink Low" style="width:100%;height:50px;object-fit:contain;"><span style="display:block;margin-top:4px;">PINK</span></button>
                             <button type="button" onclick="selectModel('Shadow Black', '/media/panamio_shadow_bg.png', this)" class="model-thumb-btn" style="background: rgba(255,255,255,0.05); border: 1.5px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 8px 4px; cursor: pointer; transition: all 0.2s;">
                                 <img decoding="async" height="1024" width="1024" src="/media/site-optimized/panamio-shadow-bg-227744-960.webp" alt="Shadow" style="width: 100%; height: 50px; object-fit: contain;" srcset="/media/site-optimized/panamio-shadow-bg-227744-480.webp 480w, /media/site-optimized/panamio-shadow-bg-227744-960.webp 960w, /media/site-optimized/panamio-shadow-bg-227744-1024.webp 1024w" sizes="(max-width: 767px) 90vw, 700px">
                                 <span style="display: block; font-size: 0.75rem; color: #aaa; font-weight: 800; margin-top: 4px; letter-spacing: 0.5px;">SHADOW</span>
@@ -346,12 +347,7 @@
 
                         </div>
 
-                        <ul class="product-features" style="margin-bottom: 2.5rem;">
-                            <li><strong>Authentic Suede Sole:</strong> Engineered specifically for smooth spins, pivots, and slides on wood floors.</li>
-                            <li><strong>Streetwear Vibe:</strong> Fashion-forward sneaker look that transitions flawlessly from city streets to social clubs.</li>
-                            <li><strong>Cushioned Insole:</strong> Anatomically padded support, allowing you to dance for hours with zero fatigue.</li>
-                            <li><strong>Perfect Fit:</strong> Handmade with high-grade breathable material that shapes securely to your feet.</li>
-                        </ul>
+                        
 
                         </div>
 
@@ -472,6 +468,12 @@
                             </button>
 
                         </form>
+                        <div class="order-features"><h3>Product features</h3><ul class="product-features" style="margin-bottom: 2.5rem;">
+                            <li><strong>Dance sole:</strong> Two spin points designed to support smooth turns and movement.</li>
+                            <li><strong>Streetwear Vibe:</strong> Fashion-forward sneaker look that transitions flawlessly from city streets to social clubs.</li>
+                            <li><strong>Cushioned Insole:</strong> Cushioned support for extended dance sessions.</li>
+                            <li><strong>Perfect Fit:</strong> Adjustable laces for a secure fit.</li>
+                        </ul></div>
                     </div>
                 </div>
             </div>
@@ -530,6 +532,7 @@
             if (contact) contact.href = 'https://wa.me/41778050286?text=' + encodeURIComponent('Hello MasteryLab, I would like to order Pana Mio ' + modelName + ' dance shoes (CHF 129 per pair). Please let me know how to confirm my order.');
             document.getElementById('shoeModelLabel').textContent = modelName.toUpperCase();
             document.getElementById('selectedShoeModel').value = modelName;
+            if (document.getElementById('model-unavailable') && document.querySelector('.model-thumb-btn.active') !== btn) document.getElementById('model-unavailable').hidden = true;
 
             document.querySelectorAll('.model-thumb-btn').forEach(b => {
                 b.classList.toggle('active', b === btn);
@@ -574,7 +577,7 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             const form = document.getElementById('orderForm');
-            const modelKeys = ['white','shadow','stealth'];
+            const modelKeys = ['white','pink','shadow','stealth'];
             const requestedModel = new URLSearchParams(window.location.search).get('model');
             const modelIndex = modelKeys.indexOf(requestedModel);
             if (requestedModel && modelIndex < 0) document.getElementById('model-unavailable').hidden = false;
