@@ -308,9 +308,16 @@
 #other-labs .grouped-dancers-card{position:relative}
 #other-labs .grouped-dancers-card .other-lab-link::after{content:"";position:absolute;inset:0;z-index:1}
 #other-labs .grouped-dancers-card:focus-within{border-color:var(--lab-accent)}
-#other-labs .dancers-programme-dates{display:grid;gap:8px;margin:0 0 16px}
-#other-labs .dancers-programme-dates a{position:relative;z-index:3;min-height:44px;display:flex;align-items:center;padding:8px 12px;border:1px solid color-mix(in srgb,var(--lab-accent) 60%,#292931);border-radius:5px;color:var(--lab-accent);font:700 .92rem/1.4 Outfit,sans-serif;text-decoration:none}
-#other-labs .dancers-programme-dates a:hover,#other-labs .dancers-programme-dates a:focus-visible{background:color-mix(in srgb,var(--lab-accent) 15%,#101014);outline:2px solid var(--lab-accent);outline-offset:2px}
+#other-labs .dancers-programme-dates{display:grid;gap:0;margin:0 0 .45rem}
+#other-labs .dancers-programme-dates a{position:relative;z-index:3;min-height:26px;display:flex;align-items:center;color:inherit;font:inherit;line-height:1.4;text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px}
+#other-labs .dancers-programme-dates a:hover,#other-labs .dancers-programme-dates a:focus-visible{color:var(--lab-accent);outline:2px solid var(--lab-accent);outline-offset:2px}
+@media(min-width:1200px){
+#other-labs>.container{width:calc(100% - 64px);max-width:1760px}
+#other-labs .other-labs-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:none;gap:clamp(.8rem,1.25vw,1.25rem)}
+#other-labs .other-lab-card{min-width:0;width:100%;max-width:none}
+#other-labs .other-lab-detail{padding:clamp(.8rem,1.05vw,1.1rem)}
+#other-labs .other-lab-card h3{font-size:clamp(1.25rem,1.55vw,1.65rem)}
+}
 </style>
 <style id="contact-ux">
 #contact .contact-intro{margin-bottom:1.75rem}
@@ -417,7 +424,7 @@
 </section>
 
 <section id="other-labs" aria-labelledby="other-labs-heading"><div class="container"><div class="other-labs-heading"><h2 id="other-labs-heading">DANCERS LABS 2027</h2><p>Explore our open-level dance training experiences in Switzerland:<br>technique, styling, partnerwork, performance and musicality.</p></div><div class="other-labs-grid">
-<article class="other-lab-card grouped-dancers-card" data-lab-color="dancers"><div class="other-lab-picture planned-lab-picture"><img src="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp" srcset="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-480.webp 480w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp 960w" sizes="(max-width:680px) 90vw,475px" alt="Ale &amp; Xidan · Aitor &amp; Sara" loading="lazy" decoding="async" width="960" height="960"></div><div class="other-lab-detail"><h3>Bachata Sensual Dancers Lab</h3><p class="other-lab-artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="other-lab-date">8h per Lab</p><div class="dancers-programme-dates" aria-label="Choose a Dancers Lab date"><a href="#dancers-lab">6–7 February 2027 · Next Lab</a><a href="/bachata-dancers-lab-october-2027/#lab-start">30–31 October 2027 · Proposed</a></div><a class="other-lab-link" href="#dancers-lab">EXPLORE THE LAB →</a></div></article>
+<article class="other-lab-card grouped-dancers-card" data-lab-color="dancers"><div class="other-lab-picture planned-lab-picture"><img src="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp" srcset="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-480.webp 480w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp 960w" sizes="(max-width:680px) 90vw,475px" alt="Ale &amp; Xidan · Aitor &amp; Sara" loading="lazy" decoding="async" width="960" height="960"></div><div class="other-lab-detail"><h3>Bachata Sensual Dancers Lab</h3><div class="dancers-programme-dates other-lab-date" aria-label="Choose a Dancers Lab date"><a href="#dancers-lab" aria-label="6–7 February 2027, 8 hours, next Lab">6–7 Feb 2027 · 8h</a><a href="/bachata-dancers-lab-october-2027/#lab-start" aria-label="30–31 October 2027, proposed date">30–31 Oct 2027 · Proposed</a></div><p class="other-lab-artists">Ale &amp; Xidan · Aitor &amp; Sara</p><a class="other-lab-link" href="#dancers-lab">EXPLORE THE LAB →</a></div></article>
 
 <a class="other-lab-card" href="/michael-mayra-2027/#lab-start" data-lab-color="gold"><div class="other-lab-picture" style="--card-pos:50% 36%"><img src="/media/site-optimized/mym-2027-cover-new-4abfc5-960.webp" alt="Technique Lab Vol. 3 · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><h3>Technique Lab Vol. 3</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend · 8h</p><p class="other-lab-artists">Michael &amp; Mayra</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
 <a class="other-lab-card" href="/michael-mayra-show-team-2027/#lab-start" data-lab-color="gold"><div class="other-lab-picture" style="--card-pos:50% 25%"><img src="/media/site-optimized/michael-mayra-artists-real-b4a27d-1600.webp" alt="Show Team Lab · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><h3>Show Team Lab</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra<br>Further details coming soon</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
