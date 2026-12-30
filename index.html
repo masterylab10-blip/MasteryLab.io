@@ -126,6 +126,11 @@
 @media(max-width:560px){.other-lab-card{flex-basis:100%}.other-labs-grid{gap:1rem}.other-lab-picture{aspect-ratio:4/3}.other-lab-detail{padding:1rem}.other-lab-card h3{font-size:1.55rem}}
 </style>
 <style id="teacher-home-style">
+/* Enlarge both Michael & Mayra cards without cropping faces. */
+#other-labs .other-lab-card:is([href="/michael-mayra-2027/"],[href="/michael-mayra-show-team-2027/"]) .other-lab-picture{aspect-ratio:1/1}
+#other-labs .other-lab-card[href="/michael-mayra-2027/"] .other-lab-picture img{object-fit:contain;object-position:center}
+#other-labs .other-lab-card[href="/michael-mayra-show-team-2027/"] .other-lab-picture img{object-fit:cover;object-position:50% 50%}
+
 .teacher-nav-link{border-color:#b8a0e2!important;color:#d7c4ff!important}
 .education-hero-card h3{color:#c4adf5!important}
 #teacher-education{scroll-margin-top:calc(var(--nav-height,85px) + 20px)}
