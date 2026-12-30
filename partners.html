@@ -51,7 +51,7 @@
 .partners-site .partners-hero h1{font:400 clamp(2.35rem,4.8vw,3.6rem)/1.12 Anton,sans-serif!important;margin:0 0 1rem!important;text-transform:uppercase}
 .partners-site .partners-hero p{font:400 1.1rem/1.55 Outfit,sans-serif;color:#c7c5ca;max-width:760px;margin:0 auto}
 .partners-site .partners-shell{width:min(1260px,100%);margin:0 auto;padding:0 clamp(1rem,3vw,2rem) clamp(1.75rem,3.5vw,3rem);box-sizing:border-box}
-.partners-site .partners-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partners-site .partners-cards{padding:0!important;margin:0!important;border:0!important;background:transparent!important;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .partners-site .partners-card{display:flex;flex-direction:column;min-width:0;background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;padding:clamp(.9rem,1.8vw,1.25rem);text-align:center;transition:border-color .2s}
 .partners-site .partners-card:is(:hover,:focus-within){border-color:#ff4054}
 .partners-site .partners-logo{aspect-ratio:1.45;background:#09090d;border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1rem}
@@ -60,7 +60,7 @@
 .partners-site .partners-card h2{font:400 clamp(1.25rem,1.85vw,1.6rem)/1.2 Anton,sans-serif;color:#fff;margin:0 0 .6rem;text-transform:none}
 .partners-site .partners-card p{font:400 .95rem/1.5 Outfit,sans-serif;color:#c7c5ca;margin:0 0 1rem}
 .partners-site .partners-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:6px;margin-top:auto}
-.partners-site :is(.partners-link,.partners-contact){display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:.65rem .8rem;background:#101014;border:1px solid rgba(255,255,255,.30);border-radius:6px;color:#fff;font:600 .83rem/1.25 Outfit,sans-serif;text-decoration:none;transition:border-color .2s,background-color .2s}
+.partners-site :is(.partners-link,.partners-contact){display:inline-flex;align-items:center;justify-content:center;height:42px;min-height:42px;box-sizing:border-box;padding:.55rem .8rem;background:#101014;border:1px solid rgba(255,255,255,.30);border-radius:6px;color:#fff;font:600 .83rem/1.25 Outfit,sans-serif;text-decoration:none;transition:border-color .2s,background-color .2s}
 .partners-site :is(.partners-link,.partners-contact):is(:hover,:focus-visible){border-color:#ff4054;background:rgba(214,0,28,.12);color:#fff;outline-color:#ff4054}
 .partners-site .partners-invitation{text-align:center;margin:clamp(1.6rem,3.5vw,2.5rem) 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12)}
 .partners-site .partners-invitation h2{font:400 clamp(1.6rem,3vw,2.4rem)/1.15 Anton,sans-serif;color:#fff;margin:0 0 .6rem;text-transform:uppercase}
@@ -98,7 +98,7 @@
 <main class="partners-page">
 <header class="partners-hero"><h1>Our Partners</h1><p>Meet the collaborators who support our dance community, educational experiences and creative projects.</p></header>
 <div class="partners-shell">
-<section class="partners-cards" id="partners" aria-label="MasteryLab partners"><article class="partners-card"><div class="partners-logo"><picture>
+<section class="partners-cards" id="partner-directory" aria-label="MasteryLab partners"><article class="partners-card"><div class="partners-logo"><picture>
 <source media="(max-width: 480px)" srcset="/media/partner-axcent-new-small.webp" type="image/webp"/>
 <source media="(max-width: 800px)" srcset="/media/partner-axcent-new-medium.webp" type="image/webp"/>
 <source srcset="/media/partner-axcent-new-large.webp" type="image/webp"/><img decoding="async" height="645" width="1024" alt="Axcent Dance" class="partner-logo" loading="lazy" src="/media/partner-axcent-new.webp"/>
