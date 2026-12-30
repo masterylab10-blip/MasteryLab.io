@@ -99,9 +99,9 @@
     "id": "dominican-teachers-2027",
     "title": "Bachata Dominican Teacher Education",
     "artists": "Angela Mariano",
-    "dateLabel": "19–20 June 2027 · Weekend 01",
+    "dateLabel": "19–20 June 2027",
     "url": "/bachata-dominican-teacher-education/#lab-start",
-    "description": "Weekend 01 of a 15-hour professional education programme in Dominican Bachata. Weekend 02 date to be confirmed.",
+    "description": "15 hours of professional education in Dominican Bachata, musicality, movement and teaching methodology over one weekend.",
     "aboEligible": false,
     "openLevel": false,
     "dateStatus": "confirmed",
@@ -110,7 +110,7 @@
     "startDate": "2027-06-19",
     "endDate": "2027-06-20",
     "durationHours": 15,
-    "durationScope": "total programme"
+    "durationScope": "one educational weekend"
   },
   {
     "id": "styling-2027",
