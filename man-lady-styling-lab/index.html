@@ -380,14 +380,14 @@
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 14rem),1fr));gap:1rem;">
     <article>
       <h3>Regular Ticket — Solo</h3>
-      <p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong></p>
+      <p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 257.55 total incl. fees</span></p>
       <p>One Leader or Follower.</p>
       <button type="button" class="btn btn-primary" onclick="openModalWithTicket('regular_solo')">REGISTER SOLO</button>
     </article>
     <article>
       <h3>Regular Ticket — Couple</h3>
-      <p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong></p>
-      <p>One Leader and one Follower. Save CHF 10 per person compared with two solo tickets.</p>
+      <p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 494.22 total incl. fees</span></p>
+      <p>One Leader and one Follower. Save CHF 10 per person compared with two solo tickets (before fees).</p>
       <button type="button" class="btn btn-primary" onclick="openModalWithTicket('regular_couple')">REGISTER AS A COUPLE</button>
     </article>
   </div>
@@ -428,7 +428,7 @@
 <button class="modal-close" onclick="closeModal()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; color: #888; font-size: 2rem; cursor: pointer; line-height: 1; transition: color 0.3s;">×</button>
 <div class="text-center" style="margin-bottom: 2rem;">
 <h3 style="font-family: 'Anton'; font-size: 2rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px; text-transform: uppercase;">Register Now</h3>
-<p style="color: #aaa; font-size: 0.9rem; margin: 0;">Fill out your details to secure your spot.</p>
+<p style="color: #aaa; font-size: 0.9rem; margin: 0;">Fill out your details to secure your spot.</p><p id="stylingCheckoutTotal" style="color:#fff;font-size:.9rem;font-weight:600;margin:.5rem 0 0;"></p>
 </div>
 <form class="reg-form" id="regForm" onsubmit="submitForm(event)" style="display: flex; flex-direction: column; gap: 1rem;">
 <input name="event" type="hidden" value="Man-Lady Styling Lab 2027"/>
@@ -511,6 +511,7 @@
             }
 
             stylingSyncPartnerFields();
+            document.getElementById('stylingCheckoutTotal').textContent = type === 'regular_couple' ? 'Checkout total: CHF 494.22 incl. fees' : (type === 'regular_solo' ? 'Checkout total: CHF 257.55 incl. fees' : '');
             document.getElementById('regModal').style.display = 'flex';
             document.body.style.overflow = 'hidden'; // Prevent scrolling behind modal
         }

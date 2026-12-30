@@ -16,11 +16,13 @@
     "tickets": {
       "couple": {
         "price": 480,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 494.22
       },
       "solo": {
         "price": 250,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 257.55
       }
     }
   },
@@ -49,11 +51,13 @@
     "tickets": {
       "couple": {
         "price": 480,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 494.22
       },
       "solo": {
         "price": 250,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 257.55
       }
     },
     "openLevel": true,
@@ -102,11 +106,13 @@
     "tickets": {
       "couple": {
         "price": 480,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 494.22
       },
       "solo": {
         "price": 250,
-        "currency": "CHF"
+        "currency": "CHF",
+        "totalIncludingFees": 257.55
       }
     }
   },
