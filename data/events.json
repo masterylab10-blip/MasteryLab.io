@@ -92,6 +92,21 @@
     "endDate": "2027-06-13"
   },
   {
+    "id": "dominican-teachers-2027",
+    "title": "Bachata Dominican Teacher Education",
+    "artists": "Angela Mariano",
+    "dateLabel": "19–20 June 2027 · Weekend 01",
+    "url": "/bachata-dominican-teacher-education/",
+    "description": "Weekend 01 of a 15-hour professional education programme in Dominican Bachata. Weekend 02 date to be confirmed.",
+    "aboEligible": false,
+    "openLevel": false,
+    "dateStatus": "confirmed",
+    "bookingStatus": "coming_soon",
+    "linkLabel": "EXPLORE THE PROGRAMME →",
+    "startDate": "2027-06-19",
+    "endDate": "2027-06-20"
+  },
+  {
     "id": "styling-2027",
     "title": "Men & Lady Styling Lab",
     "artists": "Gloria & Micka · Angela Mariano & Ramon",
@@ -174,18 +189,5 @@
     "anchor": "dancers-oct-2027",
     "linkLabel": "EXPLORE THE LAB →",
     "artistStatus": "tentative"
-  },
-  {
-    "id": "dominican-teachers-2027",
-    "title": "Bachata Dominican Teacher Education",
-    "artists": "Angela Mariano",
-    "dateLabel": "2027 · 2 educational weekends · dates to be confirmed",
-    "url": "/bachata-dominican-teacher-education/",
-    "description": "15 hours of professional education in Dominican Bachata music, culture, movement and teaching methodology.",
-    "aboEligible": false,
-    "openLevel": false,
-    "dateStatus": "tentative",
-    "bookingStatus": "coming_soon",
-    "linkLabel": "EXPLORE THE PROGRAMME →"
   }
 ]
