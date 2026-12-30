@@ -352,11 +352,23 @@
 .home-page #partners .partner-card:is(:hover,:focus-visible,:focus-within){border-color:#ff4054!important}
 </style>
 <style id="september-stacked-lineup">
-/* Two rows composed from the original flyer pixels; no regenerated faces or names. */
-#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .september-lineup-picture{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1%;background:radial-gradient(ellipse at 50% 32%,#4b1019 0%,#15080b 59%,#0b0b0e 100%);overflow:hidden}
-#other-labs .september-lineup-row{flex:none;background-image:url('/media/dominican-sensual-lab-2027-960.webp');background-repeat:no-repeat;background-position-y:28.78%}
-#other-labs .september-lineup-row.lineup-top{width:100%;aspect-ratio:565/262;background-size:169.9115% auto;background-position-x:0%}
-#other-labs .september-lineup-row.lineup-bottom{width:69.9115%;aspect-ratio:395/262;background-size:243.038% auto;background-position-x:100%}
+/* Same square portrait-and-red-wings visual as the other Dancers Labs.
+   Both portrait rows are unmodified crops of the original official flyer. */
+#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .september-lineup-picture{
+ aspect-ratio:1/1;display:block;position:relative;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 32%,#3c1017 0%,#15080b 57%,#09090c 100%);
+}
+#other-labs .september-lineup-row{
+ position:absolute;left:50%;transform:translateX(-50%);background-image:url('/media/dominican-sensual-lab-2027-960.webp');
+ background-repeat:no-repeat;background-position-y:28.78%;clip-path:inset(0 0 26% 0);
+}
+#other-labs .september-lineup-row.lineup-top{top:1%;width:100%;aspect-ratio:565/262;background-size:169.9115% auto;background-position-x:0%}
+#other-labs .september-lineup-row.lineup-bottom{top:35%;width:69.9115%;aspect-ratio:395/262;background-size:243.038% auto;background-position-x:100%;clip-path:inset(0 0 15% 0)}
+#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .september-lineup-picture:after{
+ content:"";display:block;position:absolute;z-index:2;inset:auto 8% 1%;aspect-ratio:294/150;
+ background:url('/media/masterylab-header-wings-optimized.webp') center top/157.5% auto no-repeat;
+ pointer-events:none;filter:drop-shadow(0 5px 8px rgba(0,0,0,.55));
+}
 </style>
 <style id="teacher-card-white-copy">
 .home-page #teacher-education .teacher-home-card[data-lab-color] :is(.teacher-home-artists,.teacher-home-date,.teacher-programme-dates a),
