@@ -5,7 +5,7 @@
 <script src="/clean-urls.js?v=1"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Education Journal | MasteryLab</title>
+<title>Bachata Knowledge Hub | MasteryLab Switzerland</title>
 <link href="/style.css?v=16" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/media/favicon.png" rel="icon" type="image/png"/>
@@ -14,8 +14,8 @@
 <script src="/site-ui.js?v=20261230-logo" defer></script>
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Education Journal | MasteryLab">
-<meta property="og:description" content="Explore the MasteryLab Education Journal for ideas and insights about dance training, technique, teaching and community.">
+<meta property="og:title" content="Bachata Knowledge Hub | MasteryLab Switzerland">
+<meta property="og:description" content="Explore Bachata history, culture, styles, musicality, technique, teaching methodology and a dance glossary in the MasteryLab Knowledge Hub.">
 <meta property="og:url" content="https://masterylab.ch/education-journal/">
 <meta property="og:image" content="https://masterylab.ch/media/logo-wings-large.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@
 
 
 
-<meta name="description" content="Explore the MasteryLab Education Journal for ideas and insights about dance training, technique, teaching and community.">
+<meta name="description" content="Explore Bachata history, culture, styles, musicality, technique, teaching methodology and a dance glossary in the MasteryLab Knowledge Hub.">
 <link rel="stylesheet" href="/passes.css">
 <style id="journal-shared-navigation">
 @media (min-width:1280px) {
@@ -77,6 +77,50 @@
 @media(max-width:600px){.journal-page .journal-card-grid{grid-template-columns:1fr}.journal-page .journal-partner-card{gap:16px}.journal-page .journal-header{padding-top:calc(var(--nav-height,85px) + 16px)}.journal-page .journal-instrument{gap:12px}}
 @media(prefers-reduced-motion:reduce){.journal-page .journal-card,.journal-page .journal-partner-card{transition:none}}
 </style>
+<style id="knowledge-hub-design">
+.journal-page .knowledge-hub .journal-header{padding-bottom:clamp(1.5rem,3vw,2rem)}
+.journal-page .knowledge-hub .journal-header p{max-width:720px}
+.journal-page .hub-overview{max-width:1150px;padding-bottom:clamp(1.75rem,3vw,2.5rem)}
+.hub-overview-title{font:400 clamp(1.65rem,3vw,2.2rem)/1.1 Anton,sans-serif;text-align:center;text-transform:uppercase;margin:0 0 1rem}
+.hub-topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hub-topic{display:flex;flex-direction:column;gap:7px;background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;padding:clamp(16px,2vw,24px);color:#fff;text-decoration:none;transition:border-color .2s;min-width:0}
+.hub-topic h3{font:400 clamp(1.35rem,2vw,1.65rem)/1.15 Anton,sans-serif;color:#ff4054;text-transform:uppercase;margin:0}
+.hub-topic p{font:400 .98rem/1.4 Outfit,sans-serif;color:#ccc;margin:0 0 .25rem}
+.hub-topic-link{font:700 .84rem/1.3 Outfit,sans-serif;color:#ff4054;text-transform:uppercase;margin-top:auto}
+.hub-topic:is(:hover,:focus-visible){border-color:#ff4054;color:#fff}
+.hub-topic:is(:hover,:focus-visible) .hub-topic-link{text-decoration:underline;text-underline-offset:4px}
+.hub-container{max-width:1150px}
+.hub-section{scroll-margin-top:0}
+.hub-sources{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;margin:1rem auto 0;color:#aaa;font:400 .9rem/1.4 Outfit,sans-serif;text-align:center}
+.hub-source{color:#eee;text-decoration:underline;text-underline-offset:3px;font:500 .9rem/1.45 Outfit,sans-serif}
+.hub-source:is(:hover,:focus-visible){color:#ff4054}
+.hub-cta{--hub-accent:#ff4054;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;padding:clamp(18px,2vw,24px);margin:1rem 0 0;transition:border-color .2s}
+.hub-cta h3{font:400 clamp(1.35rem,2vw,1.75rem)/1.15 Anton,sans-serif;color:var(--hub-accent);text-transform:uppercase;margin:0 0 .4rem}
+.hub-cta p{font:400 .98rem/1.45 Outfit,sans-serif;color:#ccc;margin:0;max-width:660px}
+.hub-cta:is(:hover,:focus-within){border-color:var(--hub-accent)}
+.hub-teacher-cta{--hub-accent:#c4adf5}
+.journal-page .hub-teacher-cta .journal-button:is(:hover,:focus-visible){border-color:#c4adf5!important;background:rgba(196,173,245,.12)!important}
+.hub-instrument-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.hub-practice{margin-top:1.5rem}
+.hub-practice>h3{font:400 clamp(1.5rem,2.5vw,2rem)/1.2 Anton,sans-serif;text-transform:uppercase;margin:0 0 .8rem;text-align:center}
+.hub-practice-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.hub-search{max-width:750px;margin:0 auto 1.3rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;align-items:center}
+.hub-search label{grid-column:1/-1;font:600 .9rem Outfit,sans-serif}
+.hub-search input{min-width:0;width:100%;background:#101014;border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:12px 15px;color:white;font:400 1rem Outfit,sans-serif}
+.hub-search input:focus{outline:2px solid #ff4054;outline-offset:2px}
+.hub-search p{margin:0;font:500 .9rem Outfit,sans-serif;color:#ccc;white-space:nowrap}
+.hub-glossary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0}
+.hub-term{padding:16px!important}
+.hub-term[hidden],#hub-glossary-empty[hidden]{display:none!important}
+.hub-term dt{font:600 1rem/1.3 Outfit,sans-serif;color:#fff;margin:0 0 .4rem}
+.hub-term dd{font:400 .94rem/1.45 Outfit,sans-serif;color:#c7c5ca;margin:0}
+#hub-glossary-empty{text-align:center;color:#ccc}
+.hub-partner .journal-partner-card h2{font:400 clamp(1.55rem,2.5vw,2.1rem)/1.2 Anton,sans-serif;margin:.5rem 0 .65rem}
+@media(max-width:980px){.hub-instrument-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hub-practice-grid,.hub-topic-grid,.hub-glossary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hub-instrument-grid,.hub-practice-grid,.hub-glossary-grid{grid-template-columns:1fr}.hub-topic-grid{gap:10px}.hub-topic{padding:12px}.hub-topic h3{font-size:1.15rem}.hub-topic p{font-size:.88rem}.hub-topic-link{font-size:.75rem}.hub-cta .journal-button{width:100%}}
+@media(max-width:350px){.hub-topic-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hub-topic,.hub-cta{transition:none}}
+</style>
 </head>
 <body class="journal-page" style="background: #050505; color: white;">
 <!-- Navigation -->
@@ -105,183 +149,27 @@
 </div>
 </div>
 </nav>
-<!-- Header -->
-<header class="container journal-header">
-<h1 class="glow-white-premium" style="font-family: 'Anton'; font-size: clamp(3rem, 8vw, 6rem); line-height: 1; margin: 1rem 0;">EDUCATION
-            JOURNAL</h1>
-<p style="color: #aaa; max-width: 600px; margin: 0 auto; font-size: 1.2rem;">
-            This page offers dance educational info and updates that are important to know and to master from every
-            second week from well trusted resources.
-        </p>
-</header>
-
-<!-- Hub Credits -->
-<section class="container journal-partner">
-    <div class="journal-partner-card">
-        <div style="max-width: 600px;">
-            <span class="journal-partner-label">Educational Partner</span>
-            <h3 style="font-family: 'Anton'; font-size: 2.5rem; color: #fff; margin: 0.5rem 0 1rem; letter-spacing: 1px;">AXCENT DANCE</h3>
-            <p style="color: #ccc; font-size: 1.1rem; line-height: 1.6; margin-bottom: 1rem;">
-                This journal is curated by <strong>Ale & Xidan</strong> and provided in partnership with Axcent Dance.
-                Axcent Dance is a premier Bachata and Salsa dance school located in Zurich Altstetten, dedicated to fostering talent, technique, and community for dancers of all levels.
-            </p>
-        </div>
-        <div style="text-align: center;">
-            <a href="https://axcentdance.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline ticket-shape journal-button">VISIT AXCENT DANCE</a>
-        </div>
-    </div>
-</section>
-
-<!-- Roots of Bachata Section -->
-<section class="journal-section" id="history">
-    <div class="container" style="position: relative; z-index: 2; max-width: 1100px; margin: 0 auto;">
-        <div class="journal-section-heading">
-            <h2 class="glow-white-premium" style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1;">
-                HISTORY & ORIGINS
-            </h2>
-            <p style="font-size: 1.1rem; color: #ccc; max-width: 800px; line-height: 1.6; margin-top: 1rem;">
-                Bachata originated in the rural neighborhoods of the Dominican Republic in the early 1960s. Initially, it was known as "amargue" (bitterness) music, reflecting themes of heartbreak, loss, and longing.
-            </p>
-        </div>
-
-        <div class="journal-card-grid">
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">THE ORIGINS</h3>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
-                    Born in the Dominican Republic in the early 1960s after the fall of the Trujillo dictatorship. Its roots trace back to the Cuban Bolero, Son, and Troubadour traditions, infused with Dominican flair.
-                </p>
-            </div>
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">THE PROHIBITION</h3>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
-                    Originally known as <em>música de amargue</em> (music of bitterness), it was socially prohibited, stigmatized as "low-class," and banned from mainstream radio for decades. Yet, the people loved it.
-                </p>
-            </div>
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin-bottom: 1rem; letter-spacing: 1px;">GLOBAL RISE</h3>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6; margin-bottom: 0;">
-                    From Juan Luis Guerra's Grammy-winning <em>Bachata Rosa</em> to Aventura modernizing the genre, Bachata conquered the world. In 2019, it was declared an Intangible Cultural Heritage of Humanity by UNESCO.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Styles Explained Section -->
-<section class="journal-section" id="styles">
-    <div class="container" style="max-width: 1100px; margin: 0 auto;">
-        <div class="journal-section-heading">
-            <h2 style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1; color: #fff;">
-                BACHATA STYLES EXPLAINED
-            </h2>
-            <p style="font-size: 1.1rem; color: #ccc; max-width: 800px; margin: 1rem auto 0; line-height: 1.6;">
-                As Bachata spread across the globe, it evolved into distinct styles. Mastering each style is essential to becoming a complete dancer.
-            </p>
-        </div>
-
-        <div class="journal-card-grid">
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">DOMINICAN (TRADITIONAL)</h3>
-                <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Roots.</p>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">The original style danced in the DR. It focuses heavily on footwork rather than turns.</p>
-                <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
-                    <li><strong>Music:</strong> Faster tempo, guitar-dominated, raw acoustic sound.</li>
-                    <li><strong>Movement:</strong> Focus on footwork (steps), playful syncopations, and hip movement.</li>
-                    <li><strong>Connection:</strong> Open or close position, focusing on rhythmic partnership.</li>
-                </ul>
-            </div>
-
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA SENSUAL</h3>
-                <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Evolution.</p>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">Created in Cádiz, Spain, by Korke & Judith. It interprets the music through body isolations and waves.</p>
-                <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
-                    <li><strong>Music:</strong> Modern, melodic remixes or pop, with less heavy guitar.</li>
-                    <li><strong>Movement:</strong> Flowy body isolations, waves, and circular movements.</li>
-                    <li><strong>Connection:</strong> Close contact position, leading through frame and body points.</li>
-                </ul>
-            </div>
-
-            <div class="journal-card">
-                <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #ff4054; margin-bottom: 0.5rem; letter-spacing: 1px;">BACHATA FUSION</h3>
-                <p style="color: #fff; font-weight: bold; margin-bottom: 1rem; font-family: 'Outfit';">The Bridge.</p>
-                <p style="color: #aaa; font-size: 1rem; line-height: 1.6;">It incorporates the turn patterns of Salsa and the basic steps of Traditional Bachata.</p>
-                <ul style="color: #aaa; padding-left: 1.2rem; margin-top: 1rem; line-height: 1.6;">
-                    <li><strong>Music:</strong> Urban fusion, incorporating R&B, Pop, and Hip-Hop elements.</li>
-                    <li><strong>Movement:</strong> Turn patterns, cross-body leads, and intricate arm work.</li>
-                    <li><strong>Connection:</strong> Dynamic interplay, frequently switching between open and closed holds.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Musicality Section -->
-<section class="journal-section" id="musicality">
-    <div class="container" style="position: relative; z-index: 2; max-width: 1100px; margin: 0 auto;">
-        <div class="journal-section-heading">
-            <h2 style="font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; line-height: 1.1; color: #fff;">
-                MUSICALITY & INSTRUMENTS
-            </h2>
-            <p style="font-size: 1.1rem; color: #ccc; max-width: 800px; line-height: 1.6; margin-top: 1rem;">
-                Bachata music is driven by a specific set of instruments. Learning to listen to them allows you to predict the music and dance "in the pocket."
-            </p>
-        </div>
-
-        <div class="journal-instrument-grid">
-            <div class="journal-card journal-instrument">
-                <span class="journal-instrument-index" aria-hidden="true">01</span>
-                <div>
-                    <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">REQUINTO (LEAD GUITAR)</h3>
-                    <p style="color: #aaa; line-height: 1.6; margin: 0;">The melodic leader. It plays the intro, the solos, and sets the mood. Dancers often follow the Requinto with their footwork.</p>
-                </div>
-            </div>
-
-            <div class="journal-card journal-instrument">
-                <span class="journal-instrument-index" aria-hidden="true">02</span>
-                <div>
-                    <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">SEGUNDA (RHYTHM GUITAR)</h3>
-                    <p style="color: #aaa; line-height: 1.6; margin: 0;">Adds syncopation and harmony. It supports the Requinto and fills the rhythmic space.</p>
-                </div>
-            </div>
-
-            <div class="journal-card journal-instrument">
-                <span class="journal-instrument-index" aria-hidden="true">03</span>
-                <div>
-                    <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">BASS (BAJO)</h3>
-                    <p style="color: #aaa; line-height: 1.6; margin: 0;">The heartbeat. It usually plays on beats 1, 3, and 4 (often holding the 4). It drives the energy and signals section changes.</p>
-                </div>
-            </div>
-
-            <div class="journal-card journal-instrument">
-                <span class="journal-instrument-index" aria-hidden="true">04</span>
-                <div>
-                    <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">BONGO</h3>
-                    <p style="color: #aaa; line-height: 1.6; margin: 0;">The rhythmic engine. The heavy hit on the 4th beat (the "Macho" drum) is what gives Bachata its drive.</p>
-                </div>
-            </div>
-
-            <div class="journal-card journal-instrument">
-                <span class="journal-instrument-index" aria-hidden="true">05</span>
-                <div>
-                    <h3 style="font-family: 'Anton'; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; letter-spacing: 1px;">GÜIRA</h3>
-                    <p style="color: #aaa; line-height: 1.6; margin: 0;">The metal scraper. It keeps the timing and adds the high-frequency texture that makes the music danceable.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Footer CTA -->
-<section class="journal-cta">
-    <div class="container" style="position: relative; z-index: 2;">
-        <h2 style="font-family: 'Anton'; font-size: 2.5rem; margin-bottom: 2rem; text-transform: uppercase;">WANT TO DIVE DEEPER?</h2>
-        <a href="https://axcentdance.com/education" target="_blank" rel="noopener noreferrer" class="btn btn-outline ticket-shape journal-button">
-            EXPLORE THE FULL AXCENT KNOWLEDGE HUB
-        </a>
-    </div>
-</section>
-
+<!-- Knowledge Hub -->
+<main class="knowledge-hub"><header class="container journal-header"><h1 class="glow-white-premium">BACHATA KNOWLEDGE HUB</h1><p>Understand the roots. Hear the music. Master the movement. A curated learning resource for dancers and educators who want to go beyond steps.</p></header>
+<section class="container hub-overview" aria-labelledby="hub-overview-title"><h2 class="hub-overview-title" id="hub-overview-title">Explore the knowledge areas</h2><div class="hub-topic-grid"><a class="hub-topic" href="#history"><h3>History &amp; Culture</h3><p>Dominican roots and living heritage.</p><span class="hub-topic-link">Explore topic →</span></a><a class="hub-topic" href="#styles"><h3>Bachata Styles</h3><p>Different approaches, shared roots.</p><span class="hub-topic-link">Explore topic →</span></a><a class="hub-topic" href="#musicality"><h3>Music &amp; Musicality</h3><p>Instruments, timing and interpretation.</p><span class="hub-topic-link">Explore topic →</span></a><a class="hub-topic" href="#technique"><h3>Technique &amp; Body Mechanics</h3><p>Control, connection and awareness.</p><span class="hub-topic-link">Explore topic →</span></a><a class="hub-topic" href="#teaching"><h3>Teaching Methodology</h3><p>From understanding to communication.</p><span class="hub-topic-link">Explore topic →</span></a><a class="hub-topic" href="#glossary"><h3>Dance Glossary</h3><p>Key terms explained.</p><span class="hub-topic-link">Explore topic →</span></a></div></section>
+<section class="journal-section hub-section" id="history" aria-labelledby="history-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="history-title">History &amp; Culture</h2><p>Bachata is more than an internationally taught dance. Its music, social traditions and expressive language are rooted in Dominican life.</p></div><div class="journal-card-grid"><article class="journal-card"><h3>Dominican Republic</h3><p>Bachata grew from Dominican guitar music and rhythmic bolero traditions, alongside influences from son, merengue and other Afro-Caribbean genres. The word was historically associated with informal gatherings.</p></article>
+<article class="journal-card"><h3>A voice of the people</h3><p>The early genre encountered social stigma and cultural exclusion. Musicians and dancers sustained it through community gatherings, celebrations and social dance.</p></article>
+<article class="journal-card"><h3>Living heritage · UNESCO 2019</h3><p>In 2019, UNESCO recognised the music and dance of Dominican Bachata on its Representative List of Intangible Cultural Heritage. It remains a living tradition shaped by the communities that practise it.</p></article></div><div class="hub-sources" aria-label="Further reading"><a class="hub-source" href="https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514" target="_blank" rel="noopener noreferrer">UNESCO · Dominican Bachata heritage ↗</a><span aria-hidden="true">·</span><a class="hub-source" href="https://tupress.temple.edu/books/bachata" target="_blank" rel="noopener noreferrer">Deborah Pacini Hernández · Bachata social history ↗</a></div></div></section><section class="journal-section hub-section" id="styles" aria-labelledby="styles-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="styles-title">Bachata Styles</h2><p>Recognising the differences between Dominican tradition, structured methodologies and fusion helps dancers honour the culture and make thoughtful artistic choices.</p></div><div class="journal-card-grid"><article class="journal-card"><h3>Dominican Bachata</h3><p>A living social tradition with rhythmic footwork, weight transfer, hip movement and playful musical interpretation. Movement varies with the dancer, community and song.</p></article>
+<article class="journal-card"><h3>Bachata Sensual</h3><p>Developed by Korke and Judith in Cádiz, Spain. The methodology explores fluid body movement, partner communication and interpretation of music without forcing movement.</p><a class="hub-source" href="https://bachatasensual.com/sobre-nosotros/" target="_blank" rel="noopener noreferrer">History from the creators ↗</a></article>
+<article class="journal-card"><h3>Bachata Fusion</h3><p>A broad description for approaches that combine Bachata with movement ideas from other dance forms. Fusion is not one fixed syllabus; name the influences clearly and respect the original dance.</p></article></div><aside class="hub-cta "><div><h3>Dominican &amp; Sensual Lab</h3><p>Explore both traditions in one educational experience with international educators and live musicians.</p></div><a class="btn btn-outline ticket-shape journal-button" href="/bachata-dominican-sensual-lab-2027/#lab-start">Explore the Lab →</a></aside></div></section><section class="journal-section hub-section" id="musicality" aria-labelledby="musicality-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="musicality-title">Music &amp; Musicality</h2><p>Listen beyond the count. Identify instruments, then observe how texture and intensity change. Instrumentation and arrangements vary across recordings.</p></div><div class="hub-instrument-grid"><article class="journal-card"><h3>Requinto</h3><p>Lead guitar. Melodic ideas, phrases and instrumental passages.</p></article>
+<article class="journal-card"><h3>Segunda</h3><p>Rhythm guitar. Chordal patterns and rhythmic support.</p></article>
+<article class="journal-card"><h3>Bajo</h3><p>Bass. Connects harmony with rhythmic emphasis.</p></article>
+<article class="journal-card"><h3>Bongó</h3><p>Percussion. Contrasting patterns and accents help shape the energy.</p></article>
+<article class="journal-card"><h3>Güira</h3><p>Metal scraper. A rhythmic texture with subtle variations.</p></article></div><div class="hub-practice"><h3>Practice: listen before you move</h3><div class="hub-practice-grid"><article class="journal-card"><h3>Pulse</h3><p>Find a steady beat with small steps.</p></article><article class="journal-card"><h3>Layers</h3><p>Choose one instrument and identify its rhythm.</p></article><article class="journal-card"><h3>Contrast</h3><p>Notice when the arrangement becomes softer or more energetic.</p></article><article class="journal-card"><h3>Interpret</h3><p>Change your movement quality or footwork with intention.</p></article></div></div><div class="hub-sources" aria-label="Further reading"><a class="hub-source" href="https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514" target="_blank" rel="noopener noreferrer">UNESCO · Traditional musical ensemble ↗</a></div></div></section><section class="journal-section hub-section" id="technique" aria-labelledby="technique-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="technique-title">Technique &amp; Body Mechanics</h2><p>Technical understanding helps turn patterns into controlled movement. These practice principles support movement awareness and clear communication.</p></div><div class="journal-card-grid"><article class="journal-card"><h3>Balance &amp; weight transfer</h3><p>Understand which foot supports your weight. Practise transitions slowly and observe how movement changes when you organise your body before adding complexity.</p></article>
+<article class="journal-card"><h3>Body control &amp; isolation</h3><p>Explore how different parts of the body move individually and together. Keep movement within a comfortable range and learn complex techniques with qualified instruction.</p></article>
+<article class="journal-card"><h3>Connection &amp; communication</h3><p>Use clear preparation, timing and responsive feedback. A partnership makes movement understandable and adaptable rather than relying on force.</p></article></div><aside class="hub-cta "><div><h3>Master your movement</h3><p>Study movement mechanics, precision, partnerwork and artistic development through guided training.</p></div><a class="btn btn-outline ticket-shape journal-button" href="/#other-labs">Explore Dancers Labs →</a></aside></div></section><section class="journal-section hub-section" id="teaching" aria-labelledby="teaching-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="teaching-title">Teaching Methodology</h2><p>Professional educators need to understand what students are learning, why movement works and how to communicate it in an accessible, respectful way.</p></div><div class="journal-card-grid"><article class="journal-card"><h3>Define a learning objective</h3><p>Choose a measurable skill. A structured class gives students a clear focus before introducing new combinations.</p></article>
+<article class="journal-card"><h3>Build progression</h3><p>Demonstrate, isolate the essential mechanics, practise slowly, add musical context and progressively integrate partnerwork.</p></article>
+<article class="journal-card"><h3>Observe, explain &amp; adapt</h3><p>Give specific feedback, encourage questions, respect personal boundaries and adapt exercises to different levels and needs.</p></article></div><aside class="hub-cta hub-teacher-cta"><div><h3>Beyond learning how to dance</h3><p>Develop the tools to understand, communicate and teach dance in MasteryLab’s dedicated educational programmes.</p></div><a class="btn btn-outline ticket-shape journal-button" href="/teacher-education/">Explore Teacher Education →</a></aside></div></section><section class="journal-section hub-section" id="glossary" aria-labelledby="glossary-title"><div class="container hub-container"><div class="journal-section-heading"><h2 id="glossary-title">Dance Glossary</h2><p>Understand common expressions used in Bachata classes, practice and social dancing. Search a term or browse the reference.</p></div><div class="hub-search"><label for="hub-glossary-search">Find a term</label><input type="search" id="hub-glossary-search" placeholder="e.g. connection, weight transfer" autocomplete="off" aria-controls="hub-glossary-list"><p id="hub-glossary-count" role="status" aria-live="polite">12 terms</p></div><dl class="hub-glossary-grid" id="hub-glossary-list"><div class="journal-card hub-term"><dt>Basic Step</dt><dd>A foundational step pattern, often using three weight changes and a tap over four counts.</dd></div><div class="journal-card hub-term"><dt>Weight Transfer</dt><dd>Moving the body's support from one foot to another.</dd></div><div class="journal-card hub-term"><dt>Tap</dt><dd>A light touch of the foot without transferring the body's full weight.</dd></div><div class="journal-card hub-term"><dt>Musicality</dt><dd>Interpreting rhythm, phrasing, accents and expression through movement.</dd></div><div class="journal-card hub-term"><dt>Frame</dt><dd>The coordinated body and arm structure used to communicate movement.</dd></div><div class="journal-card hub-term"><dt>Connection</dt><dd>Responsive communication between dance partners.</dd></div><div class="journal-card hub-term"><dt>Lead</dt><dd>Communicating an intended movement in a clear, respectful manner.</dd></div><div class="journal-card hub-term"><dt>Follow</dt><dd>Interpreting partner communication and responding with one's own control.</dd></div><div class="journal-card hub-term"><dt>Isolation</dt><dd>Moving one body area relatively independently of others.</dd></div><div class="journal-card hub-term"><dt>Footwork</dt><dd>Rhythmic step variations performed individually or with a partner.</dd></div><div class="journal-card hub-term"><dt>Preparation</dt><dd>A preceding action supporting the clarity and timing of movement.</dd></div><div class="journal-card hub-term"><dt>Social Dance</dt><dd>Dancing together in a community setting rather than in a lesson or performance.</dd></div></dl><p id="hub-glossary-empty" hidden>No matching terms. Try a different search.</p></div></section>
+<section class="journal-section hub-partner" aria-labelledby="hub-partner-title"><div class="container hub-container"><div class="journal-partner-card"><div><span class="journal-partner-label">Educational Partner</span><h2 id="hub-partner-title">AXCENT DANCE · ALE &amp; XIDAN</h2><p>MasteryLab’s original Education Journal was curated by Ale &amp; Xidan in partnership with Axcent Dance. Discover their educational resources alongside the MasteryLab Knowledge Hub.</p></div><div><a class="btn btn-outline ticket-shape journal-button" href="https://axcentdance.com/education" target="_blank" rel="noopener noreferrer">Explore Axcent Dance Education ↗</a></div></div></div></section>
+</main>
+<script id="hub-glossary-filter">
+(function(){const input=document.getElementById('hub-glossary-search'),items=Array.from(document.querySelectorAll('#hub-glossary-list .hub-term')),count=document.getElementById('hub-glossary-count'),empty=document.getElementById('hub-glossary-empty');if(!input)return;const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();function update(){const q=normalize(input.value.trim());let n=0;for(const item of items){const match=normalize(item.textContent).includes(q);item.hidden=!match;if(match)n++}count.textContent=n+' '+(n===1?'term':'terms');empty.hidden=n!==0}input.addEventListener('input',update);update()})();
+</script>
 <!-- Footer -->
 <aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Five planned Labs to choose from. Select your 3- or 4-Lab pass.</p></div><a class="ml-button" href="/passes/#pass-options">Explore passes ↗</a></aside>
 <footer>
