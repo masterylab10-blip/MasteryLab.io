@@ -127,6 +127,28 @@
 }
 @media(min-width:1024px) and (max-width:1279px){.artists-page .navbar .nav-links{gap:4px}.artists-page .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
 </style>
+<style id="artists-compact-profiles">
+.artists-page .artists-hero{min-height:0!important;padding-top:calc(var(--nav-height,85px) + 22px)!important;padding-bottom:30px!important}
+.artists-page .artists-hero h1{font-size:clamp(3rem,7vw,5.2rem)!important;margin:.65rem 0!important}
+.artists-page .artists-hero p{margin:1rem auto 0!important}
+.artists-page .artists-profiles{padding:12px 0 clamp(2.5rem,5vw,4.5rem)!important}
+.artists-page .artist-section-wrapper{padding:clamp(24px,3vw,40px);margin-bottom:clamp(22px,3vw,38px)}
+.artists-page .artist-section-wrapper:last-child{margin-bottom:0}
+.artists-page .artist-section-wrapper .grid-2{gap:clamp(24px,3.5vw,44px)!important}
+.artists-page .image-collage{height:auto;min-height:0;margin:0}
+.artists-page .image-collage img{width:auto;height:auto;max-width:100%;max-height:480px;object-fit:contain}
+.artists-page .image-collage img:hover{transform:none}
+.artists-page .artist-section-wrapper h2{font-size:clamp(2rem,3.6vw,3rem)!important}
+.artists-page .artist-section-wrapper .info-pill{margin-bottom:.7rem}
+.artists-page .artist-section-wrapper .grid-2>div:not(.image-collage)>p{margin-bottom:1rem!important}
+@media(max-width:900px){
+ .artists-page .artist-section-wrapper{padding:clamp(16px,4vw,26px);margin-bottom:22px}
+ .artists-page .artist-section-wrapper .grid-2{grid-template-columns:minmax(0,1fr);gap:23px!important}
+ .artists-page .image-collage{margin:0;min-height:0}
+ .artists-page .image-collage img{max-height:420px}
+}
+@media(max-width:480px){.artists-page .artists-hero{padding-top:calc(var(--nav-height,85px) + 16px)!important;padding-bottom:22px!important}.artists-page .artists-hero p{font-size:1rem!important}.artists-page .artist-section-wrapper .btn{max-width:100%;white-space:normal;text-align:center}.artists-page .image-collage img{max-height:340px}}
+</style>
 </head>
 
 <body class="artists-page" style="background: #050505; color: white;">
@@ -158,7 +180,7 @@
 </nav>
 
     <!-- Hero Section -->
-    <section style="min-height: 40vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; padding-top: 120px; padding-bottom: 60px;">
+    <section class="artists-hero" style="min-height: 40vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; padding-top: 120px; padding-bottom: 60px;">
         <div class="container text-center" style="position: relative; z-index: 2;">
             <span class="text-gradient-red" style="font-family: 'Outfit'; letter-spacing: 4px; font-weight: 700;">WORLD-CLASS MASTERS</span>
             <h1 style="font-family: 'Anton'; font-size: clamp(3.5rem, 8vw, 6rem); line-height: 0.9; margin: 1rem 0;">
@@ -174,7 +196,7 @@
     </section>
 
     <!-- Artists Section -->
-    <section style="padding: 20px 0 100px;">
+    <section class="artists-profiles" style="padding: 20px 0 100px;">
         <div class="container">
 
             <!-- Michael & Mayra -->
