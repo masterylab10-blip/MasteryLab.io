@@ -90,8 +90,8 @@
         .flyer-artist-photo{width:100%;max-width:340px;aspect-ratio:.86;background-image:url('/media/dominican-sensual-lab-2027.webp');background-repeat:no-repeat;background-size:500% auto;background-position:var(--portrait-x) 29%;background-color:#0a0a0f;border-radius:16px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
     </style>
 <script src="/site-forms.js?v=20261013"></script>
-<link rel="stylesheet" href="/site-ui.css?v=20261013">
-<script src="/site-ui.js?v=20261013" defer></script>
+<link rel="stylesheet" href="/site-ui.css?v=20261230-logo">
+<script src="/site-ui.js?v=20261230-logo" defer></script>
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="International Bachata Artists &amp; Educators | MasteryLab">
@@ -115,29 +115,47 @@
 <meta name="twitter:title" content="International Bachata Artists &amp; Educators | MasteryLab">
 <meta name="twitter:description" content="Meet the international dance artists, educators and musicians of MasteryLab and explore their Bachata training programmes in Switzerland.">
 <meta name="twitter:image" content="https://masterylab.ch/media/michael_mayra_new.webp">
+<style id="artists-shared-navigation">
+@media (min-width:1280px) {
+  .artists-page .navbar .container{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;width:100%;max-width:none;padding-inline:24px}
+  .artists-page .navbar .logo{grid-column:2;grid-row:1;justify-self:center}
+  .artists-page .navbar .nav-links{display:contents}
+  .artists-page .navbar .nav-ticket-group{display:flex;gap:5px;align-items:center;min-width:0;grid-row:1}
+  .artists-page .navbar .nav-ticket-left{grid-column:1;justify-content:flex-start}
+  .artists-page .navbar .nav-ticket-right{grid-column:3;justify-content:flex-end}
+  .artists-page .navbar .nav-ticket-group a{padding-inline:clamp(5px,.45vw,9px);font-size:.65rem}
+}
+@media(min-width:1024px) and (max-width:1279px){.artists-page .navbar .nav-links{gap:4px}.artists-page .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
+</style>
 </head>
 
-<body style="background: #050505; color: white;">
+<body class="artists-page" style="background: #050505; color: white;">
     <!-- Navigation -->
-    <nav class="navbar" style="background: rgba(0,0,0,0.8); backdrop-filter: blur(10px);">
-        <div class="container">
-            <a class="logo" href="/"><img decoding="async" height="486" width="2683" class="logo-wordmark" src="/media/site-optimized/logo-wordmark-d19671-960.webp" alt="MasteryLab" fetchpriority="high" srcset="/media/site-optimized/logo-wordmark-d19671-480.webp 480w, /media/site-optimized/logo-wordmark-d19671-960.webp 960w, /media/site-optimized/logo-wordmark-d19671-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 700px"></a>
-            <div class="nav-links">
-                <a class="nav-btn-outline ticket-shape" href="/" style="border-color: #555; color: #fff;">BACK TO HOME</a>
-                <a class="nav-btn-outline ticket-shape" href="/dance-outfit/" style="color: var(--color-primary); border-color: var(--color-primary); box-shadow: 0 0 10px rgba(214,0,28,0.3);">DANCE OUTFIT</a>
-                <a class="nav-btn-outline ticket-shape" href="/artists/" style="color: #e6af15; border-color: #e6af15; box-shadow: 0 0 10px rgba(230,175,21,0.3);">OUR ARTISTS</a>
-                <a class="nav-btn-outline ticket-shape" href="/partners/" style="color: white; border-color: white;">PARTNERS</a>
-                <a class="nav-btn-outline ticket-shape" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
-                <a class="nav-btn-outline ticket-shape" href="/education-journal/">EDUCATION JOURNAL</a>
-            </div>
-            <!-- Mobile Menu Button -->
-            <button aria-label="Toggle navigation" class="mobile-menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+    <nav class="navbar">
+<div class="container">
+<a class="logo" href="/"><img decoding="async" height="220" width="465" class="logo-wordmark" src="/media/masterylab-header-wings-optimized.webp" alt="MasteryLab" fetchpriority="high"></a>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle navigation" class="mobile-menu-btn">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" aria-label="Main navigation">
+<div class="nav-ticket-group nav-ticket-left">
+<a class="nav-btn-outline" href="/#schedule-2027">UPCOMING LABS</a>
+<a class="nav-btn-outline" href="/artists/" aria-current="page">ARTISTS</a>
+<a class="nav-btn-outline" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
+</div>
+<div class="nav-ticket-group nav-ticket-right">
+<a class="nav-btn-outline" href="/education-journal/">JOURNAL</a>
+<a class="nav-btn-outline" href="/memories/">MEMORIES</a>
+<a class="nav-btn-outline" href="/hotels/">HOTELS</a>
+<a class="nav-btn-outline" href="/dance-outfit/">DANCE OUTFIT</a>
+<a class="nav-btn-outline" href="/partners/">PARTNERS</a>
+</div>
+</div>
+</div>
+</nav>
 
     <!-- Hero Section -->
     <section style="min-height: 40vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; padding-top: 120px; padding-bottom: 60px;">
