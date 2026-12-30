@@ -5,7 +5,7 @@
     "artists": "Ale & Xidan · Aitor & Sara",
     "dateLabel": "6–7 February 2027",
     "url": "/bachata-dancers-lab/",
-    "description": "Bachata Sensual technique, body movement, connection and partnerwork.",
+    "description": "8 hours of Bachata Sensual technique, body movement, connection and partnerwork.",
     "startDate": "2027-02-06",
     "endDate": "2027-02-07",
     "openLevel": true,
@@ -24,19 +24,21 @@
         "currency": "CHF",
         "totalIncludingFees": 257.55
       }
-    }
+    },
+    "durationHours": 8
   },
   {
     "id": "teachers-feb-2027",
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "27–28 February 2027",
-    "url": "/bachata-teachers-lab/#teacher-weekend-1",
+    "url": "/bachata-teachers-lab/",
     "description": "8 hours of teacher certification training and anatomical pedagogy.",
     "startDate": "2027-02-27",
     "endDate": "2027-02-28",
     "aboEligible": false,
-    "openLevel": false
+    "openLevel": false,
+    "durationHours": 8
   },
   {
     "id": "mm-technique-may-2027",
@@ -63,7 +65,8 @@
     "openLevel": true,
     "aboEligible": true,
     "earlyBirdStatus": "sold_out",
-    "bookingUrl": "/michael-mayra-2027/#tickets"
+    "bookingUrl": "/michael-mayra-2027/#tickets",
+    "durationHours": 8
   },
   {
     "id": "mm-show-team-may-2027",
@@ -84,12 +87,13 @@
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "12–13 June 2027",
-    "url": "/bachata-teachers-lab/#teacher-weekend-2",
+    "url": "/bachata-teachers-lab/",
     "description": "8 hours of teacher methodology, partner mechanics and pedagogy.",
     "aboEligible": false,
     "openLevel": false,
     "startDate": "2027-06-12",
-    "endDate": "2027-06-13"
+    "endDate": "2027-06-13",
+    "durationHours": 8
   },
   {
     "id": "dominican-teachers-2027",
@@ -104,7 +108,9 @@
     "bookingStatus": "coming_soon",
     "linkLabel": "EXPLORE THE PROGRAMME →",
     "startDate": "2027-06-19",
-    "endDate": "2027-06-20"
+    "endDate": "2027-06-20",
+    "durationHours": 15,
+    "durationScope": "total programme"
   },
   {
     "id": "styling-2027",
@@ -112,7 +118,7 @@
     "artists": "Gloria & Micka · Angela Mariano & Ramon",
     "dateLabel": "26–27 June 2027",
     "url": "/man-lady-styling-lab/",
-    "description": "Sensual, Fusion and Dominican styling for men and ladies.",
+    "description": "8 hours of Sensual, Fusion and Dominican styling for men and ladies.",
     "startDate": "2027-06-26",
     "endDate": "2027-06-27",
     "openLevel": true,
@@ -131,7 +137,8 @@
         "currency": "CHF",
         "totalIncludingFees": 257.55
       }
-    }
+    },
+    "durationHours": 8
   },
   {
     "id": "mm-technique-sep-2027",
@@ -159,19 +166,21 @@
         "allocation": 4,
         "availability": "Confirm with MasteryLab"
       }
-    }
+    },
+    "durationHours": 8
   },
   {
     "id": "teachers-oct-2027",
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "9–10 October 2027",
-    "url": "/bachata-teachers-lab/#teacher-weekend-3",
+    "url": "/bachata-teachers-lab/",
     "description": "8 hours of intermediate and advanced Sensual teaching methodology.",
     "startDate": "2027-10-09",
     "endDate": "2027-10-10",
     "aboEligible": false,
-    "openLevel": false
+    "openLevel": false,
+    "durationHours": 8
   },
   {
     "id": "dancers-oct-2027",
@@ -188,6 +197,8 @@
     "bookingStatus": "coming_soon",
     "anchor": "dancers-oct-2027",
     "linkLabel": "EXPLORE THE LAB →",
-    "artistStatus": "tentative"
+    "artistStatus": "tentative",
+    "durationHours": 8,
+    "durationStatus": "planned"
   }
 ]
