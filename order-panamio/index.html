@@ -275,8 +275,9 @@
 .order-site .form-input:focus{border-color:#ff4054}
 @media(max-width:900px){.order-site .order-layout{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:700px){.order-site .order-page{padding-top:calc(var(--nav-height,85px) + 16px)}.order-site .order-layout{gap:1.25rem!important}.order-site #orderForm .grid-3{grid-template-columns:minmax(0,1fr)!important}}
-</style></head>
-<body class="outfit-site order-site">
+</style><link rel="stylesheet" href="/brand-colors.css?v=20261230">
+</head>
+<body class="outfit-site order-site" data-ml-brand="2027">
     <!-- Navigation -->
     <nav class="navbar">
 <div class="container">
@@ -343,7 +344,7 @@
                         </div>
 
                         <div class="product-price" style="margin-bottom: 2rem;">
-                            <span class="price-discounted" style="font-size: 2.4rem; font-family: 'Anton';">CHF 129</span>
+                            <span class="price-discounted ml-brand-price" style="font-size: 2.4rem; font-family: 'Anton';">CHF 129</span>
 
                         </div>
 
@@ -493,7 +494,7 @@
                     <img width="140" height="46" src="/media/twint-logo.svg" alt="TWINT" style="height: 24px; width: auto;"> <span>Instant TWINT Payment:</span>
                 </div>
                 <p style="color: #eee; font-size: 0.95rem; margin: 0 0 1.2rem; line-height: 1.5;">
-                    Your order is recorded! Click the button below to send <strong id="successTotalChfTwint" style="color: #fff; font-size: 1.1rem;">129.00 CHF</strong> directly in your <strong>TWINT app</strong>:
+                    Your order is recorded! Click the button below to send <strong id="successTotalChfTwint" style="color: #fff; font-size: 1.1rem;" class="ml-brand-price">129.00 CHF</strong> directly in your <strong>TWINT app</strong>:
                 </p>
                 <a id="twintDirectPayLink" href="https://go.twint.ch/1/e/tw?tw=acq.GQ4DcpYaS4SHNwL1x4kiZ0rPxdE1493urtldIW4gEM69VxgU6LzF9DpIJUFtzh36" target="_blank" class="btn" style="background: #00d26a; color: #000; font-family: 'Anton'; font-size: 1.2rem; letter-spacing: 1px; padding: 0.9rem 2rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 0 25px rgba(0,210,106,0.5);">
                     <span>📲 PAY NOW WITH TWINT</span>
@@ -509,7 +510,7 @@
                     <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.3rem;">IBAN:</div>
                     <div style="color: #fff; font-family: monospace; font-size: 1.25rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.8rem;">CH04 0027 8278 1399 6040 T</div>
                     <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase;">Amount:</div>
-                    <div style="color: #ff2a5f; font-weight: 800; font-size: 1.2rem;" id="successTotalChfBank">129.00 CHF</div>
+                    <div style="color: #ff2a5f; font-weight: 800; font-size: 1.2rem;" id="successTotalChfBank" class="ml-brand-price">129.00 CHF</div>
                 </div>
                 <p style="color: #bbb; font-size: 0.85rem; margin: 0;">Please include your Order ID as the reference when making the transfer.</p>
             </div>

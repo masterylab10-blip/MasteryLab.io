@@ -1,0 +1,87 @@
+/* MasteryLab brand colours. Shared across public pages.
+   White for main headlines and prices, red for people/selected accents,
+   violet only for Teacher Education. No spacing or typography changes. */
+:root{--ml-brand-red:#ff4054;--ml-brand-violet:#c4adf5;--ml-brand-white:#fff;--ml-brand-border:rgba(255,255,255,.30);--ml-brand-neutral:#101014}
+body[data-ml-brand]{--ml-brand-accent:var(--ml-brand-red);--ml-brand-tint:rgba(214,0,28,.12)}
+body[data-ml-brand][data-ml-branch="teacher"]{--ml-brand-accent:var(--ml-brand-violet);--ml-brand-tint:rgba(196,173,245,.12)}
+
+/* Main headlines and programme titles: white, without metallic gradients. */
+body[data-ml-brand] h1:not(.home-site-heading),
+body[data-ml-brand] h1:not(.home-site-heading) :is(.glow-white-premium,.glow-red-premium,.glow-gold-premium,.glow-silver-premium,.text-gradient,.text-gradient-red,.text-gold-shiny),
+body[data-ml-branch="teacher"] .hero h1 span,
+body[data-ml-brand] .ml-lab-hero .ml-lab-title{
+ color:var(--ml-brand-white)!important;-webkit-text-fill-color:var(--ml-brand-white)!important;-webkit-text-stroke:0!important;background-image:none!important;text-shadow:none!important;
+}
+/* Keep price text neutral; discount and availability accents are separate. */
+body[data-ml-brand] :is(.ml-brand-price,.ticket-price,.static-ticket-price,.v14-price,.product-price,.price-discounted,.price-big,.outfit-price){
+ color:var(--ml-brand-white)!important;-webkit-text-fill-color:var(--ml-brand-white)!important;text-shadow:none!important;background-image:none!important;
+}
+body[data-ml-brand] .v14-passes :is(.v14-eyebrow,.v14-pill,.v14-saving),
+body[data-ml-brand] .ml-pass-promo strong,
+body[data-ml-brand] .faq-eyebrow,
+body[data-ml-brand] :is(.eyebrow,.journal-partner-label,.ml-lab-kind){
+ color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;
+}
+body[data-ml-brand] .ml-pass-promo strong{color:var(--ml-brand-red)!important;-webkit-text-fill-color:var(--ml-brand-red)!important}
+
+/* People and partner names. Teacher-specific profiles use violet. */
+body[data-ml-brand] :is(.ml-brand-artist-name,.ml-lab-artists,.partner-name,.partners-card h2,#hub-partner-title,.september-artist-body h3){
+ color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;background-image:none!important;text-shadow:none!important;
+}
+body[data-ml-brand] .artist-section-wrapper.teacher-artist{--ml-brand-accent:var(--ml-brand-violet);--ml-brand-tint:rgba(196,173,245,.12)}
+body[data-ml-brand] .artist-section-wrapper h2{color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;background-image:none!important;text-shadow:none!important}
+body[data-ml-brand] .artist-section-wrapper :is(.artist-specialty){color:#c7c5ca!important;-webkit-text-fill-color:#c7c5ca!important}
+
+/* Homepage preserves the distinct dance and education sections. */
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card) h3,
+body.home-page[data-ml-brand] #other-labs .other-lab-card h3,
+body.home-page[data-ml-brand] #other-labs .other-lab-card h3 span,
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) h3,
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) h3 span,
+body.home-page[data-ml-brand] .mobile-ticket:not(.mobile-teacher-ticket) .mobile-ticket-title{
+ color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important;
+}
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card)>p:not(.hero-card-date),
+body.home-page[data-ml-brand] #other-labs .other-lab-artists,
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) .artists,
+body.home-page[data-ml-brand] #partners .partner-name,
+body.home-page[data-ml-brand] #partners .container>.text-center>span{
+ color:var(--ml-brand-red)!important;-webkit-text-fill-color:var(--ml-brand-red)!important;
+}
+body.home-page[data-ml-brand] #other-labs .ml-neutral-copy{color:#c7c5ca!important;-webkit-text-fill-color:#c7c5ca!important}
+body.home-page[data-ml-brand] :is(.teacher-home-kicker,#teacher-education .teacher-home-card h3,#teacher-education .teacher-home-card h3 a,#teacher-education .teacher-home-link,#schedule-2027 .education-season-card h3,#schedule-2027 .education-season-card .event-link,#about .education-hero-card h3,#about .education-hero-card h3 a,.mobile-teacher-ticket .mobile-ticket-title){
+ color:var(--ml-brand-violet)!important;-webkit-text-fill-color:var(--ml-brand-violet)!important;
+}
+body.home-page[data-ml-brand] :is(.teacher-home-artists,.teacher-home-date,.education-season-card .artists,.education-season-card .description){color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+/* One calm violet treatment across educational programmes and curriculum levels. */
+body[data-ml-branch="teacher"] :is(.path h3,.path .tag,.educator,.weekend .num,.outcome>span,.level-header-card .level-card-title,.level-number span,.schedule-card .card-title,.ml-brand-artist-name){
+ color:var(--ml-brand-violet)!important;-webkit-text-fill-color:var(--ml-brand-violet)!important;background-image:none!important;text-shadow:none!important;animation:none!important
+}
+body[data-ml-branch="teacher"] :is(.education-level-item,.level-header-card,.schedule-card,.path,.weekend,.outcome,.pending){border-color:rgba(255,255,255,.19)!important}
+body[data-ml-branch="teacher"] :is(.education-level-item,.level-header-card,.schedule-card,.path,.weekend,.outcome,.pending):is(:hover,:focus-within){border-color:var(--ml-brand-violet)!important}
+body[data-ml-branch="teacher"] :is(.level-header-card,.schedule-card){box-shadow:none!important}
+body[data-ml-branch="teacher"] .schedule-card .pillar-border-glow{background:transparent!important;box-shadow:none!important}
+body[data-ml-branch="teacher"] .branch-card:not(.education) .kind{color:var(--ml-brand-red)!important}
+body[data-ml-branch="teacher"] .branch-card:not(.education):is(:hover,:focus-within){border-color:var(--ml-brand-red)!important}
+
+/* Link and button accents, without changing disabled/selected controls. */
+body[data-ml-brand]#lab-start :is(.ml-lab-actions a,.lab-flow-nav a,a.btn:not(.disabled):not(.active),button.btn:not(:disabled):not(.active):not([aria-pressed="true"]),a.btn-cta-inviting,a.btn-book-now,button#submitBtn:not(:disabled)),
+body[data-ml-branch="teacher"] :is(.path a.btn,.hero a.btn,.branch-card a.btn,.registration a.btn:not(.disabled)){
+ background:var(--ml-brand-neutral)!important;border-color:var(--ml-brand-border)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important;box-shadow:none!important
+}
+body[data-ml-brand]#lab-start :is(.ml-lab-actions a,.lab-flow-nav a,a.btn:not(.disabled):not(.active),button.btn:not(:disabled):not(.active):not([aria-pressed="true"]),a.btn-cta-inviting,a.btn-book-now,button#submitBtn:not(:disabled)):is(:hover,:focus-visible),
+body[data-ml-branch="teacher"] :is(.path a.btn,.hero a.btn,.branch-card a.btn,.registration a.btn:not(.disabled)):is(:hover,:focus-visible){
+ border-color:var(--ml-brand-accent)!important;background:var(--ml-brand-tint)!important;color:#fff!important;outline-color:var(--ml-brand-accent)
+}
+body[data-ml-branch="teacher"] .branch-card:not(.education) a.btn:is(:hover,:focus-visible){border-color:var(--ml-brand-red)!important;background:rgba(214,0,28,.12)!important}
+body[data-ml-branch="teacher"] .lab-info a[href*="instagram.com"]{color:var(--ml-brand-violet)!important}
+body[data-ml-brand] .hub-teacher-cta .journal-button:is(:hover,:focus-visible){border-color:var(--ml-brand-violet)!important;background:rgba(196,173,245,.12)!important;color:#fff!important}
+
+/* Ticket and artist frames are quiet until interaction; keep all existing card geometry. */
+body[data-ml-brand]#lab-start :is(.mm-register article,.september-ticket-grid article,.september-artist){border-color:rgba(255,255,255,.19)!important}
+body[data-ml-brand]#lab-start :is(.mm-register article,.september-ticket-grid article,.september-artist):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-brand]#lab-start .september-ticket-grid .ticket-label{color:var(--ml-brand-red)!important}
+body[data-ml-brand]#lab-start .level-header-card .level-card-title:not(.ml-brand-artist-name){text-shadow:none!important}
+body[data-ml-brand]:not([data-ml-branch="teacher"]) .ml-lab-hero .ml-lab-kind,
+body[data-ml-brand]:not([data-ml-branch="teacher"]) .ml-lab-hero .ml-lab-artists{color:var(--ml-brand-red)!important}
