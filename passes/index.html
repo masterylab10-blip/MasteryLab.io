@@ -6,35 +6,68 @@
 <title>MasteryLab Passes 2026–2027</title>
 <meta name="description" content="Choose a MasteryLab pass and select the labs you want to attend in the 2027 season.">
 <link rel="canonical" href="https://masterylab.ch/passes/">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Montserrat:wght@400;600;700;800&amp;family=Oswald:wght@400;600;700&amp;display=swap">
 <link rel="stylesheet" href="/passes.css?v=8">
 <script src="/clean-urls.js?v=3"></script>
-<style id="abo-price-clarity">
-.abo-page .abo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.abo-visible-price{padding:.7rem 0 .85rem;border-bottom:1px solid #383838;margin-bottom:.15rem}
-.abo-visible-price strong{display:block;color:#fff;font:400 clamp(1.8rem,4vw,2.8rem)/1.15 Anton,Impact,sans-serif;letter-spacing:.015em}
-.abo-visible-price small{display:block;color:#bbb;font:400 .8rem/1.5 Arial,sans-serif;margin-top:.45rem}
+<style id="abo-v14-design">
+:root{--pass-bg:#0b0b0d;--pass-panel:#17171b;--pass-line:#39363d;--pass-text:#f7f5f2;--pass-muted:#bdbbc2;--pass-red:#ed4354;--pass-red2:#bc2439}
+.pass-page{background:var(--pass-bg);color:var(--pass-text);font:16px/1.6 Montserrat,Arial,sans-serif;letter-spacing:0}
+.pass-page main,.pass-nav,.pass-footer{width:min(1280px,calc(100% - 48px))}
+.pass-nav{border-color:#29272d;min-height:79px;padding:12px 0}
+.pass-nav>a:last-child{font-size:13px;font-weight:700;text-transform:uppercase}
+.abo-page .pass-intro{text-align:left;padding:42px 0 0}
+.abo-page .pass-intro .eyebrow{font:800 13px/1.6 Montserrat,Arial,sans-serif;color:var(--pass-red);letter-spacing:.14em;margin:0 0 12px}
+.abo-page .pass-intro h1{font:700 clamp(42px,7vw,88px)/1.08 Oswald,'Arial Narrow',Impact,sans-serif;letter-spacing:.015em;text-transform:uppercase;margin:.2em 0 .35em;max-width:none}
+.abo-page .pass-intro .lead{font-size:clamp(17px,2vw,22px);color:var(--pass-muted);max-width:65ch;margin:.6em 0 1em}
+.abo-page .abo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.abo-section.v14-plans{padding:0 0 0}
+.v14-plans .abo-card{background:var(--pass-panel);border:1px solid var(--pass-line);border-radius:12px;padding:24px;gap:0;min-width:0;align-items:flex-start;min-height:0}
+.v14-plans .abo-card-featured{background:#24181d;border-color:var(--pass-red);box-shadow:none}
+.v14-plans .abo-card .abo-kind{display:inline-block;background:#382329;color:#ffabb2;border-radius:5px;padding:7px 12px;font:700 12px/1.6 Montserrat,Arial,sans-serif;letter-spacing:0;text-transform:uppercase}
+.v14-plans .abo-card h3,.v14-factbox h3{font:700 clamp(22px,3vw,34px)/1.08 Oswald,Impact,sans-serif;letter-spacing:.015em;text-transform:uppercase;margin:.2em 0 .35em}
+.v14-plans .abo-card h3{margin-top:16px}
+.v14-plans .abo-card p{flex:0 0 auto;color:var(--pass-muted);font:400 15px/1.6 Montserrat,Arial,sans-serif;margin:.6em 0 1em}
+.v14-plans .abo-card s{font-size:15px;color:var(--pass-muted)}
+.v14-plans .abo-visible-price{margin:15px 0 0;padding:0;border:0}
+.v14-plans .abo-visible-price strong{display:block;font:700 clamp(34px,3.8vw,52px)/1.1 Oswald,Impact,sans-serif;letter-spacing:0;color:#fff}
+.v14-plans .abo-visible-price small{display:block;margin-top:6px;color:var(--pass-muted);font:400 12px/1.5 Montserrat,Arial,sans-serif}
+.v14-plans .abo-card .saving{font:800 19px/1.5 Montserrat,Arial,sans-serif;color:var(--pass-red);margin:12px 0}
+.v14-plans .passactions{display:grid;gap:8px;width:100%;margin-top:auto;padding-top:10px}
+.v14-plans button{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:13px 12px;background:var(--pass-red2);border:1px solid transparent;border-radius:7px;color:#fff;font:700 13px/1.3 Montserrat,Arial,sans-serif;text-align:center;text-transform:uppercase;cursor:pointer;transition:background .15s}
+.v14-plans button:hover:not(:disabled){background:#e1394c;transform:none}
+.v14-plans button.secondary{background:transparent;border-color:#a6a1a7}
+.v14-plans button.secondary:hover{background:#2f2c33}
+.v14-plans button:disabled{opacity:.45;cursor:not-allowed}
+.v14-plans button:focus-visible{outline:3px solid white;outline-offset:3px}
+.v14-plans .installment-note{display:block;font-size:12px;color:var(--pass-muted);text-align:center}
+.v14-factbox{border:1px solid var(--pass-line);border-left:4px solid var(--pass-red);background:#17161a;padding:21px;border-radius:8px;margin:20px 0}
+.v14-factbox ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;color:var(--pass-muted)}
+.v14-factbox li{display:flex;gap:12px}
+.v14-factbox li:before{content:"+";font-weight:800;color:var(--pass-red)}
 .abo-eligible-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.abo-eligible-grid a{display:flex;flex-direction:column;gap:.55rem;padding:1.25rem 1.45rem;background:#111;border:1px solid #333;border-radius:9px;text-decoration:none;color:white;transition:border-color .2s}
-.abo-eligible-grid a:hover,.abo-eligible-grid a:focus-visible{border-color:#d6001c}
-.abo-eligible-grid a span{font:700 .73rem/1.3 Arial,sans-serif;letter-spacing:.08em;color:#ff7385}
-.abo-eligible-grid a strong{font:400 1.3rem/1.25 Anton,Impact,sans-serif;text-transform:uppercase}
-.abo-eligible-grid a small{font:400 .85rem/1.4 Arial,sans-serif;color:#bbb}
-.abo-excluded{margin:1.1rem 0 0;font:400 .9rem/1.7 Arial,sans-serif;color:#c7c7c7}
-@media(max-width:600px){.abo-page .abo-grid,.abo-eligible-grid{grid-template-columns:1fr}.abo-visible-price strong{font-size:2rem}}
+.abo-eligible-grid a{display:flex;flex-direction:column;gap:.55rem;padding:1.25rem 1.45rem;background:#17171b;border:1px solid #39363d;border-radius:9px;text-decoration:none;color:white}
+.abo-eligible-grid a:hover,.abo-eligible-grid a:focus-visible{border-color:var(--pass-red)}
+.abo-eligible-grid a span{font:700 .73rem/1.3 Montserrat,Arial,sans-serif;letter-spacing:.08em;color:#ff7385}
+.abo-eligible-grid a strong{font:700 1.3rem/1.25 Oswald,Impact,sans-serif;text-transform:uppercase}
+.abo-eligible-grid a small{font:400 .85rem/1.4 Montserrat,Arial,sans-serif;color:#bbb}
+.abo-excluded{margin:1.1rem 0 0;font:400 .9rem/1.7 Montserrat,Arial,sans-serif;color:#c7c7c7}
+.abo-section-heading h2{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;font-weight:700}
+.abo-section-heading>span{font-family:Oswald,Impact,sans-serif}
+@media(max-width:1050px){.v14-plans .abo-card{padding:18px}.v14-plans .abo-visible-price strong{font-size:clamp(30px,4vw,45px)}}
+@media(max-width:760px){.pass-page main,.pass-nav,.pass-footer{width:calc(100% - 34px)}.abo-page .abo-grid,.abo-eligible-grid{grid-template-columns:1fr}.abo-page .pass-intro{padding-top:32px}.v14-plans .abo-card{padding:24px}.v14-plans .abo-visible-price strong{font-size:46px}}
 </style>
 </head>
 <body class="pass-page">
 <header class="pass-nav"><a class="wordmark" href="/" aria-label="MasteryLab home"><img class="pass-brand-logo" src="/media/masterylab-header-wings.png" alt="MasteryLab" width="465" height="220"></a><a href="/#schedule-2027">Explore the Labs ↗</a></header>
 <main class="abo-page">
-<section class="pass-intro"><p class="eyebrow">MASTERYLAB · YEARLY ABOS</p><h1>Choose your pass.<br><em>Choose your labs.</em></h1><p>Select a 3- or 4-lab pass, then choose the exact labs you want to attend. Your selection is carried into checkout.</p></section>
-<section class="abo-section" aria-labelledby="season-passes"><div class="abo-section-heading"><span>01</span><div><h2 id="season-passes">Season passes</h2><p>One payment for the full pass.</p></div></div><div class="abo-grid">
-<article class="abo-card "><span class="abo-kind">3 LABS</span><h3>Master Pro</h3><div class="abo-visible-price"><strong>CHF 700.20</strong><small>Total · including fees</small></div><p>A focused season across three selected labs.</p><button class="abo-select-button" type="button" data-pass="pro" data-checkout="https://buy.stripe.com/3cIcN74xUa4s1F09z4dEs1j">Choose labs</button></article><article class="abo-card "><span class="abo-kind">4 LABS</span><h3>Master Elite</h3><div class="abo-visible-price"><strong>CHF 905.82</strong><small>Total · including fees</small></div><p>Go deeper with four selected labs.</p><button class="abo-select-button" type="button" data-pass="elite" data-checkout="https://buy.stripe.com/6oU3cx5BY6Sg0AWeTodEs1k">Choose labs</button></article>
+<section class="pass-intro"><p class="eyebrow">MasteryLab 2027</p><h1>Multi-Lab Passes.</h1><p class="lead">Train more. Save more.</p></section>
+<section class="abo-section v14-plans" aria-label="Multi-Lab Passes"><div class="abo-grid">
+<article class="abo-card"><span class="abo-kind">Save 6.6%</span><h3>Master Pro</h3><p>3 Labs · 24 hours of training</p><s>Regular CHF 750</s><div class="abo-visible-price"><strong>CHF 700.20</strong><small>Total · including fees</small></div><p class="saving">Save CHF 49.80</p><p>Pay in full or in 2 installments</p><div class="passactions"><button class="abo-select-button" type="button" data-pass="pro" data-checkout="https://buy.stripe.com/3cIcN74xUa4s1F09z4dEs1j">Choose &amp; pay in full</button><button class="abo-select-button secondary" type="button" data-pass="pro-2" data-checkout="https://buy.stripe.com/9B65kF2pMfoM4Rc12ydEs1p">Choose &amp; pay in 2 parts</button><span class="installment-note">2 × CHF 350.10 · fees included</span></div></article>
+<article class="abo-card abo-card-featured"><span class="abo-kind">Save 9.4%</span><h3>Master Elite</h3><p>4 Labs · 32 hours of training</p><s>Regular CHF 1,000</s><div class="abo-visible-price"><strong>CHF 905.82</strong><small>Total · including fees</small></div><p class="saving">Save CHF 94.18</p><p>Pay in full or in 2 installments</p><div class="passactions"><button class="abo-select-button" type="button" data-pass="elite" data-checkout="https://buy.stripe.com/6oU3cx5BY6Sg0AWeTodEs1k">Choose &amp; pay in full</button><button class="abo-select-button secondary" type="button" data-pass="elite-2" data-checkout="https://buy.stripe.com/3cI8wRc0m3G4fvQfXsdEs1o">Choose &amp; pay in 2 parts</button><span class="installment-note">2 × CHF 452.91 · fees included</span></div></article>
+<article class="abo-card"><span class="abo-kind">Coming soon</span><h3>Master Complete</h3><p>5 Labs</p><div class="abo-visible-price"><strong>Coming soon</strong></div><p>Available when a fifth eligible Dance Lab is confirmed.</p><div class="passactions"><button type="button" disabled>Coming soon</button></div></article>
 </div></section>
-<section class="abo-section abo-section-installments" aria-labelledby="payment-passes"><div class="abo-section-heading"><span>02</span><div><h2 id="payment-passes">Two-payment passes</h2><p>Split your pass into two payments.</p></div></div><div class="abo-grid">
-<article class="abo-card "><span class="abo-kind">3 LABS · 2 PAYMENTS</span><h3>Master Pro</h3><div class="abo-visible-price"><strong>2 × CHF 350.10</strong><small>CHF 700.20 total · including fees</small></div><p>Three-lab pass with a flexible two-payment checkout.</p><button class="abo-select-button" type="button" data-pass="pro-2" data-checkout="https://buy.stripe.com/9B65kF2pMfoM4Rc12ydEs1p">Choose labs</button></article><article class="abo-card "><span class="abo-kind">4 LABS · 2 PAYMENTS</span><h3>Master Elite</h3><div class="abo-visible-price"><strong>2 × CHF 452.91</strong><small>CHF 905.82 total · including fees</small></div><p>Four-lab pass with a flexible two-payment checkout.</p><button class="abo-select-button" type="button" data-pass="elite-2" data-checkout="https://buy.stripe.com/3cI8wRc0m3G4fvQfXsdEs1o">Choose labs</button></article>
-</div></section>
-<section class="abo-section abo-eligible" aria-labelledby="eligible-labs"><div class="abo-section-heading"><span>03</span><div><h2 id="eligible-labs">Choose from these four labs</h2><p>Master Pro: any three. Master Elite: all four.</p></div></div><div class="abo-eligible-grid">
+<section class="v14-factbox"><h3>Your pass. Your training.</h3><ul><li>Choose your eligible Labs; the September Dominican &amp; Sensual event counts as one Lab.</li><li>Pay in full or in 2 installments.</li><li>All displayed prices include the current checkout fees.</li><li>Teacher Education &amp; Show Team Lab excluded.</li></ul></section>
+<section class="abo-section abo-eligible" aria-labelledby="eligible-labs"><div class="abo-section-heading"><span>01</span><div><h2 id="eligible-labs">Choose from these four labs</h2><p>Master Pro: any three. Master Elite: all four.</p></div></div><div class="abo-eligible-grid">
 <a href="/bachata-dancers-lab/"><span>06–07 FEB 2027</span><strong>Bachata Sensual Dancers Lab</strong><small>Ale &amp; Xidan · Aitor &amp; Sara</small></a>
 <a href="/michael-mayra-2027/"><span>14–16 MAY 2027 · LAB WEEKEND</span><strong>M&amp;M Technique Lab Vol. 3</strong><small>Michael &amp; Mayra</small></a>
 <a href="/man-lady-styling-lab/"><span>26–27 JUN 2027</span><strong>Men &amp; Ladies Styling Lab</strong><small>Gloria &amp; Micka · Angela Mariano &amp; Ramon</small></a>
