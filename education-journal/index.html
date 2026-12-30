@@ -128,8 +128,8 @@
 .hub-style-facts dd{font:400 .95rem/1.45 Outfit,sans-serif;color:#ccc;margin:0}
 </style>
 <style id="hub-instrument-visuals">
-.journal-page .hub-instrument-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.journal-page .hub-instrument-card{overflow:hidden;padding:clamp(14px,2vw,20px)}
+.journal-page .hub-instrument-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.journal-page .hub-instrument-card{overflow:hidden;padding:clamp(12px,1.25vw,16px)}
 .instrument-illustration{display:block;aspect-ratio:1/1;width:100%;background-image:url('/media/bachata-instruments-illustration.webp');background-size:300% 200%;background-repeat:no-repeat;background-color:#111116;border-radius:6px;margin-bottom:1rem}
 .instrument-1{background-position:0% 0%}
 .instrument-2{background-position:50% 0%}
@@ -137,6 +137,8 @@
 .instrument-4{background-position:0% 100%}
 .instrument-5{background-position:50% 100%}
 .instrument-6{background-position:100% 100%}
+.journal-page .hub-instrument-card h3{font-size:clamp(1.15rem,1.5vw,1.5rem)!important}.journal-page .hub-instrument-card p{font-size:.92rem;line-height:1.45!important}
+@media(max-width:1050px){.journal-page .hub-instrument-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .hub-instrument-caption{text-align:center;color:#b8b8bf;font:400 .8rem/1.45 Outfit,sans-serif;margin:.7rem 0 0}
 @media(max-width:680px){.journal-page .hub-instrument-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.journal-page .hub-instrument-card{padding:12px}.instrument-illustration{margin-bottom:.65rem}.journal-page .hub-instrument-card h3{font-size:1.3rem!important}}
 @media(max-width:350px){.journal-page .hub-instrument-grid{grid-template-columns:1fr}}
