@@ -124,6 +124,23 @@
 
 <meta name="description" content="M&amp;M Technique Lab with Michael &amp; Mayra: 14–16 May 2027 (Lab weekend) in Baden. 8 hours of technique, connection and partnerwork. View passes and enquire.">
 <link rel="stylesheet" href="/passes.css">
+<style id="lab-flow-style">
+.lab-flow-nav{background:#0a0a0d;border-block:1px solid rgba(255,255,255,.12);padding:1rem 0}
+.lab-flow-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;max-width:920px}
+.lab-flow-links a{font:700 .85rem/1.35 'Outfit',sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.3);padding:.7rem .8rem;min-height:44px}
+.lab-flow-links a:hover,.lab-flow-links a:focus-visible{background:rgba(214,0,28,.15);border-color:#ef243d;color:white}
+.lab-flow-links a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.education-flow .lab-flow-links a:hover,.education-flow .lab-flow-links a:focus-visible{background:rgba(168,85,247,.16);border-color:#a855f7}
+.lab-flow-title{text-align:center;font:400 clamp(2rem,5vw,3.25rem)/1.1 'Anton',sans-serif;color:#fff;text-transform:uppercase;margin:0 auto 2.2rem;letter-spacing:.025em}
+.lab-flow-kicker{text-align:center;color:#f64255;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin:0 auto .8rem}
+.lab-flow-title.education{color:#efedff}.lab-flow-kicker.education{color:#c084fc}
+.lab-flow-anchor, #bio-intro, #lab-info, #dates, #artists, #instructors, #lineup, #pillars, #levels, #advanced-pillars, #registration, #tickets, #pricing, #schedule, #teacher-overview, #teacher-pricing, #teacher-apply, #teacher-dates, #micka-gloria{scroll-margin-top:calc(var(--nav-height,85px) + 20px)}
+.lab-hero-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;margin-top:1.5rem}
+.lab-hero-actions .btn{min-height:48px}
+.lab-info-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin:1rem auto 2rem}
+.lab-info-meta span{border:1px solid rgba(255,255,255,.2);padding:.75rem 1rem;color:#ddd;border-radius:8px}
+@media(max-width:767px){.lab-flow-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.lab-flow-links a{font-size:.78rem;padding:.65rem}.lab-hero-actions{gap:.6rem}.lab-hero-actions .btn{font-size:.9rem;min-width:0}.lab-flow-title{margin-bottom:1.5rem}}
+</style>
 </head>
 <body>
 <nav class="navbar">
@@ -155,7 +172,7 @@
     </p>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem; margin-top: 2rem;">
 <a class="btn btn-primary btn-hero-lg btn-gold-shiny" href="#pillars">DISCOVER THE LAB</a>
-<a class="btn btn-primary btn-hero-lg btn-gold-shiny" href="/#mym-2027-lab">VIEW PASSES</a>
+<a class="btn btn-primary btn-hero-lg btn-gold-shiny" href="#tickets">VIEW TICKETS</a>
 </div>
 </div>
 <!-- Scroll Indicator -->
@@ -163,6 +180,7 @@
 <span style="font-size: 2rem; color: rgba(255,255,255,0.5);">↓</span>
 </a>
 </header>
+<nav class="lab-flow-nav" aria-label="Lab sections"><div class="container lab-flow-links"><a href="#bio-intro">Lab info</a><a href="#artists">Artists</a><a href="#pillars">Program</a><a href="#tickets">Tickets</a></div></nav>
 <!-- Intro Text -->
 <section class="container bio-intro" id="bio-intro">
 <h2>BEYOND TYPICAL WORKSHOPS</h2>
@@ -173,13 +191,13 @@
     This unique intensive weekend goes far beyond regular workshops, focusing on <strong>body mechanics</strong>, <strong>movement quality</strong>, <strong>connection</strong>, and overall <strong>dance understanding</strong>. 💫
 </p>
 <div class="text-center" style="margin-top: 2rem;">
-<a class="btn-cta-inviting btn-gold-shiny" href="/#mym-2027-lab" style="padding: 1rem 3rem; font-size: 1.2rem;">
+<a class="btn-cta-inviting btn-gold-shiny" href="#tickets" style="padding: 1rem 3rem; font-size: 1.2rem;">
 <span style="position: relative; z-index: 2;">VIEW TECHNIQUE LAB PASSES</span>
 </a>
 </div>
 </section>
-<!-- Dates & Location -->
-<section style="padding: 5rem 0; background: #0a0a0f; text-align: center; position: relative; overflow: hidden;">
+
+<section id="dates" style="padding: 5rem 0; background: #0a0a0f; text-align: center; position: relative; overflow: hidden;">
 <div class="bio-hero-overlay" style="opacity: 0.1; background: radial-gradient(circle, #e6af15 0%, transparent 70%);"></div>
 <div class="container" style="position: relative; z-index: 2;">
 <h2 class="bio-approach-header" style="margin-bottom: 3rem;">DATES &amp; LOCATION</h2>
@@ -230,94 +248,8 @@
 </div>
 </div>
 </section>
-<!-- Ticket Section -->
-<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>2027 season passes are available</strong><p>Choose a 3- or 4-lab pass and select the eligible labs you want to attend.</p></div><a class="ml-button" href="/passes/">Compare passes ↗</a></aside>
-<section id="registration" class="section-padding"><div class="container"><div id="tickets" class="mm-register" style="margin-bottom:2rem;">
-  <p style="color:#ff8b8b;font-weight:700;text-align:center;">Early Bird Sold Out</p>
-  <h2 style="text-align:center;">REGULAR TICKETS</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 15rem),1fr));gap:1rem;">
-    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #5c4b20;border-radius:1rem;background:#111;"><h3>Regular Ticket — Solo</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong></p><p>One Leader or Follower pass.</p><a class="btn btn-primary" style="margin-top:auto;" href="#mm2027Registration">REGISTER SOLO</a></article>
-    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #b88c23;border-radius:1rem;background:#111;"><h3>Regular Ticket — Couple</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong></p><p>One Leader and one Follower. Save CHF 20 per couple (CHF 10 per person) compared with two solo tickets at CHF 500.</p><button type="button" class="btn btn-primary" style="margin-top:auto;" onclick="MMRegistration.choose('couple')">REGISTER AS A COUPLE</button></article>
-  </div>
-  <p class="booking-note">Tickets are non-refundable and can be transferred to another person or replaced with another MasteryLab program.</p>
-</div>
-<form id="mm2027Registration" class="mm-register"><h2>REGISTER FOR VOL. 3</h2><p class="booking-note">14–16 May 2027 (Lab weekend) · Technique Lab · Baden</p><div class="form-grid"><label class="full-field">Choose your pass<select name="ticket" required><option value="follower">Regular Solo — Follower · CHF 250</option><option value="leader">Regular Solo — Leader · CHF 250</option><option value="couple">Regular Ticket — Couple · CHF 480</option></select></label><h3 class="full-field">YOUR DETAILS</h3><label>First name<input name="first_name" required autocomplete="given-name" maxlength="80"></label><label>Family name<input name="last_name" required autocomplete="family-name" maxlength="80"></label><label>Email<input name="email" type="email" required autocomplete="email" maxlength="150"></label><label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel" maxlength="40"></label><label>Dance role<select name="dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label>Teacher or dancer<select name="role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="full-field">Full address<input name="address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><h3 class="full-field" data-partner-heading>PARTNER’S DETAILS</h3><label class="partner-field">Partner’s first name<input name="partner_first_name" required maxlength="80"></label><label class="partner-field">Partner’s family name<input name="partner_last_name" required maxlength="80"></label><label class="partner-field">Partner’s email<input name="partner_email" type="email" required maxlength="150"></label><label class="partner-field">Partner’s phone<input name="partner_phone" type="tel" required maxlength="40"></label><label class="partner-field">Dance role<select name="partner_dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label class="partner-field">Teacher or dancer<select name="partner_role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="partner-field full-field">Partner’s full address<input name="partner_address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><label class="full-field"><input name="terms" type="checkbox" required style="display:inline;width:auto"> I agree to the <a href="/terms-of-service/" class="event-text-link">Terms &amp; Conditions</a> and <a href="/privacy-policy/" class="event-text-link">Privacy Policy</a>.</label><label hidden>Leave blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit">CONTINUE TO STRIPE →</button><p class="booking-note">Your registration is recorded before checkout. Payment is confirmed separately. Stripe displays current checkout availability.</p></form>
-</div></section>
-<!-- Technical Pillars -->
-<section class="container bio-pillars-container" id="pillars">
-<h2 class="bio-pillars-title" style="font-size: clamp(1.8rem, 4vw, 2.5rem); text-transform: uppercase;">TECHNIQUE. CONNECTION. PARTNERWORK.</h2>
-<p style="color: #aaa; text-align: center; max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.6;">Build precise movement and apply it in partnerwork.</p>
-<div class="benefits-grid">
-<!-- Item 1 -->
-<div class="benefit-card">
-<span class="benefit-index">01</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">🤝</span>
-                    Leader's Frame &amp; Connection
-                </h3>
-<p class="benefit-desc">Build a powerful yet gentle frame that communicates clearly — the foundation of every beautiful dance together.</p>
-</div>
-</div>
-<!-- Item 2 -->
-<div class="benefit-card">
-<span class="benefit-index">02</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">🌸</span>
-                    Follower's Sensitivity
-                </h3>
-<p class="benefit-desc">Develop the art of listening through touch. Refine your response, softness, and interpretation without losing your own style.</p>
-</div>
-</div>
-<!-- Item 3 -->
-<div class="benefit-card">
-<span class="benefit-index">03</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">⚡</span>
-                    Lead &amp; Follow Dynamics
-                </h3>
-<p class="benefit-desc">Master the invisible language between partners — timing, intention, and the energy exchange that makes dancing effortless.</p>
-</div>
-</div>
-<!-- Item 4 -->
-<div class="benefit-card">
-<span class="benefit-index">04</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">🌀</span>
-                    Couple Synchronization
-                </h3>
-<p class="benefit-desc">Move as one. Understand timing, rhythm, and coordination as a couple — from basic steps to complex sequences.</p>
-</div>
-</div>
-<!-- Item 5 -->
-<div class="benefit-card">
-<span class="benefit-index">05</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">🎭</span>
-                    Artistic Expression Together
-                </h3>
-<p class="benefit-desc">Learn how to express musicality as a unit — matching the emotion and energy of the music through shared movement.</p>
-</div>
-</div>
-<!-- Item 6 -->
-<div class="benefit-card">
-<span class="benefit-index">06</span>
-<div class="benefit-content">
-<h3 class="benefit-title">
-<span class="benefit-icon">🧬</span>
-                    Body Mechanics in Partnership
-                </h3>
-<p class="benefit-desc">Correct posture, axis, and body mechanics in the context of partner dancing — preventing injuries and maximizing elegance.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Artist Introductions -->
-<section class="section-padding">
+
+<section id="artists" class="section-padding">
 <div class="container">
 <h2 class="bio-approach-header" style="text-align: center; margin-bottom: 3rem;">MEET THE ARTISTS</h2>
 <!-- Joint Bio & Logo Section -->
@@ -409,6 +341,94 @@
 </div>
 </div>
 </section>
+
+<section class="container bio-pillars-container" id="pillars">
+<h2 class="bio-pillars-title" style="font-size: clamp(1.8rem, 4vw, 2.5rem); text-transform: uppercase;">TECHNIQUE. CONNECTION. PARTNERWORK.</h2>
+<p style="color: #aaa; text-align: center; max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.6;">Build precise movement and apply it in partnerwork.</p>
+<div class="benefits-grid">
+<!-- Item 1 -->
+<div class="benefit-card">
+<span class="benefit-index">01</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">🤝</span>
+                    Leader's Frame &amp; Connection
+                </h3>
+<p class="benefit-desc">Build a powerful yet gentle frame that communicates clearly — the foundation of every beautiful dance together.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="benefit-card">
+<span class="benefit-index">02</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">🌸</span>
+                    Follower's Sensitivity
+                </h3>
+<p class="benefit-desc">Develop the art of listening through touch. Refine your response, softness, and interpretation without losing your own style.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="benefit-card">
+<span class="benefit-index">03</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">⚡</span>
+                    Lead &amp; Follow Dynamics
+                </h3>
+<p class="benefit-desc">Master the invisible language between partners — timing, intention, and the energy exchange that makes dancing effortless.</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="benefit-card">
+<span class="benefit-index">04</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">🌀</span>
+                    Couple Synchronization
+                </h3>
+<p class="benefit-desc">Move as one. Understand timing, rhythm, and coordination as a couple — from basic steps to complex sequences.</p>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="benefit-card">
+<span class="benefit-index">05</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">🎭</span>
+                    Artistic Expression Together
+                </h3>
+<p class="benefit-desc">Learn how to express musicality as a unit — matching the emotion and energy of the music through shared movement.</p>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="benefit-card">
+<span class="benefit-index">06</span>
+<div class="benefit-content">
+<h3 class="benefit-title">
+<span class="benefit-icon">🧬</span>
+                    Body Mechanics in Partnership
+                </h3>
+<p class="benefit-desc">Correct posture, axis, and body mechanics in the context of partner dancing — preventing injuries and maximizing elegance.</p>
+</div>
+</div>
+</div>
+</section>
+
+<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>2027 season passes are available</strong><p>Choose a 3- or 4-lab pass and select the eligible labs you want to attend.</p></div><a class="ml-button" href="/passes/">Compare passes ↗</a></aside>
+
+<section id="registration" class="section-padding"><div class="container"><div id="tickets" class="mm-register" style="margin-bottom:2rem;">
+  <p style="color:#ff8b8b;font-weight:700;text-align:center;">Early Bird Sold Out</p>
+  <h2 style="text-align:center;">REGULAR TICKETS</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 15rem),1fr));gap:1rem;">
+    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #5c4b20;border-radius:1rem;background:#111;"><h3>Regular Ticket — Solo</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong></p><p>One Leader or Follower pass.</p><a class="btn btn-primary" style="margin-top:auto;" href="#mm2027Registration">REGISTER SOLO</a></article>
+    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #b88c23;border-radius:1rem;background:#111;"><h3>Regular Ticket — Couple</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong></p><p>One Leader and one Follower. Save CHF 20 per couple (CHF 10 per person) compared with two solo tickets at CHF 500.</p><button type="button" class="btn btn-primary" style="margin-top:auto;" onclick="MMRegistration.choose('couple')">REGISTER AS A COUPLE</button></article>
+  </div>
+  <p class="booking-note">Tickets are non-refundable and can be transferred to another person or replaced with another MasteryLab program.</p>
+</div>
+<form id="mm2027Registration" class="mm-register"><h2>REGISTER FOR VOL. 3</h2><p class="booking-note">14–16 May 2027 (Lab weekend) · Technique Lab · Baden</p><div class="form-grid"><label class="full-field">Choose your pass<select name="ticket" required><option value="follower">Regular Solo — Follower · CHF 250</option><option value="leader">Regular Solo — Leader · CHF 250</option><option value="couple">Regular Ticket — Couple · CHF 480</option></select></label><h3 class="full-field">YOUR DETAILS</h3><label>First name<input name="first_name" required autocomplete="given-name" maxlength="80"></label><label>Family name<input name="last_name" required autocomplete="family-name" maxlength="80"></label><label>Email<input name="email" type="email" required autocomplete="email" maxlength="150"></label><label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel" maxlength="40"></label><label>Dance role<select name="dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label>Teacher or dancer<select name="role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="full-field">Full address<input name="address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><h3 class="full-field" data-partner-heading>PARTNER’S DETAILS</h3><label class="partner-field">Partner’s first name<input name="partner_first_name" required maxlength="80"></label><label class="partner-field">Partner’s family name<input name="partner_last_name" required maxlength="80"></label><label class="partner-field">Partner’s email<input name="partner_email" type="email" required maxlength="150"></label><label class="partner-field">Partner’s phone<input name="partner_phone" type="tel" required maxlength="40"></label><label class="partner-field">Dance role<select name="partner_dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label class="partner-field">Teacher or dancer<select name="partner_role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="partner-field full-field">Partner’s full address<input name="partner_address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><label class="full-field"><input name="terms" type="checkbox" required style="display:inline;width:auto"> I agree to the <a href="/terms-of-service/" class="event-text-link">Terms &amp; Conditions</a> and <a href="/privacy-policy/" class="event-text-link">Privacy Policy</a>.</label><label hidden>Leave blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit">CONTINUE TO STRIPE →</button><p class="booking-note">Your registration is recorded before checkout. Payment is confirmed separately. Stripe displays current checkout availability.</p></form>
+</div></section>
+
 <!-- ===== OFFICIAL PARTNER ACCOMMODATIONS SECTION ===== -->
 <section id="accommodations" style="background: #060609; position: relative; padding: 4.5rem 1rem; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08);">
 <div style="max-width: 1200px; margin: 0 auto; text-align: center;">

@@ -69,6 +69,23 @@
 
 <meta name="description" content="Men &amp; Lady Styling Lab with Micka, Gloria, Ramon and Angela. 26–27 June 2027. Explore Sensual, Fusion and Dominican styling.">
 <link rel="stylesheet" href="/passes.css">
+<style id="lab-flow-style">
+.lab-flow-nav{background:#0a0a0d;border-block:1px solid rgba(255,255,255,.12);padding:1rem 0}
+.lab-flow-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;max-width:920px}
+.lab-flow-links a{font:700 .85rem/1.35 'Outfit',sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.3);padding:.7rem .8rem;min-height:44px}
+.lab-flow-links a:hover,.lab-flow-links a:focus-visible{background:rgba(214,0,28,.15);border-color:#ef243d;color:white}
+.lab-flow-links a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.education-flow .lab-flow-links a:hover,.education-flow .lab-flow-links a:focus-visible{background:rgba(168,85,247,.16);border-color:#a855f7}
+.lab-flow-title{text-align:center;font:400 clamp(2rem,5vw,3.25rem)/1.1 'Anton',sans-serif;color:#fff;text-transform:uppercase;margin:0 auto 2.2rem;letter-spacing:.025em}
+.lab-flow-kicker{text-align:center;color:#f64255;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin:0 auto .8rem}
+.lab-flow-title.education{color:#efedff}.lab-flow-kicker.education{color:#c084fc}
+.lab-flow-anchor, #bio-intro, #lab-info, #dates, #artists, #instructors, #lineup, #pillars, #levels, #advanced-pillars, #registration, #tickets, #pricing, #schedule, #teacher-overview, #teacher-pricing, #teacher-apply, #teacher-dates, #micka-gloria{scroll-margin-top:calc(var(--nav-height,85px) + 20px)}
+.lab-hero-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;margin-top:1.5rem}
+.lab-hero-actions .btn{min-height:48px}
+.lab-info-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin:1rem auto 2rem}
+.lab-info-meta span{border:1px solid rgba(255,255,255,.2);padding:.75rem 1rem;color:#ddd;border-radius:8px}
+@media(max-width:767px){.lab-flow-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.lab-flow-links a{font-size:.78rem;padding:.65rem}.lab-hero-actions{gap:.6rem}.lab-hero-actions .btn{font-size:.9rem;min-width:0}.lab-flow-title{margin-bottom:1.5rem}}
+</style>
 </head>
 <body>
 <nav class="navbar">
@@ -95,13 +112,68 @@
 <p class="bio-hero-desc" style="max-width: 800px; margin: 0 auto 2.5rem; font-size: 1.25rem;">
     More than a workshop — this is a styling lab. Explore each artist’s style through 3 hours of solo training, then learn how to bring it into your partnerwork with 2 hours of Dominican bachata and 2 hours of sensual bachata. Build your confidence, refine your movement, and make the style your own.
 </p>
-<a class="btn btn-primary btn-hero-lg" href="#pricing" style="background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border: none; color: #000; font-weight: 700; box-shadow: 0 0 20px rgba(230,175,21,0.3);">JOIN THE LAB</a>
+<div class="event-summary"><span>26–27 June 2027</span><span>Baden, Switzerland</span><span>Gloria &amp; Micka · Angela Mariano &amp; Ramon</span></div><div class="lab-hero-actions"><a class="btn btn-primary btn-hero-lg" href="#lab-info">DISCOVER THE LAB</a><a class="btn btn-primary btn-hero-lg" href="#pricing">VIEW TICKETS</a></div>
 </div>
 <!-- Scroll Indicator -->
-<a class="scroll-indicator" href="#micka-gloria" style="cursor: pointer; text-decoration: none;">
+<a class="scroll-indicator" href="#lab-info" style="cursor: pointer; text-decoration: none;">
 <span style="font-size: 2rem; color: rgba(255,255,255,0.5);">↓</span>
 </a>
 </header>
+<nav class="lab-flow-nav" aria-label="Lab sections"><div class="container lab-flow-links"><a href="#lab-info">Lab info</a><a href="#artists">Artists</a><a href="#advanced-pillars">Program</a><a href="#pricing">Tickets</a></div></nav>
+<section class="container bio-intro" id="lab-info"><div style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+<h2 class="bio-approach-header" style="font-size: 2.5rem; margin-bottom: 1.5rem;">BEYOND TYPICAL WORKSHOPS</h2>
+<p style="font-size: 1.2rem; color: #ccc; line-height: 1.8; margin-bottom: 1.5rem;">
+<strong>Men Styling</strong> is Dominican and Fusion with Micka and Ramon. You will improve your Dominican roots with Ramon and learn the flow of Bachata Fusion with Micka.
+        </p>
+<p style="font-size: 1.2rem; color: #ccc; line-height: 1.8; margin-bottom: 1.5rem;">
+<strong>Ladies</strong> will learn sensuality and the flow of Sensual Bachata with Gloria, along with authentic Dominican energy from Angela.
+        </p>
+<p style="font-size: 1rem; color: rgba(255,255,255,0.5); line-height: 1.6;">
+<em>Micka brings over a decade of expertise in distinctive man styling, while Angela brings a lifetime of training from Russian ballet to Afro-Cuban salsa. Together with Gloria and Ramon, this is a fully comprehensive training experience.</em>
+</p>
+</div></section>
+
+<section class="bio-schedule-section" id="schedule" style="padding-top: 4rem;">
+<div class="container">
+<h2 style="text-align: center; font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; margin-bottom: 3rem;">
+                DATES &amp; LOCATION
+            </h2>
+<div class="grid-2 bio-schedule-grid">
+<!-- Schedule Card -->
+<div class="schedule-info">
+<div class="bio-info-card">
+<div style="font-size: 4rem; margin-bottom: 1rem;">🗓️</div>
+<h3 style="font-family: 'Anton'; font-size: 2rem; color: var(--color-primary); margin-bottom: 1rem; text-transform: uppercase;">
+                            Dates &amp; Schedule
+                        </h3>
+<div style="height: 2px; width: 60px; background: var(--color-primary); margin: 0 auto 1.5rem;"></div>
+<p style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 0.5rem;">
+                            26-27 JUNE 2027
+                        </p>
+<p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            Detailed timetable is coming soon. Stay tuned for updates!
+                        </p>
+</div>
+</div>
+<!-- Location Card -->
+<div class="location-info">
+<div class="bio-info-card">
+<div style="font-size: 4rem; margin-bottom: 1rem;">📍</div>
+<h3 style="font-family: 'Anton'; font-size: 2rem; color: var(--color-primary); margin-bottom: 1rem; text-transform: uppercase;">
+                            Location
+                        </h3>
+<div style="height: 2px; width: 60px; background: var(--color-primary); margin: 0 auto 1.5rem;"></div>
+<p style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 0.5rem;">
+                            Baden, Switzerland (exact venue to be announced)
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="container lab-flow-anchor" id="artists" style="padding-top:3rem"><h2 class="lab-flow-title">MEET THE ARTISTS</h2></div>
+
 <section class="lab-section" id="micka-gloria">
 <div class="container lab-content" style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; margin-top: 4rem; margin-bottom: 4rem;">
 <div class="lab-image" style="flex: 1; min-width: 300px;">
@@ -109,7 +181,7 @@
 </div>
 <div class="lab-info" style="flex: 1; min-width: 300px;">
 <span class="text-primary text-uppercase" style="letter-spacing: 2px; font-weight: 700;">Sensual and Fusion Menstyle</span>
-<h2 style="font-size: 3rem; margin-bottom: 1rem;">MICKA &amp; GLORIA</h2>
+<h2 style="font-size: 3rem; margin-bottom: 1rem;">GLORIA &amp; MICKA</h2>
 <h3 style="color: #fff; margin-bottom: 1.5rem; font-family: 'Outfit'; text-transform: none;">26-27 JUNE 2027</h3>
 <div style="font-size: 1.2rem; color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
 <strong>Men:</strong> Learn the flow of Bachata Fusion with Micka.<br/>
@@ -122,6 +194,7 @@
 </div>
 </div>
 </section>
+
 <section class="lab-section alt" id="ramon-angela" style="background: #0a0a0a; padding-bottom: 4rem; padding-top: 4rem;">
 <div class="container lab-content" style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; flex-direction: row-reverse;">
 <div class="lab-image" style="flex: 1; min-width: 300px;">
@@ -129,7 +202,7 @@
 </div>
 <div class="lab-info" style="flex: 1; min-width: 300px;">
 <span class="text-primary text-uppercase" style="letter-spacing: 2px; font-weight: 700;">Dominican Men-Lady Style</span>
-<h2 style="font-size: 3rem; margin-bottom: 1rem;">RAMON &amp; ANGELA</h2>
+<h2 style="font-size: 3rem; margin-bottom: 1rem;">ANGELA MARIANO &amp; RAMON</h2>
 <h3 style="color: #fff; margin-bottom: 1.5rem; font-family: 'Outfit'; text-transform: none;">26-27 JUNE 2027</h3>
 <div style="font-size: 1.2rem; color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
 <strong>Men:</strong> Improve your Dominican roots with Ramon.<br/>
@@ -142,13 +215,7 @@
 </div>
 </div>
 </section>
-<!-- Intro Text -->
-<!-- Artist Introductions -->
-<!-- Men Style Pillars Section -->
-<!-- Divider -->
-<!-- Dates, Schedule & Location -->
-<!-- ===== OFFICIAL FLYER SECTION ===== -->
-<!-- ===== END FLYER SECTION ===== -->
+
 <section id="advanced-pillars" style="padding: 6rem 0; background: linear-gradient(180deg, #050505 0%, #111 100%); position: relative; overflow: hidden;">
 <!-- Glowing background orbs -->
 <div style="position: absolute; top: -10%; left: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,42,95,0.1) 0%, transparent 70%); filter: blur(40px); pointer-events: none;"></div>
@@ -301,62 +368,11 @@
             }
         </style>
 </section>
-<!-- Dates, Schedule & Location -->
-<div class="bio-section-divider"></div>
-<section class="bio-schedule-section" id="schedule" style="padding-top: 4rem;">
-<div class="container">
-<h2 style="text-align: center; font-family: 'Anton'; font-size: 3rem; text-transform: uppercase; margin-bottom: 3rem;">
-                DATES &amp; LOCATION
-            </h2>
-<div class="grid-2 bio-schedule-grid">
-<!-- Schedule Card -->
-<div class="schedule-info">
-<div class="bio-info-card">
-<div style="font-size: 4rem; margin-bottom: 1rem;">🗓️</div>
-<h3 style="font-family: 'Anton'; font-size: 2rem; color: var(--color-primary); margin-bottom: 1rem; text-transform: uppercase;">
-                            Dates &amp; Schedule
-                        </h3>
-<div style="height: 2px; width: 60px; background: var(--color-primary); margin: 0 auto 1.5rem;"></div>
-<p style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 0.5rem;">
-                            26-27 JUNE 2027
-                        </p>
-<p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
-                            Detailed timetable is coming soon. Stay tuned for updates!
-                        </p>
-</div>
-</div>
-<!-- Location Card -->
-<div class="location-info">
-<div class="bio-info-card">
-<div style="font-size: 4rem; margin-bottom: 1rem;">📍</div>
-<h3 style="font-family: 'Anton'; font-size: 2rem; color: var(--color-primary); margin-bottom: 1rem; text-transform: uppercase;">
-                            Location
-                        </h3>
-<div style="height: 2px; width: 60px; background: var(--color-primary); margin: 0 auto 1.5rem;"></div>
-<p style="font-size: 1.3rem; color: #fff; font-weight: 600; margin-bottom: 0.5rem;">
-                            Baden, Switzerland (exact venue to be announced)
-                        </p>
-</div>
-</div>
-</div>
-</div>
-</section>
+
 
 <div class="container" style="margin-top: 5rem; margin-bottom: 5rem;">
-<div style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
-<h2 class="bio-approach-header" style="font-size: 2.5rem; margin-bottom: 1.5rem;">WHAT YOU GET WHEN YOU JOIN</h2>
-<p style="font-size: 1.2rem; color: #ccc; line-height: 1.8; margin-bottom: 1.5rem;">
-<strong>Men Styling</strong> is Dominican and Fusion with Micka and Ramon. You will improve your Dominican roots with Ramon and learn the flow of Bachata Fusion with Micka.
-        </p>
-<p style="font-size: 1.2rem; color: #ccc; line-height: 1.8; margin-bottom: 1.5rem;">
-<strong>Ladies</strong> will learn sensuality and the flow of Sensual Bachata with Gloria, along with authentic Dominican energy from Angela.
-        </p>
-<p style="font-size: 1rem; color: rgba(255,255,255,0.5); line-height: 1.6;">
-<em>Micka brings over a decade of expertise in distinctive man styling, while Angela brings a lifetime of training from Russian ballet to Afro-Cuban salsa. Together with Gloria and Ramon, this is a fully comprehensive training experience.</em>
-</p>
-</div>
 <div id="pricing" class="mm-register" style="max-width:34rem;margin:0 auto 2rem;text-align:center;">
-  <p style="color:#ff8b8b;font-weight:700;">Early Bird Sold Out</p>
+  <h2 class="lab-flow-title">TICKETS &amp; REGISTRATION</h2><p style="color:#ff8b8b;font-weight:700;">Early Bird Sold Out</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 14rem),1fr));gap:1rem;">
     <article>
       <h3>Regular Ticket — Solo</h3>
