@@ -102,6 +102,16 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 .about-page .about-legacy-labs .grid-3>div .btn{border-color:rgba(255,255,255,.30)!important;color:#fff!important;background:#101014!important;box-shadow:none}
 .about-page .about-legacy-labs .grid-3>div .btn:is(:hover,:focus-visible){border-color:var(--about-lab-accent)!important;background:var(--about-lab-tint)!important;color:#fff!important;outline-color:var(--about-lab-accent)}
 </style>
+<style id="about-balanced-spacing">
+.about-page .about-hero{height:auto!important;min-height:0;padding:calc(var(--nav-height,85px) + 26px) 0 36px!important}
+.about-page .about-hero h1{font-size:clamp(3rem,7vw,6rem)!important;margin:.65rem 0!important}
+.about-page .about-hero p{font-size:clamp(1.05rem,2vw,1.3rem)!important;line-height:1.5;margin:1.15rem auto 0!important}
+.about-page .about-hero p>.btn{margin-top:.85rem}
+.about-page :is(.about-philosophy,.about-legacy-labs,.about-benefits){padding:clamp(2.5rem,5vw,4.5rem) 0!important}
+.about-page :is(.about-philosophy,.about-benefits) .grid-2{gap:clamp(1.5rem,4vw,3rem)!important}
+.about-page .about-legacy-labs>.container>.text-center{margin-bottom:clamp(1.25rem,3vw,2.5rem)!important}
+@media(max-width:640px){.about-page .about-hero{padding:calc(var(--nav-height,85px) + 20px) 0 26px!important}.about-page .about-hero h1{font-size:clamp(2.8rem,12vw,4.2rem)!important}.about-page .about-legacy-labs .grid-3{grid-template-columns:minmax(0,1fr)!important}}
+</style>
 </head>
 <body class="about-page" style="background: #050505; color: white;">
 <!-- Navigation -->
@@ -131,7 +141,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </div>
 </nav>
 <!-- Hero Section -->
-<section style="height: 90vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+<section class="about-hero" style="height: 90vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
 <div class="container text-center" style="position: relative; z-index: 2;">
 <span class="text-gradient-red" style="font-family: 'Outfit'; letter-spacing: 4px; font-weight: 700;">ABOUT &amp; YEARLY ABOS</span>
 <h1 style="font-family: 'Anton'; font-size: clamp(4rem, 10vw, 8rem); line-height: 0.9; margin: 1rem 0;">
@@ -152,7 +162,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <article class="v14-card"><div class="v14-body"><span class="v14-pill">Coming soon</span><h3>Master Complete</h3><p>5 Labs · 40 hours of training</p><s>Regular CHF 1,250</s><div class="v14-price">CHF 1,050</div><p class="v14-saving">Save CHF 200</p><p>The fifth Lab is planned for October. Date and booking details to be confirmed.<br><small class="v14-fees">Planned price · subject to confirmation</small></p><button class="v14-btn" type="button" disabled>Coming soon</button></div></article>
 </div><div class="v14-factbox"><h3>Your pass. Your training.</h3><ul class="v14-learning"><li>Choose from five planned eligible Labs; the September Dominican &amp; Sensual event counts as one Lab. The proposed October Dancers Lab date is not yet confirmed.</li><li>Pay in full or 2 installments</li><li>Pass prices and savings above are before checkout fees. Current final payments are shown on each available pass.</li><li>Teacher Education &amp; Show Team Lab excluded</li></ul></div></div></section>
 <!-- NEW PHILOSOPHY -->
-<section style="padding: 100px 0; border-top: 1px solid rgba(255,255,255,0.05);">
+<section class="about-philosophy" style="padding: 100px 0; border-top: 1px solid rgba(255,255,255,0.05);">
 <div class="container">
 <div class="grid-2" style="align-items: center; gap: 4rem;">
 <div>
@@ -259,7 +269,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </div>
 </section>
 <!-- BENEFITS -->
-<section style="padding: 100px 0;">
+<section class="about-benefits" style="padding: 100px 0;">
 <div class="container">
 <div class="grid-2" style="align-items: center; gap: 4rem;">
 <!-- Visual Element -->
