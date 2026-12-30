@@ -12,384 +12,15 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <!-- Stylesheet -->
-<link href="/style.css?v=15" rel="stylesheet"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
 <link href="/media/favicon.png" rel="icon" type="image/png"/>
-<style>
-        body {
-            background-color: #060609;
-            color: #ffffff;
-            font-family: 'Outfit', sans-serif;
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Cinematic Hero with Real Hotel Background */
-        .hotel-hero {
-            position: relative;
-            min-height: 55vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 8rem 1.5rem 5rem;
-            background: linear-gradient(180deg, rgba(6,6,9,0.7) 0%, rgba(6,6,9,0.92) 80%, #060609 100%), url('/media/iip-bed.jpg') center/cover no-repeat;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .hero-content {
-            max-width: 850px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 2;
-        }
-
-        .hero-pill {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(12px);
-            padding: 0.4rem 1.2rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: #e0e0e0;
-            margin-bottom: 1.2rem;
-        }
-
-        .hotel-hero h1 {
-            font-family: 'Anton', sans-serif;
-            font-size: clamp(3rem, 7vw, 5.5rem);
-            line-height: 1.05;
-            letter-spacing: 1.5px;
-            margin: 0 0 1.2rem;
-            text-transform: uppercase;
-            color: #ffffff;
-        }
-
-        .hotel-hero p {
-            color: #b0b0b8;
-            font-size: clamp(1.05rem, 2vw, 1.2rem);
-            line-height: 1.6;
-            margin: 0 auto 2rem;
-            font-weight: 300;
-        }
-
-        /* Access Unlock Banner */
-        .unlock-banner {
-            background: rgba(214, 0, 28, 0.08);
-            border: 1px solid rgba(214, 0, 28, 0.25);
-            border-radius: 16px;
-            padding: 1.2rem 1.6rem;
-            max-width: 760px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            text-align: left;
-            backdrop-filter: blur(10px);
-        }
-
-        .unlock-banner-icon {
-            font-size: 1.8rem;
-            line-height: 1;
-        }
-
-        .unlock-banner-text {
-            color: #dcdce0;
-            font-size: 0.92rem;
-            line-height: 1.5;
-        }
-
-        .unlock-banner-text strong {
-            color: #ffffff;
-        }
-
-        /* Hotel Cards Section */
-        .hotel-section {
-            padding: 5rem 1.5rem 6rem;
-            max-width: 1240px;
-            margin: 0 auto;
-        }
-
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .hotel-card {
-            background: #0d0d12;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 20px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .hotel-card:hover {
-            transform: translateY(-5px);
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-        }
-
-        .hotel-card.featured {
-            border-color: rgba(0, 210, 106, 0.35);
-        }
-
-        .hotel-card.featured:hover {
-            border-color: #00d26a;
-            box-shadow: 0 20px 45px rgba(0, 210, 106, 0.15);
-        }
-
-        /* Image Showcase */
-        .card-media-wrapper {
-            position: relative;
-            height: 260px;
-            background: #000;
-            overflow: hidden;
-        }
-
-        .card-media-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: opacity 0.3s ease, transform 0.4s ease;
-        }
-
-        .card-tag {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: rgba(0, 0, 0, 0.75);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            color: #fff;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            padding: 4px 12px;
-            border-radius: 20px;
-        }
-
-        .card-tag.green {
-            background: #00d26a;
-            color: #000;
-            border: none;
-            font-weight: 800;
-        }
-
-        .thumbs-bar {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 4px;
-            padding: 8px 12px;
-            background: #09090d;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .thumbs-bar img {
-            width: 100%;
-            height: 48px;
-            object-fit: cover;
-            border-radius: 6px;
-            cursor: pointer;
-            border: 1.5px solid transparent;
-            opacity: 0.6;
-            transition: all 0.2s ease;
-        }
-
-        .thumbs-bar img:hover,
-        .thumbs-bar img.active {
-            opacity: 1;
-            border-color: #00d26a;
-        }
-
-        .card-body {
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            flex-grow: 1;
-        }
-
-        .hotel-title {
-            font-family: 'Anton', sans-serif;
-            font-size: 2rem;
-            margin: 0 0 0.2rem;
-            letter-spacing: 0.5px;
-            color: #ffffff;
-        }
-
-        .hotel-location {
-            color: #7e7e8a;
-            font-size: 0.88rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .price-badge-row {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 12px;
-            padding: 1rem 1.2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1.5rem;
-        }
-
-        .price-big {
-            font-family: 'Anton', sans-serif;
-            font-size: 2.2rem;
-            color: #00d26a;
-            line-height: 1;
-        }
-
-        .price-big.red {
-            color: #ff2a5f;
-        }
-
-        .price-label {
-            color: #888;
-            font-size: 0.8rem;
-            margin-top: 2px;
-        }
-
-        .features-list {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .features-list li {
-            font-size: 0.92rem;
-            color: #c0c0ca;
-            display: flex;
-            align-items: flex-start;
-            gap: 0.6rem;
-            line-height: 1.45;
-        }
-
-        .features-list li span.dot {
-            color: #00d26a;
-            font-weight: 700;
-        }
-
-        .features-list li span.dot.red {
-            color: #ff2a5f;
-        }
-
-        .btn-visit {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background: #ffffff;
-            color: #000000;
-            font-family: 'Anton', sans-serif;
-            font-size: 1rem;
-            letter-spacing: 1px;
-            padding: 1rem;
-            border-radius: 10px;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            box-sizing: border-box;
-        }
-
-        .btn-visit.green {
-            background: #00d26a;
-            color: #000;
-        }
-
-        .btn-visit:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.15);
-        }
-
-        .btn-visit.green:hover {
-            box-shadow: 0 10px 25px rgba(0, 210, 106, 0.35);
-        }
-
-        .code-notice {
-            text-align: center;
-            color: #70707a;
-            font-size: 0.78rem;
-            margin-top: 0.8rem;
-            line-height: 1.4;
-        }
-
-        /* Comparison Table Section */
-        .table-wrap {
-            margin-top: 5rem;
-            background: #0d0d12;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 20px;
-            padding: 2.5rem;
-        }
-
-        .table-wrap h2 {
-            font-family: 'Anton', sans-serif;
-            font-size: 2.2rem;
-            margin: 0 0 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .table-wrap p {
-            color: #888;
-            font-size: 0.95rem;
-            margin: 0 0 2rem;
-        }
-
-        table.spec-table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-        }
-
-        table.spec-table th {
-            padding: 1rem 1.2rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #aaa;
-        }
-
-        table.spec-table td {
-            padding: 1.1rem 1.2rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-            font-size: 0.92rem;
-            color: #d0d0d8;
-        }
-
-        table.spec-table tr:hover td {
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        @media (max-width: 768px) {
-            .table-wrap {
-                padding: 1.5rem 1rem;
-                overflow-x: auto;
-            }
-            .unlock-banner {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-    </style>
 <script src="/site-forms.js?v=20261013"></script>
-<link rel="stylesheet" href="/site-ui.css?v=20261013">
-<script src="/site-ui.js?v=20261013" defer></script>
+<link rel="stylesheet" href="/site-ui.css?v=20261230-logo">
+<script src="/site-ui.js?v=20261230-logo" defer></script>
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Official Accommodations | MasteryLab Switzerland">
-<meta property="og:description" content="Plan your stay for MasteryLab in Baden. Compare partner accommodation, amenities and booking information near the venue.">
+<meta property="og:description" content="Plan your stay for MasteryLab in Baden. Find partner accommodation, amenities and booking information for your MasteryLab weekend.">
 <meta property="og:url" content="https://masterylab.ch/hotels/">
 <meta property="og:image" content="https://masterylab.ch/media/iip-bed.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -403,232 +34,165 @@
 
 
 
-<meta name="description" content="Plan your stay for MasteryLab in Baden. Compare partner accommodation, amenities and booking information near the venue.">
+<meta name="description" content="Plan your stay for MasteryLab in Baden. Find partner accommodation, amenities and booking information for your MasteryLab weekend.">
 <link rel="stylesheet" href="/passes.css">
+<style id="hotels-shared-navigation">
+@media (min-width:1280px) {
+  .hotels-site .navbar .container{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;width:100%;max-width:none;padding-inline:24px}
+  .hotels-site .navbar .logo{grid-column:2;grid-row:1;justify-self:center}
+  .hotels-site .navbar .nav-links{display:contents}
+  .hotels-site .navbar .nav-ticket-group{display:flex;gap:5px;align-items:center;min-width:0;grid-row:1}
+  .hotels-site .navbar .nav-ticket-left{grid-column:1;justify-content:flex-start}
+  .hotels-site .navbar .nav-ticket-right{grid-column:3;justify-content:flex-end}
+  .hotels-site .navbar .nav-ticket-group a{padding-inline:clamp(5px,.45vw,9px);font-size:.65rem}
+}
+@media(min-width:1024px) and (max-width:1279px){.hotels-site .navbar .nav-links{gap:4px}.hotels-site .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
+</style>
+<style id="hotels-brand-layout">
+.hotels-site{background:#050505;color:#fff;font-family:Outfit,sans-serif}
+.hotels-site .navbar .nav-links a:is(:hover,:focus-visible),.hotels-site footer .social-icon:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;color:#fff!important;outline-color:#ff4054}
+.hotels-site footer a:is(:hover,:focus-visible){color:#ff4054!important}
+.hotels-site .hotel-page{padding-top:var(--nav-height,85px);min-height:0}
+.hotels-site .hotel-hero{background:#050505;text-align:center;padding:22px 1rem clamp(1.5rem,3vw,2rem)}
+.hotels-site .hotel-hero h1{font:400 clamp(2.35rem,4.8vw,3.6rem)/1.12 Anton,sans-serif!important;margin:0 0 1rem!important;text-transform:uppercase}
+.hotels-site .hotel-hero p{font:400 1.1rem/1.55 Outfit,sans-serif;color:#c7c5ca;max-width:760px;margin:0 auto}
+.hotels-site .hotel-shell{width:min(1160px,100%);margin:0 auto;padding:0 clamp(1rem,3vw,2rem) clamp(1.75rem,3.5vw,3rem);box-sizing:border-box}
+.hotels-site .hotel-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:start;background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;overflow:hidden;transition:border-color .2s}
+.hotels-site .hotel-card:is(:hover,:focus-within){border-color:#ff4054}
+.hotels-site .hotel-gallery{min-width:0;padding:16px}
+.hotels-site .card-media-wrapper{aspect-ratio:4/3;background:#09090c;border-radius:6px;overflow:hidden;display:grid;place-items:center}
+.hotels-site .card-media-wrapper img{width:100%;height:100%;object-fit:contain;display:block;min-width:0;min-height:0}
+.hotels-site .thumbs-bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding-top:8px}
+.hotels-site .hotel-thumbnail{min-width:0;padding:0;background:#0a0a0d;border:1px solid rgba(255,255,255,.19);border-radius:5px;overflow:hidden;aspect-ratio:4/3;cursor:pointer;display:block}
+.hotels-site .hotel-thumbnail img{display:block;width:100%;height:100%;object-fit:contain}
+.hotels-site .hotel-thumbnail:is(:hover,:focus-visible,[aria-pressed="true"]){border-color:#ff4054;outline-color:#ff4054}
+.hotels-site .card-body{padding:clamp(1.25rem,2.6vw,2rem);min-width:0}
+.hotels-site h2{font:400 clamp(1.6rem,3vw,2.4rem)/1.15 Anton,sans-serif;text-transform:uppercase;color:#fff;margin:0 0 .6rem}
+.hotels-site .hotel-location{color:#b8b8bf;font-size:.92rem;margin:0 0 1rem}
+.hotels-site .price-badge-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:1rem;background:#0c0c10;border:1px solid rgba(255,255,255,.19);border-radius:6px;margin-bottom:1rem}
+.hotels-site .price-big{font:400 2.15rem/1 Anton,sans-serif;color:#fff}
+.hotels-site .price-label,.hotels-site .rate-guests{font:400 .85rem/1.45 Outfit,sans-serif;color:#b8b8bf}
+.hotels-site .rate-guests{text-align:right}.hotels-site .rate-guests strong{color:#fff;font-weight:600}
+.hotels-site .features-list{list-style:none;margin:0 0 1.25rem;padding:0;display:grid;gap:.65rem}
+.hotels-site .features-list li{display:grid;grid-template-columns:1rem 1fr;gap:.6rem;align-items:start;color:#c7c5ca;font-size:.95rem;line-height:1.45}
+.hotels-site .features-list .dot{color:#ff4054;font-weight:700}.hotels-site .features-list strong{color:#fff;font-weight:600}
+.hotels-site .btn-visit,.hotels-site .hotel-calendar-link{display:inline-flex;align-items:center;justify-content:center;background:#101014;color:#fff;border:1px solid rgba(255,255,255,.30);border-radius:6px;min-height:46px;padding:.75rem 1rem;box-sizing:border-box;text-align:center;font:600 .9rem/1.25 Outfit,sans-serif;text-decoration:none;text-transform:uppercase;transition:border-color .2s,background-color .2s}
+.hotels-site .btn-visit{width:100%}.hotels-site :is(.btn-visit,.hotel-calendar-link):is(:hover,:focus-visible){border-color:#ff4054;background:rgba(214,0,28,.12);color:#fff;outline-color:#ff4054}
+.hotels-site .code-notice{color:#b8b8bf;font-size:.85rem;line-height:1.45;margin:.8rem 0 0}
+.hotels-site .hotel-booking{margin:clamp(1.6rem,3.5vw,2.5rem) auto 0;text-align:center}
+.hotels-site .hotel-booking p{font:400 1rem/1.55 Outfit,sans-serif;color:#c7c5ca;max-width:680px;margin:0 auto 1rem}
+@media(max-width:800px){.hotels-site .hotel-card{grid-template-columns:minmax(0,1fr)}.hotels-site .hotel-gallery{padding:12px 12px 0}.hotels-site .card-media-wrapper{aspect-ratio:3/2}.hotels-site .card-body{padding:1.25rem}}
+@media(max-width:700px){.hotels-site .hotel-hero{padding-top:16px}.hotels-site .hotel-hero p{font-size:1rem}.hotels-site .price-big{font-size:1.9rem}.hotels-site .price-badge-row{padding:.8rem}}
+@media(prefers-reduced-motion:reduce){.hotels-site .hotel-card,.hotels-site .btn-visit,.hotels-site .hotel-calendar-link{transition:none}}
+</style>
 </head>
-<body>
-<!-- Minimalist Top Navigation -->
-<nav class="navbar" style="background: rgba(6,6,9,0.85); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255,255,255,0.08);">
+<body class="hotels-site">
+<nav class="navbar">
 <div class="container">
-<a class="logo" href="/"><img decoding="async" height="486" width="2683" class="logo-wordmark" src="/media/site-optimized/logo-wordmark-d19671-960.webp" alt="MasteryLab" fetchpriority="high" srcset="/media/site-optimized/logo-wordmark-d19671-480.webp 480w, /media/site-optimized/logo-wordmark-d19671-960.webp 960w, /media/site-optimized/logo-wordmark-d19671-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 700px"></a>
-<div class="nav-links">
-<a class="nav-btn-outline ticket-shape" href="/" style="border-color: #555; color: #fff;">BACK TO HOME</a>
-<a class="nav-btn-outline ticket-shape" href="/dance-outfit/" style="color: var(--color-primary); border-color: var(--color-primary); box-shadow: 0 0 10px rgba(214,0,28,0.3);">DANCE OUTFIT</a>
-<a class="nav-btn-outline ticket-shape" href="/artists/" style="color: #e6af15; border-color: #e6af15; box-shadow: 0 0 10px rgba(230,175,21,0.3);">OUR ARTISTS</a>
-<a class="nav-btn-outline ticket-shape" href="/partners/" style="color: white; border-color: white;">PARTNERS</a>
-<a class="nav-btn-outline ticket-shape" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
-<a class="nav-btn-outline ticket-shape" href="/education-journal/">EDUCATION JOURNAL</a>
+<a class="logo" href="/"><img decoding="async" height="220" width="465" class="logo-wordmark" src="/media/masterylab-header-wings-optimized.webp" alt="MasteryLab" fetchpriority="high"></a>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle navigation" class="mobile-menu-btn">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" aria-label="Main navigation">
+<div class="nav-ticket-group nav-ticket-left">
+<a class="nav-btn-outline" href="/#schedule-2027">UPCOMING LABS</a>
+<a class="nav-btn-outline" href="/artists/">ARTISTS</a>
+<a class="nav-btn-outline" href="/what-is-masterylab/">ABOUT &amp; YEARLY ABOS</a>
+</div>
+<div class="nav-ticket-group nav-ticket-right">
+<a class="nav-btn-outline" href="/education-journal/">JOURNAL</a>
+<a class="nav-btn-outline" href="/memories/">MEMORIES</a>
+<a class="nav-btn-outline" href="/hotels/" aria-current="page">HOTELS</a>
+<a class="nav-btn-outline" href="/dance-outfit/">DANCE OUTFIT</a>
+<a class="nav-btn-outline" href="/partners/">PARTNERS</a>
+</div>
 </div>
 </div>
 </nav>
-<!-- Hero Header with Authentic Hotel Atmosphere -->
+<main class="hotel-page">
 <header class="hotel-hero">
-<div class="hero-content">
-<span class="hero-pill">Official Accommodations · Switzerland</span>
 <h1>Partner Hotels &amp; Stays</h1>
-<p>
-                Negotiated rates and flexible cancellation terms for all MasteryLab dancers, teachers, and guest artists.
-            </p>
-<!-- Clear Discount Access Notice -->
-<div class="unlock-banner">
-<div class="unlock-banner-icon">📩</div>
-<div class="unlock-banner-text">
-<strong>Exclusive Partner Access:</strong> Your direct discount booking code will be unlocked and sent to your email immediately upon registering for any MasteryLab workshop.
-                </div>
-</div>
-</div>
+<p>Plan your stay for your MasteryLab weekend with exclusive partner accommodation in Spreitenbach.</p>
 </header>
-<!-- Accommodations Grid -->
-<main class="hotel-section">
-<div class="cards-grid">
-<!-- Card 1: IIP Apartments -->
-<div class="hotel-card featured">
-<div>
-<!-- Visual Header with Real Photography -->
-<div class="card-media-wrapper">
-<img decoding="async" height="682" width="1024" alt="IIP Apartments Kingsize Bedroom" id="mainIipPhoto" src="/media/iip-bed.jpg"/>
-<span class="card-tag green">Fixed 110 CHF · 0 Tax</span>
-</div>
-<!-- Photo Switcher Strip -->
-<div class="thumbs-bar">
-<img decoding="async" height="682" width="1024" alt="Bed" class="active" onclick="switchPhoto('mainIipPhoto', this)" src="/media/iip-bed.jpg"/>
-<img decoding="async" height="1000" width="1000" alt="Exterior" onclick="switchPhoto('mainIipPhoto', this)" src="/media/site-optimized/iip-exterior-2174ce-960.webp" srcset="/media/site-optimized/iip-exterior-2174ce-480.webp 480w, /media/site-optimized/iip-exterior-2174ce-960.webp 960w, /media/site-optimized/iip-exterior-2174ce-1000.webp 1000w" sizes="(max-width: 767px) 90vw, 700px"/>
-<img decoding="async" height="682" width="1024" alt="Bathroom" onclick="switchPhoto('mainIipPhoto', this)" src="/media/iip-bathroom.jpg"/>
-<img decoding="async" height="1024" width="682" alt="Studio" onclick="switchPhoto('mainIipPhoto', this)" src="/media/iip-bedroom-view.jpg"/>
-<img decoding="async" height="682" width="1024" alt="Amenities" onclick="switchPhoto('mainIipPhoto', this)" src="/media/iip-vanity.jpg"/>
+<div class="hotel-shell">
+<article class="hotel-card">
+<div class="hotel-gallery">
+<div class="card-media-wrapper"><img decoding="async" height="682" width="1024" alt="IIP Apartments Kingsize Bedroom" id="mainIipPhoto" src="/media/iip-bed.jpg"></div>
+<div class="thumbs-bar" aria-label="Apartment photos"><button type="button" class="hotel-thumbnail" aria-label="View bed" aria-pressed="true"><img decoding="async" height="682" width="1024" alt="" src="/media/iip-bed.jpg"/></button>
+<button type="button" class="hotel-thumbnail" aria-label="View exterior" aria-pressed="false"><img decoding="async" height="1000" width="1000" alt="" src="/media/site-optimized/iip-exterior-2174ce-960.webp" srcset="/media/site-optimized/iip-exterior-2174ce-480.webp 480w, /media/site-optimized/iip-exterior-2174ce-960.webp 960w, /media/site-optimized/iip-exterior-2174ce-1000.webp 1000w" sizes="120px"/></button>
+<button type="button" class="hotel-thumbnail" aria-label="View bathroom" aria-pressed="false"><img decoding="async" height="682" width="1024" alt="" src="/media/iip-bathroom.jpg"/></button>
+<button type="button" class="hotel-thumbnail" aria-label="View studio" aria-pressed="false"><img decoding="async" height="1024" width="682" alt="" src="/media/iip-bedroom-view.jpg"/></button>
+<button type="button" class="hotel-thumbnail" aria-label="View amenities" aria-pressed="false"><img decoding="async" height="682" width="1024" alt="" src="/media/iip-vanity.jpg"/></button></div>
 </div>
 <div class="card-body">
-<div>
-<h2 class="hotel-title">IIP APARTMENTS</h2>
-<div class="hotel-location">📍 Spreitenbach · Near Venue · 25 m² Serviced Studio</div>
-<div class="price-badge-row">
-<div>
-<div class="price-big">110 CHF</div>
-<div class="price-label">per apartment / night</div>
-</div>
-<div style="text-align: right;">
-<div style="color: #00d26a; font-weight: 600; font-size: 0.85rem;">1 or 2 Guests</div>
-<div style="color: #666; font-size: 0.75rem;">Same flat rate</div>
-</div>
-</div>
+<h2>IIP Apartments</h2>
+<p class="hotel-location">Spreitenbach · 25 m² serviced studio</p>
+<div class="price-badge-row"><div><div class="price-big">CHF 110</div><div class="price-label">per apartment / night</div></div><div class="rate-guests"><strong>1 or 2 guests</strong><br>Same flat rate</div></div>
 <ul class="features-list">
-<li><span class="dot">✓</span> <strong>0 CHF City Tax:</strong> No additional local tourist taxes.</li>
-<li><span class="dot">✓</span> <strong>Kingsize Beds:</strong> Generous comfort and linen included.</li>
-<li><span class="dot">✓</span> <strong>Ultra-Flexible Cancellation:</strong> Free until 16:00 on arrival day.</li>
-<li><span class="dot">✓</span> <strong>Amenities:</strong> 25 m² studio, kitchenette, high-speed WiFi.</li>
-<li><span class="dot">✓</span> <strong>Best Price Guarantee:</strong> Lowest rate guaranteed.</li>
+<li><span class="dot" aria-hidden="true">✓</span><span><strong>0 CHF city tax:</strong> No additional local tourist taxes.</span></li>
+<li><span class="dot" aria-hidden="true">✓</span><span><strong>Kingsize beds:</strong> Comfortable beds and linen included.</span></li>
+<li><span class="dot" aria-hidden="true">✓</span><span><strong>Flexible cancellation:</strong> Free until 16:00 on arrival day.</span></li>
+<li><span class="dot" aria-hidden="true">✓</span><span><strong>Amenities:</strong> 25 m² studio, kitchenette and high-speed WiFi.</span></li>
+<li><span class="dot" aria-hidden="true">✓</span><span><strong>Best price guarantee:</strong> Lowest rate guaranteed.</span></li>
 </ul>
+<a class="btn-visit" href="https://www.iipapartments.ch/" rel="noopener noreferrer" target="_blank">Visit IIP Apartments website ↗</a>
+<p class="code-notice">Partner booking codes are sent in your Lab confirmation email. Please confirm availability and partner conditions when booking.</p>
 </div>
-<div>
-<a class="btn-visit green" href="https://www.iipapartments.ch/" rel="noopener noreferrer" target="_blank">
-                                VISIT IIP APARTMENTS WEBSITE ↗
-                            </a>
-<div class="code-notice">
-                                🔒 Partner booking code is sent in your lab confirmation email
-                            </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Comparison Table -->
-
-<!-- ========================================================
-             CHOOSE YOUR NEXT LAB · NEXT LEVEL SECTION
-             ======================================================== -->
-<section id="next-labs" style="margin-top: 6rem; padding-top: 5rem; border-top: 1px solid rgba(255,255,255,0.08); text-align: center;">
-<div style="display: inline-block; background: rgba(214,0,28,0.1); border: 1px solid rgba(214,0,28,0.3); color: #ff2a5f; padding: 0.4rem 1.2rem; border-radius: 50px; font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1rem;">
-                ⚡ ACCELERATE YOUR MASTERY
-            </div>
-<h2 style="font-family: 'Anton', sans-serif; font-size: clamp(2.5rem, 6vw, 4rem); letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 1rem; color: #ffffff;">
-                CHOOSE YOUR NEXT LAB · NEXT LEVEL
-            </h2>
-<p style="color: #999; font-size: 1.05rem; max-width: 720px; margin: 0 auto 3.5rem; line-height: 1.6;">
-                Exclusive weekend dance intensives led by world-renowned artists in Switzerland. Register for any lab to unlock partner hotel discounts automatically.
-            </p>
-<!-- Labs Grid -->
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; text-align: left;">
-<!-- Lab 1: Ladies Mastery Lab -->
-<div style="background: #0d0d12; border: 1px solid rgba(255,77,77,0.3); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.3s ease, border-color 0.3s ease;">
-<div>
-<span style="background: rgba(255,77,77,0.15); color: #FF4D4D; font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 10px; display: inline-block; margin-bottom: 1rem;">
-                            🌸 12 – 13 SEPT 2026 · BADEN
-                        </span>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0 0 0.3rem; letter-spacing: 0.5px;">
-                            LADIES MASTERY LAB
-                        </h3>
-<p style="color: #FF4D4D; font-weight: 600; font-size: 0.95rem; margin: 0 0 1rem;">
-                            8 hours Intensive Ladiestyling
-                        </p>
-<p style="color: #aaa; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1.5rem;">
-                            Refine technique into pure expression, balance, graceful arm styling, and stage presence.
-                        </p>
-</div>
-<a href="/ladies-mastery/" style="display: block; width: 100%; text-align: center; background: #FF4D4D; color: #fff; font-family: 'Anton'; font-size: 0.95rem; letter-spacing: 1px; padding: 0.85rem; border-radius: 8px; text-decoration: none; font-weight: 700; box-sizing: border-box;">
-                        EXPLORE LADIES MASTERY →
-                    </a>
-</div>
-<!-- Lab 2: Men Style Lab -->
-<div style="background: #0d0d12; border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.3s ease, border-color 0.3s ease;">
-<div>
-<span style="background: rgba(255,255,255,0.08); color: #fff; font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 10px; display: inline-block; margin-bottom: 1rem;">
-                            👟 12 – 13 SEPT 2026 · BADEN
-                        </span>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0 0 0.3rem; letter-spacing: 0.5px;">
-                            BACHATA MEN STYLE LAB
-                        </h3>
-<p style="color: #ccc; font-weight: 600; font-size: 0.95rem; margin: 0 0 1rem;">
-                            Micka (6 Hours Intensive)
-                        </p>
-<p style="color: #aaa; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1.5rem;">
-                            Master footwork groove, body movement control, and leader styling with confidence. Regular tickets live.
-                        </p>
-</div>
-<a href="/men-style-lab/" style="display: block; width: 100%; text-align: center; background: #ffffff; color: #000; font-family: 'Anton'; font-size: 0.95rem; letter-spacing: 1px; padding: 0.85rem; border-radius: 8px; text-decoration: none; font-weight: 700; box-sizing: border-box;">
-                        EXPLORE MEN STYLE LAB →
-                    </a>
-</div>
-<!-- Lab 3: M&M Vol. 2 -->
-<div style="background: #0d0d12; border: 1px solid rgba(230,175,21,0.3); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.3s ease, border-color 0.3s ease;">
-<div>
-<span style="background: rgba(230,175,21,0.15); color: #e6af15; font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 10px; display: inline-block; margin-bottom: 1rem;">
-                            🔥 2 – 3 MAY 2026 · SWITZERLAND
-                        </span>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0 0 0.3rem; letter-spacing: 0.5px;">
-                            M&amp;M TECHNIQUE LAB 2027
-                        </h3>
-<p style="color: #e6af15; font-weight: 600; font-size: 0.95rem; margin: 0 0 1rem;">
-                            Michael &amp; Mayra (Spain)
-                        </p>
-<p style="color: #aaa; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1.5rem;">
-                            Elite partnerwork technique, body isolation mastery, and deep musicality breakdown. Limited capacity.
-                        </p>
-</div>
-<a href="/michael-mayra-2027/" style="display: block; width: 100%; text-align: center; background: linear-gradient(135deg, #e6af15, #b8880f); color: #000; font-family: 'Anton'; font-size: 0.95rem; letter-spacing: 1px; padding: 0.85rem; border-radius: 8px; text-decoration: none; font-weight: 700; box-sizing: border-box;">
-                        EXPLORE M&amp;M LAB 2027 →
-                    </a>
-</div>
-<!-- Lab 4: Bachata Sensual Lab (Teachers Education) -->
-<div style="background: #0d0d12; border: 1px solid rgba(214,0,28,0.3); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.3s ease, border-color 0.3s ease;">
-<div>
-<span style="background: rgba(214,0,28,0.15); color: #ff2a5f; font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 10px; display: inline-block; margin-bottom: 1rem;">
-                            ✨ SENSUAL PEDAGOGY &amp; FLOW
-                        </span>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0 0 0.3rem; letter-spacing: 0.5px;">
-                            BACHATA SENSUAL EDUCATION
-                        </h3>
-<p style="color: #ff2a5f; font-weight: 600; font-size: 0.95rem; margin: 0 0 1rem;">
-                            Christina &amp; Rebeca
-                        </p>
-<p style="color: #aaa; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1.5rem;">
-                            Official Bachata Sensual certified methodology, anatomical movement principles, and fluid lead &amp; follow.
-                        </p>
-</div>
-<a href="/bachata-teachers-lab/" style="display: block; width: 100%; text-align: center; background: #ff2a5f; color: #000; font-family: 'Anton'; font-size: 0.95rem; letter-spacing: 1px; padding: 0.85rem; border-radius: 8px; text-decoration: none; font-weight: 700; box-sizing: border-box;">
-                        EXPLORE SENSUAL EDUCATION →
-                    </a>
-</div>
-<!-- Lab 5: Bachata Dancers Lab -->
-<div style="background: #0d0d12; border: 1px solid rgba(230,175,21,0.25); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.3s ease, border-color 0.3s ease;">
-<div>
-<span style="background: rgba(230,175,21,0.12); color: #e6af15; font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 10px; display: inline-block; margin-bottom: 1rem;">
-                            🤝 PARTNERWORK &amp; SOCIAL FLOW
-                        </span>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0 0 0.3rem; letter-spacing: 0.5px;">
-                            BACHATA DANCERS LAB
-                        </h3>
-<p style="color: #e6af15; font-weight: 600; font-size: 0.95rem; margin: 0 0 1rem;">
-                            Ale &amp; Xidan · Aitor &amp; Sara
-                        </p>
-<p style="color: #aaa; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1.5rem;">
-                            The Spain experience for social dancers and performers. Master flow, connection, and international Sensual technique.
-                        </p>
-</div>
-<a href="/bachata-dancers-lab/" style="display: block; width: 100%; text-align: center; background: linear-gradient(135deg, #e6af15, #b8880f); color: #000; font-family: 'Anton'; font-size: 0.95rem; letter-spacing: 1px; padding: 0.85rem; border-radius: 8px; text-decoration: none; font-weight: 700; box-sizing: border-box;">
-                        EXPLORE DANCERS LAB →
-                    </a>
-</div>
-</div>
+</article>
+<section class="hotel-booking" id="next-labs">
+<h2>Plan your MasteryLab weekend</h2>
+<p>Explore the 2027 calendar and register for your next Lab to access partner accommodation.</p>
+<a class="hotel-calendar-link" href="/#schedule-2027">View full 2027 calendar ↗</a>
 </section>
+</div>
 </main>
-<!-- Minimalist Footer -->
-<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Train more, save more with our Multi-Lab Passes.</p></div><a class="ml-button" href="/passes/">Explore passes ↗</a></aside>
-<footer style="background: #030305; padding: 3rem 1.5rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.06);">
-<p style="color: #555; font-size: 0.85rem; margin: 0;">
-            © 2026 MasteryLab Switzerland · Rheinparkstrasse 3, 4127 Birsfelden · Contact: <a href="mailto:labmastery@outlook.com" style="color: #888; text-decoration: none;">labmastery@outlook.com</a>
-</p>
+<aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Train more, save more with our Multi-Lab Passes.</p></div><a class="ml-button" href="/passes/#pass-options">Explore passes ↗</a></aside>
+<footer>
+<div class="container">
+<div class="footer-logo text-primary">MASTERYLAB</div>
+<div class="social-links">
+<a aria-label="Instagram" class="btn-outline social-icon" href="https://www.instagram.com/masterylab_official?igsh=MWZsMTdrcTZjOGc3cg%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z">
+</path>
+</svg>
+</a>
+<a aria-label="Facebook" class="btn-outline social-icon" href="https://www.facebook.com/profile.php?id=61583504608619&amp;mibextid=wwXIfr&amp;rdid=QUklf6J7nAVyyMVr&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17iq83iPgM%2F%3Fmibextid%3DwwXIfr%26ref%3D1" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+</path>
+</svg>
+</a>
+<a aria-label="YouTube" class="btn-outline social-icon" href="https://www.youtube.com/@Matrikstudio" rel="noopener noreferrer" style="width: 40px; height: 40px; padding: 0; border-radius: 50%;" target="_blank">
+<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20">
+<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.505 9.377.505 9.377.505s7.505 0 9.377-.505a3.017 3.017 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
+</path>
+</svg>
+</a>
+</div>
+<div style="margin-top: 1rem; font-size: 0.9rem;">
+<a href="/partners/" style="color: #D6001C; text-decoration: none; margin: 0 10px;">Partners</a> |
+                <a href="/terms-of-service/" style="color: #666; text-decoration: none; margin: 0 10px;">Terms of
+                    Service</a> |
+                <a href="/privacy-policy/" style="color: #666; text-decoration: none; margin: 0 10px;">Privacy
+                    Policy</a>
+</div>
+<p class="copy">© 2026 MasteryLab. All rights reserved. <br/>Designed for Dancers.</p>
+</div>
 </footer>
-<!-- Photo Switching Script -->
 <script>
-        function switchPhoto(mainId, thumbEl) {
-            const mainImg = document.getElementById(mainId);
-            if (mainImg) {
-                mainImg.src = thumbEl.src;
-            }
-            const parent = thumbEl.parentElement;
-            parent.querySelectorAll('img').forEach(img => img.classList.remove('active'));
-            thumbEl.classList.add('active');
-        }
-    </script>
+document.querySelectorAll('.hotel-thumbnail').forEach(button => {
+  button.addEventListener('click', () => {
+    const thumb = button.querySelector('img');
+    const main = document.getElementById('mainIipPhoto');
+    main.src = thumb.src;
+    main.alt = "IIP Apartments – " + button.getAttribute('aria-label').replace(/^View /,'');
+    document.querySelectorAll('.hotel-thumbnail').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+  });
+});
+</script>
 </body>
 </html>
