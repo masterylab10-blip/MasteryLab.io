@@ -102,6 +102,29 @@
 }
 </style>
 <link rel="stylesheet" href="/passes.css">
+<style id="other-labs-style">
+#other-labs{padding:clamp(2.5rem,5vw,4.5rem) 0;background:#09090c;border-top:1px solid rgba(255,255,255,.08)}
+.other-labs-heading{text-align:center;margin:0 auto 2rem;max-width:760px}
+.other-labs-heading h2{font:400 clamp(2.4rem,5vw,3.75rem)/1.1 Anton,sans-serif;letter-spacing:.03em;color:#fff;text-transform:uppercase;margin:0 0 .6rem}
+.other-labs-heading p{color:#bdbdbd;font:400 1.05rem/1.55 Outfit,sans-serif}
+.other-labs-grid{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:center;align-items:stretch;max-width:1280px;margin:0 auto}
+.other-lab-card{flex:0 0 calc((100% - 2.5rem)/3);min-width:0;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.15);border-radius:12px;overflow:hidden;background:#101014;color:#fff;text-decoration:none;transition:border-color .2s,transform .2s}
+.other-lab-card:hover,.other-lab-card:focus-visible{border-color:#e6243d;transform:translateY(-3px)}
+.other-lab-card:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.other-lab-picture{position:relative;aspect-ratio:16/9;overflow:hidden;background:#17171b}
+.other-lab-picture img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--card-pos,center)}
+.other-lab-picture:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#060608b0 0%,transparent 38%);pointer-events:none}
+.other-lab-detail{padding:1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.other-lab-kind{color:#ff4a5d;font:700 .72rem/1.2 Outfit,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.55rem}
+.other-lab-card.education .other-lab-kind{color:#c084fc}
+.other-lab-card h3{font:400 clamp(1.4rem,2vw,1.85rem)/1.2 Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#fff;margin:0 0 .6rem}
+.other-lab-date{font:700 .9rem/1.45 Outfit,sans-serif;margin:0 0 .45rem;color:#fff}
+.other-lab-artists{font:400 .95rem/1.5 Outfit,sans-serif;color:#bcbcbc;margin:0 0 1rem}
+.other-lab-link{font:700 .8rem/1.35 Outfit,sans-serif;letter-spacing:.08em;color:#ff4a5d;margin-top:auto;text-transform:uppercase}
+.other-lab-card.education .other-lab-link{color:#c084fc}
+@media(max-width:900px){.other-lab-card{flex-basis:calc((100% - 1.25rem)/2)}}
+@media(max-width:560px){.other-lab-card{flex-basis:100%}.other-labs-grid{gap:1rem}.other-lab-picture{aspect-ratio:16/9}.other-lab-detail{padding:1rem}.other-lab-card h3{font-size:1.55rem}}
+</style>
 </head>
 <body class="home-page">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
@@ -178,7 +201,13 @@
 </div>
 </section>
 
-<!-- Lab Details Section 3: MyM Vol.2 Lab -->
+<section id="other-labs" aria-labelledby="other-labs-heading"><div class="container"><div class="other-labs-heading"><h2 id="other-labs-heading">MORE UPCOMING LABS</h2><p>Explore the rest of our 2027 educational programme in Switzerland.</p></div><div class="other-labs-grid">
+<a class="other-lab-card education" href="/bachata-teachers-lab/"><div class="other-lab-picture" style="--card-pos:50% 30%"><img src="/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp" alt="Bachata Sensual Teacher Education · Christina &amp; Rebeca" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">TEACHER EDUCATION</span><h3>Bachata Sensual Teacher Education</h3><p class="other-lab-date">27–28 February 2027</p><p class="other-lab-artists">Christina &amp; Rebeca</p><span class="other-lab-link">VIEW EDUCATION →</span></div></a>
+<a class="other-lab-card" href="/michael-mayra-2027/"><div class="other-lab-picture" style="--card-pos:50% 36%"><img src="/media/site-optimized/mym-2027-cover-new-4abfc5-960.webp" alt="Technique Lab Vol. 3 · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">TECHNIQUE LAB</span><h3>Technique Lab Vol. 3</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/michael-mayra-show-team-2027/"><div class="other-lab-picture" style="--card-pos:50% 25%"><img src="/media/site-optimized/michael-mayra-artists-real-b4a27d-1600.webp" alt="Show Team Lab · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">SHOW TEAM LAB</span><h3>Show Team Lab</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/man-lady-styling-lab/"><div class="other-lab-picture" style="--card-pos:50% 40%"><img src="/media/site-optimized/dominican-sensual-cover-120b65-960.webp" alt="Men &amp; Ladies Styling Lab · Gloria &amp; Micka · Angela Mariano &amp; Ramon" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">STYLING LAB</span><h3>Men &amp; Ladies Styling Lab</h3><p class="other-lab-date">26–27 June 2027</p><p class="other-lab-artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/bachata-dominican-sensual-lab-2027/"><div class="other-lab-picture" style="--card-pos:50% 35%"><img src="/media/dominican-sensual-lab-2027.webp" alt="Dominican &amp; Sensual Lab · Mika &amp; Dori · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">FLAGSHIP LAB</span><h3>Dominican &amp; Sensual Lab</h3><p class="other-lab-date">17–19 September 2027</p><p class="other-lab-artists">Mika &amp; Dori · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+</div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape" href="#schedule-2027">VIEW FULL 2027 CALENDAR</a></div></div></section>
 <!-- Lab Details Section 4: BS Lab (Sensual Education) -->
 
 <!-- Lab Details Section 5: Bachata Dancers Lab -->
