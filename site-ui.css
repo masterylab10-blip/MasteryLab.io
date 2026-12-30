@@ -155,5 +155,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(max-width:767px){.weekend-feature .weekend-heading{margin-bottom:2rem;}.weekend-heading::before{font-size:.65rem;letter-spacing:.14em;}}
 
 /* MasteryLab full winged wordmark in the existing header; nav dimensions stay unchanged. */
-.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark {content:url('/media/masterylab-header-wings.png');width:148px;height:70px;max-width:46vw;max-height:calc(var(--nav-height) - 12px);object-fit:contain;object-position:center;}
+.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark {content:url('/media/masterylab-header-wings-optimized.webp');width:148px;height:70px;max-width:46vw;max-height:calc(var(--nav-height) - 12px);object-fit:contain;object-position:center;}
 @media(max-width:767px){.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark{width:126px;height:60px;}}
