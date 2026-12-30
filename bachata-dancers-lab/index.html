@@ -203,10 +203,10 @@
   <p style="color:#ff8b8b;font-weight:700;text-align:center;">Early Bird Sold Out</p>
   <h2 style="text-align:center;">REGULAR TICKETS</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 15rem),1fr));gap:1rem;">
-    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #5c4b20;border-radius:1rem;background:#111;"><h3>Regular Ticket — Solo</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 257.55 total incl. fees</span></p><p>One Leader or Follower pass.</p><button type="button" class="btn btn-primary" style="margin-top:auto;" onclick="DancersRegistration.choose('solo')">REGISTER SOLO</button></article>
-    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #b88c23;border-radius:1rem;background:#111;"><h3>Regular Ticket — Couple</h3><p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 494.22 total incl. fees</span></p><p>One Leader and one Follower. Save CHF 20 per couple (CHF 10 per person) compared with two solo tickets at CHF 500 (before fees).</p><button class="btn btn-primary" style="margin-top:auto;" type="button" onclick="DancersRegistration.choose('couple')">REGISTER AS A COUPLE</button></article>
+    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #5c202a;border-radius:1rem;background:#111;"><h3>Regular Ticket — Solo</h3><p><strong style="font-size:2rem;color:#ff4054;">CHF 250</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 257.55 total incl. fees</span></p><p>One Leader or Follower pass.</p><button type="button" class="btn btn-primary" style="margin-top:auto;" onclick="DancersRegistration.choose('solo')">REGISTER SOLO</button></article>
+    <article style="display:flex;flex-direction:column;align-items:flex-start;padding:1.5rem;border:1px solid #a8293b;border-radius:1rem;background:#111;"><h3>Regular Ticket — Couple</h3><p><strong style="font-size:2rem;color:#ff4054;">CHF 480</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 494.22 total incl. fees</span></p><p>One Leader and one Follower. Save CHF 20 per couple (CHF 10 per person) compared with two solo tickets at CHF 500 (before fees).</p><button class="btn btn-primary" style="margin-top:auto;" type="button" onclick="DancersRegistration.choose('couple')">REGISTER AS A COUPLE</button></article>
   </div>
-<p class="booking-note ml-ticket-policy" style="color:#ccc;font-size:.9rem;line-height:1.6;margin:1.25rem 0 0;"><strong style="color:#fff;">Ticket policy:</strong> Tickets are generally non-refundable if you cancel. By arrangement with MasteryLab, a ticket may be transferred to another participant (same dance role where applicable) or its paid value credited towards a future eligible Dance Lab, subject to availability and approval. Please contact us at least 72 hours before the Lab. Exceptions may be agreed in justified cases. <a href="/terms-of-service/" style="color:#e6af15;text-decoration:underline;">Terms &amp; Conditions</a></p>
+<p class="booking-note ml-ticket-policy" style="color:#ccc;font-size:.9rem;line-height:1.6;margin:1.25rem 0 0;"><strong style="color:#fff;">Ticket policy:</strong> Tickets are generally non-refundable if you cancel. By arrangement with MasteryLab, a ticket may be transferred to another participant (same dance role where applicable) or its paid value credited towards a future eligible Dance Lab, subject to availability and approval. Please contact us at least 72 hours before the Lab. Exceptions may be agreed in justified cases. <a href="/terms-of-service/" style="color:#ff4054;text-decoration:underline;">Terms &amp; Conditions</a></p>
 </div>
 <div id="couple-registration" style="margin-top: 2rem;"><form id="dancersRegistration" class="mm-register"><h2>REGISTER FOR DANCERS LAB VOL. 1</h2><p class="booking-note">6–7 February 2027 · Baden</p><div class="form-grid"><label class="full-field">Choose your pass<select name="ticket" required><option value="couple">Regular Ticket — Couple · CHF 494.22 incl. fees</option><option value="solo">Regular Ticket — Solo · CHF 257.55 incl. fees</option></select></label><h3 class="full-field">YOUR DETAILS</h3><label>First name<input name="first_name" required autocomplete="given-name" maxlength="80"></label><label>Family name<input name="last_name" required autocomplete="family-name" maxlength="80"></label><label>Email<input name="email" type="email" required autocomplete="email" maxlength="150"></label><label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel" maxlength="40"></label><label>Dance role<select name="dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label>Teacher or dancer<select name="role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="full-field">Full address<input name="address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><h3 class="full-field" data-partner-heading>PARTNER’S DETAILS</h3><label class="partner-field">Partner’s first name<input name="partner_first_name" required maxlength="80"></label><label class="partner-field">Partner’s family name<input name="partner_last_name" required maxlength="80"></label><label class="partner-field">Partner’s email<input name="partner_email" type="email" required maxlength="150"></label><label class="partner-field">Partner’s phone<input name="partner_phone" type="tel" required maxlength="40"></label><label class="partner-field">Dance role<select name="partner_dance_role" required><option value="">Choose your role</option><option>Leader</option><option>Follower</option></select></label><label class="partner-field">Teacher or dancer<select name="partner_role" required><option value="">Choose</option><option>Dancer</option><option>Teacher</option></select></label><label class="partner-field full-field">Partner’s full address<input name="partner_address" required autocomplete="street-address" maxlength="300" placeholder="Street, house number, postcode, city, country"></label><label class="full-field"><input name="terms" type="checkbox" required style="display:inline;width:auto"> I agree to the <a href="/terms-of-service/" class="event-text-link">Terms &amp; Conditions</a> and <a href="/privacy-policy/" class="event-text-link">Privacy Policy</a>.</label><label hidden>Leave blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit">CONTINUE TO STRIPE →</button><p class="booking-note">Your registration is recorded before checkout. Payment is confirmed separately. Stripe displays current checkout availability.</p></form></div>
 </div></section>
@@ -277,7 +277,7 @@
         }
 
         .level-header-card.bronze .level-card-title {
-            background: linear-gradient(135deg, #ffcba4 0%, #cd7f32 25%, #ffcba4 50%, #cd7f32 75%, #ffcba4 100%);
+            background: linear-gradient(135deg, #ffb7c0 0%, #d6001c 25%, #ffb7c0 50%, #d6001c 75%, #ffb7c0 100%);
             background-size: 200% auto;
             -webkit-background-clip: text;
             background-clip: text;
@@ -287,12 +287,12 @@
         }
 
         .level-header-card.gold .level-card-title {
-            background: linear-gradient(135deg, #fff7cc 0%, #ffd700 25%, #fff7cc 50%, #ffd700 75%, #fff7cc 100%);
+            background: linear-gradient(135deg, #ffc4cc 0%, #ff7180 25%, #ffc4cc 50%, #ff7180 75%, #ffc4cc 100%);
             background-size: 200% auto;
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+            text-shadow: 0 0 25px rgba(255,113,128, 0.6);
             animation: shine 3s linear infinite;
         }
 
@@ -539,15 +539,15 @@
         }
 
         .schedule-card.silver {
-            --card-accent: #c0c0c0;
+            --card-accent: #ff7180;
         }
 
         .schedule-card.bronze {
-            --card-accent: #cd7f32;
+            --card-accent: #d6001c;
         }
 
         .schedule-card.gold {
-            --card-accent: #ffd700;
+            --card-accent: #ff7180;
         }
 
         .btn-book-now {

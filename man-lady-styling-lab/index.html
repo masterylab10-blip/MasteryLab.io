@@ -14,37 +14,37 @@
 <style>
     /* Men Style Lab Theme Overrides */
     :root {
-        --color-primary: #e6af15; /* Warm gold matching flyer */
-        --color-primary-dark: #b8880f;
+        --color-primary: #ff4054; /* Warm gold matching flyer */
+        --color-primary-dark: #a60018;
     }
 
     .bio-hero-overlay {
-        background: radial-gradient(circle at center, rgba(230,175,21,0.1) 0%, #050505 100%) !important;
+        background: radial-gradient(circle at center, rgba(255,64,84,0.1) 0%, #050505 100%) !important;
     }
 
     .outlined-gold {
         color: transparent;
-        -webkit-text-stroke: 1.5px rgba(230, 175, 21, 0.85);
-        text-shadow: 0 0 15px rgba(230, 175, 21, 0.15);
+        -webkit-text-stroke: 1.5px rgba(255,64,84, 0.85);
+        text-shadow: 0 0 15px rgba(255,64,84, 0.15);
         letter-spacing: 2px;
     }
 
     .gradient-gold-text {
-        background: linear-gradient(135deg, #ffd700 0%, #e6af15 50%, #b8880f 100%);
+        background: linear-gradient(135deg, #ff7180 0%, #ff4054 50%, #a60018 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        text-shadow: 0 0 25px rgba(230, 175, 21, 0.45);
+        text-shadow: 0 0 25px rgba(255,64,84, 0.45);
         font-family: 'Anton', sans-serif;
     }
 
     .photo-frame {
         border: 2px solid var(--color-primary) !important;
-        box-shadow: 0 0 30px rgba(230, 175, 21, 0.25) !important;
+        box-shadow: 0 0 30px rgba(255,64,84, 0.25) !important;
     }
 
     .benefit-card:hover {
         border-color: var(--color-primary) !important;
-        box-shadow: 0 15px 40px rgba(230, 175, 21, 0.15) !important;
+        box-shadow: 0 15px 40px rgba(255,64,84, 0.15) !important;
     }
 </style>
 <script src="/site-forms.js?v=20261013"></script>
@@ -210,7 +210,7 @@
 <section id="advanced-pillars" style="padding: 6rem 0; background: linear-gradient(180deg, #050505 0%, #111 100%); position: relative; overflow: hidden;">
 <!-- Glowing background orbs -->
 <div style="position: absolute; top: -10%; left: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,42,95,0.1) 0%, transparent 70%); filter: blur(40px); pointer-events: none;"></div>
-<div style="position: absolute; bottom: -10%; right: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(230,175,21,0.1) 0%, transparent 70%); filter: blur(40px); pointer-events: none;"></div>
+<div style="position: absolute; bottom: -10%; right: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,64,84,0.1) 0%, transparent 70%); filter: blur(40px); pointer-events: none;"></div>
 <div class="container" style="position: relative; z-index: 2;">
 <div style="text-align: center; margin-bottom: 4rem;">
 <span style="color: var(--color-primary); font-weight: 800; letter-spacing: 3px; text-transform: uppercase; font-size: 0.9rem;">The Curriculum</span>
@@ -293,7 +293,7 @@
                 inset: 0;
                 border-radius: 24px;
                 padding: 2px;
-                background: linear-gradient(135deg, rgba(230,175,21,0.5), rgba(255,42,95,0.5));
+                background: linear-gradient(135deg, rgba(255,64,84,0.5), rgba(255,42,95,0.5));
                 -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
                 -webkit-mask-composite: xor;
                 mask-composite: exclude;
@@ -303,7 +303,7 @@
             .adv-card:hover {
                 transform: translateY(-10px);
                 background: rgba(255, 255, 255, 0.04);
-                box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 40px rgba(230,175,21,0.1);
+                box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 40px rgba(255,64,84,0.1);
             }
             .adv-card:hover::before {
                 opacity: 1;
@@ -320,7 +320,7 @@
                 transition: all 0.5s ease;
             }
             .adv-card:hover .adv-num {
-                color: rgba(230,175,21,0.08);
+                color: rgba(255,64,84,0.08);
                 transform: scale(1.1) rotate(5deg);
             }
             .adv-content {
@@ -330,7 +330,7 @@
             .adv-icon {
                 font-size: 2.5rem;
                 margin-bottom: 1rem;
-                filter: drop-shadow(0 0 10px rgba(230,175,21,0.4));
+                filter: drop-shadow(0 0 10px rgba(255,64,84,0.4));
                 transition: transform 0.4s ease;
             }
             .adv-card:hover .adv-icon {
@@ -367,37 +367,37 @@
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 14rem),1fr));gap:1rem;">
     <article>
       <h3>Regular Ticket — Solo</h3>
-      <p><strong style="font-size:2rem;color:#e6af15;">CHF 250</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 257.55 total incl. fees</span></p>
+      <p><strong style="font-size:2rem;color:#ff4054;">CHF 250</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 257.55 total incl. fees</span></p>
       <p>One Leader or Follower.</p>
       <button type="button" class="btn btn-primary" onclick="openModalWithTicket('regular_solo')">REGISTER SOLO</button>
     </article>
     <article>
       <h3>Regular Ticket — Couple</h3>
-      <p><strong style="font-size:2rem;color:#e6af15;">CHF 480</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 494.22 total incl. fees</span></p>
+      <p><strong style="font-size:2rem;color:#ff4054;">CHF 480</strong><br><span style="display:inline-block;color:#fff;font-size:.9rem;font-weight:600;">CHF 494.22 total incl. fees</span></p>
       <p>One Leader and one Follower. Save CHF 10 per person compared with two solo tickets (before fees).</p>
       <button type="button" class="btn btn-primary" onclick="openModalWithTicket('regular_couple')">REGISTER AS A COUPLE</button>
     </article>
   </div>
-<p class="booking-note ml-ticket-policy" style="color:#ccc;font-size:.9rem;line-height:1.6;margin:1.25rem 0 0;"><strong style="color:#fff;">Ticket policy:</strong> Tickets are generally non-refundable if you cancel. By arrangement with MasteryLab, a ticket may be transferred to another participant (same dance role where applicable) or its paid value credited towards a future eligible Dance Lab, subject to availability and approval. Please contact us at least 72 hours before the Lab. Exceptions may be agreed in justified cases. <a href="/terms-of-service/" style="color:#e6af15;text-decoration:underline;">Terms &amp; Conditions</a></p>
+<p class="booking-note ml-ticket-policy" style="color:#ccc;font-size:.9rem;line-height:1.6;margin:1.25rem 0 0;"><strong style="color:#fff;">Ticket policy:</strong> Tickets are generally non-refundable if you cancel. By arrangement with MasteryLab, a ticket may be transferred to another participant (same dance role where applicable) or its paid value credited towards a future eligible Dance Lab, subject to availability and approval. Please contact us at least 72 hours before the Lab. Exceptions may be agreed in justified cases. <a href="/terms-of-service/" style="color:#ff4054;text-decoration:underline;">Terms &amp; Conditions</a></p>
 </div>
 <!-- Multi-Deal Ladies -->
-<div style="display: none; background: rgba(230,175,21,0.08); border: 2px solid rgba(230,175,21,0.5); border-radius: 14px; padding: 2rem 2.5rem; text-align: center; min-width: 250px; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+<div style="display: none; background: rgba(255,64,84,0.08); border: 2px solid rgba(255,64,84,0.5); border-radius: 14px; padding: 2rem 2.5rem; text-align: center; min-width: 250px; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
 <p style="color: var(--color-primary); font-size: 0.9rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 1rem;">🎫 Multi-Deal Ladies</p>
 <p style="margin: 0; color: #fff; font-size: 1rem;"><span style="color: var(--color-primary); font-size: 2.2rem; font-weight: 900;">180 CHF</span></p>
 <p style="color: var(--color-primary); font-size: 0.85rem; font-weight: 600; margin: 0.5rem 0 1rem;">Saving 40 CHF</p>
-<hr style="border: none; border-top: 1px solid rgba(230,175,21,0.2); margin: 1rem 0;"/>
+<hr style="border: none; border-top: 1px solid rgba(255,64,84,0.2); margin: 1rem 0;"/>
 <p style="color: rgba(255,255,255,0.4); font-size: 0.8rem; margin: 0 0 0.5rem;">if they book another lab as full pass</p>
-<p style="color: #e6af15; font-size: 0.82rem; font-weight: 700; margin: 0.5rem 0 1rem;">🎁 Includes 50% Discount on Party Tickets &amp; 10% on Dance Outfits</p>
+<p style="color: #ff4054; font-size: 0.82rem; font-weight: 700; margin: 0.5rem 0 1rem;">🎁 Includes 50% Discount on Party Tickets &amp; 10% on Dance Outfits</p>
 <a class="btn btn-primary ticket-enquiry" href="mailto:masterylab1.0@gmail.com?subject=Styling%20Lab%2026%E2%80%9327%20June%202027%20multi_ladies">ENQUIRE ABOUT THIS PASS →</a>
 </div>
 <!-- Multi-Deal Men -->
-<div style="display: none; background: rgba(230,175,21,0.08); border: 2px solid rgba(230,175,21,0.5); border-radius: 14px; padding: 2rem 2.5rem; text-align: center; min-width: 250px; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+<div style="display: none; background: rgba(255,64,84,0.08); border: 2px solid rgba(255,64,84,0.5); border-radius: 14px; padding: 2rem 2.5rem; text-align: center; min-width: 250px; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
 <p style="color: var(--color-primary); font-size: 0.9rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 1rem;">🎫 Multi-Deal Men</p>
 <p style="margin: 0; color: #fff; font-size: 1rem;"><span style="color: var(--color-primary); font-size: 2.2rem; font-weight: 900;">180 CHF</span></p>
 <p style="color: var(--color-primary); font-size: 0.85rem; font-weight: 600; margin: 0.5rem 0 1rem;">Saving 40 CHF</p>
-<hr style="border: none; border-top: 1px solid rgba(230,175,21,0.2); margin: 1rem 0;"/>
+<hr style="border: none; border-top: 1px solid rgba(255,64,84,0.2); margin: 1rem 0;"/>
 <p style="color: rgba(255,255,255,0.4); font-size: 0.8rem; margin: 0 0 0.5rem;">if they book another lab as full pass</p>
-<p style="color: #e6af15; font-size: 0.82rem; font-weight: 700; margin: 0.5rem 0 1rem;">🎁 Includes 50% Discount on Party Tickets &amp; 10% on Dance Outfits</p>
+<p style="color: #ff4054; font-size: 0.82rem; font-weight: 700; margin: 0.5rem 0 1rem;">🎁 Includes 50% Discount on Party Tickets &amp; 10% on Dance Outfits</p>
 <a class="btn btn-primary ticket-enquiry" href="mailto:masterylab1.0@gmail.com?subject=Styling%20Lab%2026%E2%80%9327%20June%202027%20multi_men">ENQUIRE ABOUT THIS PASS →</a>
 </div>
 </div></div>
@@ -439,9 +439,9 @@
 </div>
 
 <div class="form-group"><label>Full address (street, postcode, city, country)<input type="text" class="form-input" name="address" required maxlength="300"></label></div><div class="form-group"><label>Dance role<select class="form-input" name="dance_role" required><option value="">Choose</option><option>Leader</option><option>Follower</option></select></label></div><div class="form-group"><label>Teacher or dancer<select class="form-input" name="role" required><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></label></div>
-<fieldset id="stylingPartnerFields" hidden disabled style="min-width:0;border:1px solid rgba(230,175,21,.4);border-radius:10px;padding:1rem;display:none;"><legend style="color:#e6af15;font-family:Anton;font-size:1.2rem;padding:0 .45rem;">PARTNER'S DETAILS</legend><div style="display:grid;gap:1rem;"><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_first_name" style="color:#ccc;font-size:.85rem;font-weight:600;">First name *</label><input id="styling_partner_first_name" name="partner_first_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_last_name" style="color:#ccc;font-size:.85rem;font-weight:600;">Family name *</label><input id="styling_partner_last_name" name="partner_last_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_email" style="color:#ccc;font-size:.85rem;font-weight:600;">Email address *</label><input id="styling_partner_email" name="partner_email" type="email" maxlength="150" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_phone" style="color:#ccc;font-size:.85rem;font-weight:600;">Phone / WhatsApp *</label><input id="styling_partner_phone" name="partner_phone" type="tel" maxlength="40" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_dance_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Dance role *</label><select id="styling_partner_dance_role" name="partner_dance_role" class="form-input" disabled><option value="">Choose</option><option>Leader</option><option>Follower</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Teacher or dancer *</label><select id="styling_partner_role" name="partner_role" class="form-input" disabled><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_address" style="color:#ccc;font-size:.85rem;font-weight:600;">Full address (street, postcode, city, country) *</label><input id="styling_partner_address" name="partner_address" type="text" maxlength="300" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div></div></fieldset>
+<fieldset id="stylingPartnerFields" hidden disabled style="min-width:0;border:1px solid rgba(255,64,84,.4);border-radius:10px;padding:1rem;display:none;"><legend style="color:#ff4054;font-family:Anton;font-size:1.2rem;padding:0 .45rem;">PARTNER'S DETAILS</legend><div style="display:grid;gap:1rem;"><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_first_name" style="color:#ccc;font-size:.85rem;font-weight:600;">First name *</label><input id="styling_partner_first_name" name="partner_first_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_last_name" style="color:#ccc;font-size:.85rem;font-weight:600;">Family name *</label><input id="styling_partner_last_name" name="partner_last_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_email" style="color:#ccc;font-size:.85rem;font-weight:600;">Email address *</label><input id="styling_partner_email" name="partner_email" type="email" maxlength="150" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_phone" style="color:#ccc;font-size:.85rem;font-weight:600;">Phone / WhatsApp *</label><input id="styling_partner_phone" name="partner_phone" type="tel" maxlength="40" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_dance_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Dance role *</label><select id="styling_partner_dance_role" name="partner_dance_role" class="form-input" disabled><option value="">Choose</option><option>Leader</option><option>Follower</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Teacher or dancer *</label><select id="styling_partner_role" name="partner_role" class="form-input" disabled><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_address" style="color:#ccc;font-size:.85rem;font-weight:600;">Full address (street, postcode, city, country) *</label><input id="styling_partner_address" name="partner_address" type="text" maxlength="300" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div></div></fieldset>
 <div id="formMsg" style="margin-top: 1rem; text-align: center; font-size: 0.9rem;"></div>
-<button id="submitBtn" style="margin-top: 1.5rem; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); color: #000; font-family: 'Anton'; font-size: 1.1rem; letter-spacing: 1px; padding: 1rem; border: none; border-radius: 50px; cursor: pointer; text-transform: uppercase; font-weight: 700; transition: transform 0.2s; box-shadow: 0 5px 15px rgba(230,175,21,0.3);" type="submit">
+<button id="submitBtn" style="margin-top: 1.5rem; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); color: #000; font-family: 'Anton'; font-size: 1.1rem; letter-spacing: 1px; padding: 1rem; border: none; border-radius: 50px; cursor: pointer; text-transform: uppercase; font-weight: 700; transition: transform 0.2s; box-shadow: 0 5px 15px rgba(255,64,84,0.3);" type="submit">
                     Proceed to Payment
                 </button>
 </form>
