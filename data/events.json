@@ -31,7 +31,7 @@
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "27–28 February 2027",
-    "url": "/bachata-teachers-lab/",
+    "url": "/bachata-teachers-lab/#teacher-weekend-1",
     "description": "8 hours of teacher certification training and anatomical pedagogy.",
     "startDate": "2027-02-27",
     "endDate": "2027-02-28",
@@ -84,7 +84,7 @@
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "12–13 June 2027",
-    "url": "/bachata-teachers-lab/",
+    "url": "/bachata-teachers-lab/#teacher-weekend-2",
     "description": "8 hours of teacher methodology, partner mechanics and pedagogy.",
     "aboEligible": false,
     "openLevel": false,
@@ -151,7 +151,7 @@
     "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "9–10 October 2027",
-    "url": "/bachata-teachers-lab/",
+    "url": "/bachata-teachers-lab/#teacher-weekend-3",
     "description": "8 hours of intermediate and advanced Sensual teaching methodology.",
     "startDate": "2027-10-09",
     "endDate": "2027-10-10",
@@ -174,5 +174,18 @@
     "anchor": "dancers-oct-2027",
     "linkLabel": "EXPLORE THE LAB →",
     "artistStatus": "tentative"
+  },
+  {
+    "id": "dominican-teachers-2027",
+    "title": "Bachata Dominican Teacher Education",
+    "artists": "Angela Mariano",
+    "dateLabel": "2027 · 2 educational weekends · dates to be confirmed",
+    "url": "/bachata-dominican-teacher-education/",
+    "description": "15 hours of professional education in Dominican Bachata music, culture, movement and teaching methodology.",
+    "aboEligible": false,
+    "openLevel": false,
+    "dateStatus": "tentative",
+    "bookingStatus": "coming_soon",
+    "linkLabel": "EXPLORE THE PROGRAMME →"
   }
 ]
