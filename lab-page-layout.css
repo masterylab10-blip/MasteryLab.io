@@ -1,6 +1,6 @@
 /* Shared lab detail structure, retaining each programme's artwork and accent. */
 .ml-lab-hero{--ml-accent:#ff4a5d;position:relative!important;isolation:isolate;display:flex!important;align-items:center;justify-content:center;height:auto!important;min-height:min(700px,86svh)!important;overflow:hidden;padding:calc(var(--nav-height,85px) + clamp(38px,5vw,76px)) 20px clamp(55px,6vw,90px)!important;text-align:center;background:#08080c;border-bottom:1px solid #29252c}
-.ml-lab-hero.ml-gold{--ml-accent:#e6bf69}.ml-lab-hero.ml-violet{--ml-accent:#c4adf5}.ml-lab-hero.ml-after-sticky-nav{padding-top:clamp(48px,7vw,90px)!important;min-height:min(680px,80svh)!important}
+.ml-lab-hero.ml-gold{--ml-accent:#ff4a5d}.ml-lab-hero.ml-violet{--ml-accent:#c4adf5}.ml-lab-hero.ml-after-sticky-nav{padding-top:clamp(48px,7vw,90px)!important;min-height:min(680px,80svh)!important}
 .ml-lab-hero .ml-lab-bg{position:absolute;inset:0;z-index:-2;opacity:.65;pointer-events:none}
 .ml-lab-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(5,5,10,.53),rgba(5,5,10,.94));pointer-events:none}
 .ml-lab-hero .ml-lab-inner{position:relative;width:min(100%,1060px);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:clamp(12px,1.5vw,22px);color:#fff}
@@ -12,6 +12,16 @@
 .ml-lab-hero .ml-lab-meta span:first-child{border-color:var(--ml-accent);color:#fff}
 .ml-lab-hero .ml-lab-desc{font:400 clamp(1rem,1.7vw,1.2rem)/1.6 Outfit,Arial,sans-serif;color:#ddd;margin:0;max-width:760px}
 .ml-lab-hero .ml-lab-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:.35rem 0 0}
-.ml-lab-hero .ml-lab-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:205px;padding:.8rem 1.3rem;font:700 .88rem/1.25 Outfit,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ml-accent);border-radius:5px;color:#fff;background:rgba(8,8,12,.8);text-decoration:none}
-.ml-lab-hero .ml-lab-actions a:first-child{background:var(--ml-accent);color:#08080c}.ml-lab-hero .ml-lab-actions a:hover,.ml-lab-hero .ml-lab-actions a:focus-visible{filter:brightness(1.15);outline:2px solid #fff;outline-offset:3px}
+.ml-lab-hero .ml-lab-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:205px;padding:.8rem 1.3rem;font:700 .88rem/1.25 Outfit,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid #d6001c;border-radius:5px;color:#fff;background:#d6001c;text-decoration:none}
+.ml-lab-hero .ml-lab-actions a:first-child{background:#d6001c;color:#fff}.ml-lab-hero .ml-lab-actions a:hover,.ml-lab-hero .ml-lab-actions a:focus-visible{filter:brightness(1.15);outline:2px solid #fff;outline-offset:3px}
 @media(max-width:680px){.ml-lab-hero{min-height:0!important;padding:calc(var(--nav-height,72px) + 38px) 16px 48px!important}.ml-lab-hero.ml-after-sticky-nav{padding:42px 16px 48px!important;min-height:0!important}.ml-lab-hero .ml-lab-title{font-size:clamp(2.45rem,9vw,3.4rem)}.ml-lab-hero .ml-lab-meta span{font-size:.8rem;padding:.48rem .66rem}.ml-lab-hero .ml-lab-actions{width:100%;max-width:340px}.ml-lab-hero .ml-lab-actions a{width:100%;min-width:0}}
+
+/* MasteryLab booking and information actions use a single red treatment. */
+body#lab-start :is(a.btn:not(.disabled),button.btn:not(:disabled),a.btn-cta-inviting,a.btn-book-now,a.ml-button,button#submitBtn:not(:disabled)){
+ background:#d6001c!important;color:#fff!important;border:1px solid #d6001c!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-stroke:0!important;animation:none!important;
+}
+body#lab-start :is(a.btn:not(.disabled),button.btn:not(:disabled),a.btn-cta-inviting,a.btn-book-now,a.ml-button,button#submitBtn:not(:disabled)):hover{
+ background:#af0017!important;border-color:#af0017!important;color:#fff!important;
+}
+body#lab-start a.btn-book-now::before{display:none!important}
+body#lab-start a.btn-book-now .ticket-icon{color:#fff!important}
