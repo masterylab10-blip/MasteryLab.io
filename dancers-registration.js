@@ -6,6 +6,12 @@ window.DancersRegistration = (() => {
     solo:'https://buy.stripe.com/aFa6oJggC3G43N8eTodEs1h'
   };
   let form, select, reference;
+  function validateDanceRoles() {
+    const danceRole=form.querySelector('[name="dance_role"]');
+    const partnerRole=form.querySelector('[name="partner_dance_role"]');
+    const sameRole=select.value==='couple' && danceRole.value && partnerRole.value && danceRole.value===partnerRole.value;
+    partnerRole.setCustomValidity(sameRole ? 'Couple tickets need one Leader and one Follower.' : '');
+  }
   function partnerFields() {
     const couple = select.value === 'couple';
     form.querySelector('[data-partner-heading]').hidden=!couple;
@@ -14,6 +20,7 @@ window.DancersRegistration = (() => {
       const input = field.querySelector('input, select'); input.disabled = !couple;
       input.required = couple;
     });
+    validateDanceRoles();
   }
   function choose(ticket) {
     if (!tickets[ticket] || !form) return;
@@ -23,11 +30,14 @@ window.DancersRegistration = (() => {
   }
   document.addEventListener('DOMContentLoaded', () => {
     form = document.getElementById('dancersRegistration'); if (!form) return;
-    select = form.querySelector('[name="ticket"]'); select.addEventListener('change', partnerFields); partnerFields();
+    select = form.querySelector('[name="ticket"]');
+    select.addEventListener('change', partnerFields);
+    form.querySelector('[name="dance_role"]').addEventListener('change', validateDanceRoles);
+    form.querySelector('[name="partner_dance_role"]').addEventListener('change', validateDanceRoles);
+    partnerFields();
     form.addEventListener('submit', async event => {
       event.preventDefault();
-      const danceRole=form.querySelector('[name="dance_role"]'), partnerRole=form.querySelector('[name="partner_dance_role"]');
-      partnerRole.setCustomValidity(select.value==='couple' && danceRole.value===partnerRole.value ? 'Couple tickets need one Leader and one Follower.' : '');
+      validateDanceRoles();
       if (!form.reportValidity()) return;
       const button = form.querySelector('button[type="submit"]'); if (button.disabled) return;
       reference ||= crypto.randomUUID();

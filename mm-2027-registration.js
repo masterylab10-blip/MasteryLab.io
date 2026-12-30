@@ -7,6 +7,12 @@ window.MMRegistration = (() => {
     leader:'https://buy.stripe.com/28E28t5BY1xW3N87qWdEs1d'
   };
   let form, select, reference;
+  function validateDanceRoles() {
+    const danceRole=form.querySelector('[name="dance_role"]');
+    const partnerRole=form.querySelector('[name="partner_dance_role"]');
+    const sameRole=select.value==='couple' && danceRole.value && partnerRole.value && danceRole.value===partnerRole.value;
+    partnerRole.setCustomValidity(sameRole ? 'Couple tickets need one Leader and one Follower.' : '');
+  }
   function partnerFields() {
     const couple = select.value === 'couple';
     form.querySelector('[data-partner-heading]').hidden=!couple;
@@ -15,21 +21,35 @@ window.MMRegistration = (() => {
       const input = field.querySelector('input, select'); input.disabled = !couple;
       input.required = couple;
     });
+    validateDanceRoles();
   }
   function choose(ticket) {
     if (!tickets[ticket] || !form) return;
-    select.value = ticket; partnerFields();
+    select.value = ticket;
     if(ticket!=='couple') form.querySelector('[name="dance_role"]').value=ticket==='leader'?'Leader':'Follower';
+    partnerFields();
     form.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
     select.focus({preventScroll:true});
   }
   document.addEventListener('DOMContentLoaded', () => {
     form = document.getElementById('mm2027Registration'); if (!form) return;
-    select = form.querySelector('[name="ticket"]'); select.addEventListener('change', () => {partnerFields(); if(select.value!=='couple') form.querySelector('[name="dance_role"]').value=select.value==='leader'?'Leader':'Follower';}); partnerFields();
+    select = form.querySelector('[name="ticket"]');
+    const danceRole=form.querySelector('[name="dance_role"]');
+    const partnerRole=form.querySelector('[name="partner_dance_role"]');
+    function syncTicketRole() {
+      if(select.value!=='couple') danceRole.value=select.value==='leader'?'Leader':'Follower';
+      partnerFields();
+    }
+    select.addEventListener('change', syncTicketRole);
+    danceRole.addEventListener('change', () => {
+      if(select.value!=='couple' && danceRole.value) select.value=danceRole.value==='Leader'?'leader':'follower';
+      validateDanceRoles();
+    });
+    partnerRole.addEventListener('change', validateDanceRoles);
+    syncTicketRole();
     form.addEventListener('submit', async event => {
       event.preventDefault();
-      const danceRole=form.querySelector('[name="dance_role"]'), partnerRole=form.querySelector('[name="partner_dance_role"]');
-      partnerRole.setCustomValidity(select.value==='couple' && danceRole.value===partnerRole.value ? 'Couple tickets need one Leader and one Follower.' : '');
+      validateDanceRoles();
       if (!form.reportValidity()) return;
       const button = form.querySelector('button[type="submit"]'); if (button.disabled) return;
       reference ||= crypto.randomUUID();
