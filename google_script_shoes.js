@@ -9,6 +9,9 @@
   - Sends order confirmation email with TWINT instructions to customer
 */
 
+var PANA_MIO_UNIT_PRICE = 129.00;
+function doGet(e) { return ContentService.createTextOutput(JSON.stringify({result:'success',currency:'CHF',unitPrice:PANA_MIO_UNIT_PRICE})).setMimeType(ContentService.MimeType.JSON); }
+
 var SPREADSHEET_ID = '1KhMJRIh6fVAv9Uc4W6KIwto9JPZ0tt7t';
 var ADMIN_EMAILS = ['masterylab1.0@gmail.com', 'labmastery@outlook.com'];
 
@@ -62,7 +65,7 @@ function doPost(e) {
     
     var data = null;
     if (e.postData && e.postData.contents) {
-      data = JSON.parse(e.postData.contents);
+      try { data = JSON.parse(e.postData.contents); } catch (parseError) { data = e.parameter; }
     } else {
       data = e.parameter;
     }
@@ -81,7 +84,8 @@ function doPost(e) {
     var shoeModel = data.shoeModel || "Panda Edition";
     var size = data.size || "";
     var qty = parseInt(data.qty || 1, 10);
-    var unitPrice = 100.00; // 100 CHF retail special
+    var unitPrice = PANA_MIO_UNIT_PRICE; // current retail price
+    if (!Number.isInteger(qty) || qty < 1 || (data.unitPrice && parseFloat(data.unitPrice) !== unitPrice)) return ContentService.createTextOutput(JSON.stringify({result:'error',reason:'Invalid quantity or outdated price'})).setMimeType(ContentService.MimeType.JSON);
     var totalPrice = qty * unitPrice;
     var paymentMethod = data.paymentMethod || "TWINT 🇨🇭";
     

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="/clean-urls.js?v=3"></script>
+<script src="/clean-urls.js?v=1"></script>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Order Pana Mio | Premium Footwear | MasteryLab</title>
@@ -253,12 +253,12 @@
 
                     <!-- Left: Large Product Preview & Ticket -->
                     <div class="product-preview">
-                        <div class="product-badge" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Special Discount Applied</div>
+                        <div class="product-badge" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Pana Mio · CHF 129 per pair</div>
                         <h1 class="product-title" style="font-size: clamp(2.8rem, 5vw, 4rem);">PANA MIO<br/><span style="color:#ff2a5f;">DANCE FOOTWEAR</span></h1>
 
                         <!-- Large Dynamic Shoe Image Showcase -->
                         <div style="background: radial-gradient(circle at center, rgba(255,42,95,0.12) 0%, rgba(20,20,25,0.9) 100%); border: 1.5px solid rgba(255,42,95,0.4); border-radius: 24px; padding: 4.5rem 1.5rem 2.2rem; text-align: center; margin-bottom: 1.8rem; position: relative; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.8), inset 0 0 30px rgba(255,42,95,0.15);">
-                            <span style="position: absolute; top: 15px; right: 15px; z-index: 2; background: #ff2a5f; color: #000; font-family: 'Anton'; font-size: 0.95rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; box-shadow: 0 0 15px rgba(255,42,95,0.6);">-10% OFF</span>
+
                             <div style="height: 280px; display: flex; align-items: center; justify-content: center;">
                                 <img decoding="async" height="1024" width="1024" id="mainShoeImg" src="/media/site-optimized/panamio-panda-bg-ff3d80-960.webp" alt="Panamio Dance Shoes" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.9)); transition: all 0.35s ease;" srcset="/media/site-optimized/panamio-panda-bg-ff3d80-480.webp 480w, /media/site-optimized/panamio-panda-bg-ff3d80-960.webp 960w, /media/site-optimized/panamio-panda-bg-ff3d80-1024.webp 1024w" sizes="(max-width: 767px) 90vw, 700px">
                             </div>
@@ -286,9 +286,8 @@
                         </div>
 
                         <div class="product-price" style="margin-bottom: 2rem;">
-                            <span class="price-discounted" style="font-size: 2.4rem; font-family: 'Anton';">100 CHF</span>
-                            <span class="price-original" style="font-size: 1.4rem;">110 CHF</span>
-                            <span style="font-size: 1.05rem; color: #ff2a5f; font-weight: 600;">(Save 10 CHF / 10%)</span>
+                            <span class="price-discounted" style="font-size: 2.4rem; font-family: 'Anton';">CHF 129</span>
+
                         </div>
 
                         <ul class="product-features" style="margin-bottom: 2.5rem;">
@@ -300,15 +299,15 @@
 
                         <div style="background: rgba(255, 42, 95, 0.08); border: 1px solid rgba(255, 42, 95, 0.35); padding: 1.5rem; border-radius: 16px;">
                             <p style="color: #eee; font-size: 0.95rem; margin: 0; line-height: 1.6;">
-                                💡 <strong>How order & delivery works:</strong> Reserve your pair below. Your order will be logged instantly in our system and confirmed via WhatsApp. You can pay conveniently with <strong>TWINT</strong>, bank transfer.
+                                💡 <strong>How order &amp; delivery works:</strong> Choose your model and contact MasteryLab for your order confirmation and payment instructions. Direct online payment is temporarily unavailable.
                             </p>
                         </div>
                     </div>
 
                     <!-- Right: Order Form with TWINT Checkout -->
                     <div>
-                        <h2 style="font-family: 'Anton', sans-serif; font-size: 2.2rem; color: #fff; margin-top: 0; margin-bottom: 1.5rem; letter-spacing: 1px;">SECURE CHECKOUT</h2>
-                        <form id="orderForm" method="POST">
+                        <h2 style="font-family: 'Anton', sans-serif; font-size: 2.2rem; color: #fff; margin-top: 0; margin-bottom: 1.5rem; letter-spacing: 1px;">ORDER YOUR SHOES</h2><div id="manual-order-notice" style="background:rgba(255,42,95,.09);border:1px solid rgba(255,42,95,.35);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;"><h3 style="font-family:Anton,sans-serif;color:#fff;margin:0 0 .5rem;">ORDER VIA WHATSAPP</h3><p style="color:#ddd;line-height:1.6;">All models are CHF 129 per pair. Please contact MasteryLab with your chosen model, size and quantity. We will confirm your order and provide payment instructions. Please do not make a payment before receiving confirmation.</p><a class="btn btn-primary" id="manual-whatsapp-link" href="https://wa.me/41778050286?text=Hello%20MasteryLab%2C%20I%20would%20like%20to%20order%20Pana%20Mio%20dance%20shoes." target="_blank" rel="noopener" style="display:inline-flex;margin-top:.8rem;">ORDER VIA WHATSAPP</a></div>
+                        <form id="orderForm" method="POST" hidden style="display:none;">
                             <input type="hidden" id="selectedShoeModel" value="Panda Edition">
                             <input type="hidden" id="selectedPaymentMethod" value="TWINT 🇨🇭">
 
@@ -418,7 +417,7 @@
                             </div>
 
                             <button class="btn btn-primary" id="submitBtn" style="width: 100%; border-radius: 50px; font-family: 'Anton', sans-serif; font-size: 1.35rem; letter-spacing: 1.5px; padding: 1.2rem; background: #ff2a5f; border-color: #ff2a5f; box-shadow: 0 0 25px rgba(255, 42, 95, 0.45); cursor: pointer;" type="submit">
-                                <span id="submitBtnText">COMPLETE ORDER & PAY WITH TWINT (100 CHF)</span>
+                                <span id="submitBtnText">COMPLETE ORDER & PAY WITH TWINT (129 CHF)</span>
                             </button>
 
                         </form>
@@ -441,7 +440,7 @@
                     <img width="140" height="46" src="/media/twint-logo.svg" alt="TWINT" style="height: 24px; width: auto;"> <span>Instant TWINT Payment:</span>
                 </div>
                 <p style="color: #eee; font-size: 0.95rem; margin: 0 0 1.2rem; line-height: 1.5;">
-                    Your order is recorded! Click the button below to send <strong id="successTotalChfTwint" style="color: #fff; font-size: 1.1rem;">100.00 CHF</strong> directly in your <strong>TWINT app</strong>:
+                    Your order is recorded! Click the button below to send <strong id="successTotalChfTwint" style="color: #fff; font-size: 1.1rem;">129.00 CHF</strong> directly in your <strong>TWINT app</strong>:
                 </p>
                 <a id="twintDirectPayLink" href="https://go.twint.ch/1/e/tw?tw=acq.GQ4DcpYaS4SHNwL1x4kiZ0rPxdE1493urtldIW4gEM69VxgU6LzF9DpIJUFtzh36" target="_blank" class="btn" style="background: #00d26a; color: #000; font-family: 'Anton'; font-size: 1.2rem; letter-spacing: 1px; padding: 0.9rem 2rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 0 25px rgba(0,210,106,0.5);">
                     <span>📲 PAY NOW WITH TWINT</span>
@@ -457,7 +456,7 @@
                     <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.3rem;">IBAN:</div>
                     <div style="color: #fff; font-family: monospace; font-size: 1.25rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.8rem;">CH04 0027 8278 1399 6040 T</div>
                     <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase;">Amount:</div>
-                    <div style="color: #ff2a5f; font-weight: 800; font-size: 1.2rem;" id="successTotalChfBank">100.00 CHF</div>
+                    <div style="color: #ff2a5f; font-weight: 800; font-size: 1.2rem;" id="successTotalChfBank">129.00 CHF</div>
                 </div>
                 <p style="color: #bbb; font-size: 0.85rem; margin: 0;">Please include your Order ID as the reference when making the transfer.</p>
             </div>
@@ -471,7 +470,13 @@
 
     <script>
         function selectModel(modelName, imgSrc, btn) {
-            document.getElementById('mainShoeImg').src = imgSrc;
+            const mainImage = document.getElementById('mainShoeImg');
+            const thumb = btn.querySelector('img');
+            if (thumb?.getAttribute('srcset')) mainImage.srcset = thumb.getAttribute('srcset');
+            else mainImage.removeAttribute('srcset');
+            mainImage.src = thumb?.getAttribute('src') || imgSrc;
+            const contact = document.getElementById('manual-whatsapp-link');
+            if (contact) contact.href = 'https://wa.me/41778050286?text=' + encodeURIComponent('Hello MasteryLab, I would like to order Pana Mio ' + modelName + ' dance shoes (CHF 129 per pair). Please let me know how to confirm my order.');
             document.getElementById('shoeModelLabel').textContent = modelName.toUpperCase();
             document.getElementById('selectedShoeModel').value = modelName;
 
@@ -509,7 +514,7 @@
 
         function updateTotal() {
             const qty = parseInt(document.getElementById('qty').value || 1, 10);
-            const total = qty * 100;
+            const total = qty * 129;
             const method = document.getElementById('selectedPaymentMethod').value;
             const btnText = document.getElementById('submitBtnText');
             if (btnText) {
@@ -523,6 +528,10 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             const form = document.getElementById('orderForm');
+            const modelKeys = ['panda','white','shadow','stealth'];
+            const modelIndex = modelKeys.indexOf(new URLSearchParams(window.location.search).get('model'));
+            const modelButtons = document.querySelectorAll('.model-thumb-btn');
+            if (modelButtons[modelIndex < 0 ? 0 : modelIndex]) modelButtons[modelIndex < 0 ? 0 : modelIndex].click();
             const submitBtn = document.getElementById('submitBtn');
             const overlay = document.getElementById('successOverlay');
             const successOrderId = document.getElementById('successOrderId');
@@ -534,16 +543,31 @@
 
             // GOOGLE SHEET APP SCRIPT WEB APP ENDPOINT
             const googleSheetUrl = "https://script.google.com/macros/s/AKfycbxqC3P4HnDN4mciabiBoxaUfYOEtRyQZT2RDB1H-4vvrpsNda1QCymGk9FJ2KcT_jY2/exec";
+            // Only enable direct orders when the deployed receiver confirms the new price.
+            let checkoutReady = false;
+            fetch(googleSheetUrl, {method:'GET', credentials:'omit', cache:'no-store'})
+              .then(response => { if (!response.ok) throw new Error('Checkout unavailable'); return response.json(); })
+              .then(result => {
+                if (result.result === 'success' && result.currency === 'CHF' && Number(result.unitPrice) === 129) {
+                  checkoutReady = true;
+                  document.getElementById('manual-order-notice').hidden = true;
+                  document.getElementById('manual-order-notice').style.display = 'none';
+                  form.hidden = false; form.style.removeProperty('display');
+                  updateTotal();
+                }
+              }).catch(() => { /* keep the manual enquiry option available */ });
+
 
             if (form) {
                 form.addEventListener('submit', function(e) {
                     e.preventDefault();
+                    if (!checkoutReady) return;
 
                     submitBtn.classList.add('btn-loading');
                     submitBtn.disabled = true;
 
                     const qty = parseInt(document.getElementById('qty').value || 1, 10);
-                    const totalChf = qty * 100;
+                    const totalChf = qty * 129;
                     const paymentMethod = document.getElementById('selectedPaymentMethod').value;
 
                     const orderData = {
@@ -556,7 +580,7 @@
                         whatsapp: document.getElementById('whatsapp').value,
                         size: document.getElementById('size').value,
                         qty: qty,
-                        unitPrice: "100 CHF",
+                        unitPrice: "129 CHF",
                         totalPrice: totalChf + " CHF",
                         address: document.getElementById('address').value,
                         city: document.getElementById('city').value,

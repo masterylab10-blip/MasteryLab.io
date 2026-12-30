@@ -5,6 +5,8 @@
 // 4. Click "Deploy" -> "New Deployment" -> "Web App" (Execute as: Me, Access: Anyone)
 // 5. Copy the generated Web App URL and set it as your form action or fetch endpoint.
 
+function doGet(e) { return ContentService.createTextOutput(JSON.stringify({result:'success',currency:'CHF',unitPrice:129})).setMimeType(ContentService.MimeType.JSON); }
+
 function doPost(e) {
   var lock = LockService.getScriptLock();
   lock.tryLock(10000); // Wait up to 10 seconds for other processes to release lock
@@ -31,8 +33,8 @@ function doPost(e) {
     var shoeModel = data.shoeModel || 'Panda Low';
     var shoeSize = data.shoeSize || 'N/A';
     var quantity = parseInt(data.quantity || '1', 10);
-    var basePrice = 100.00; // Flat retail price for Pana Mio (CHF)
-    var discountedUnitPrice = 100.00; // Special Pre-Order Price
+    var basePrice = 129.00; // Current retail price for Pana Mio (CHF)
+    var discountedUnitPrice = basePrice; // No promotional discount
     var subtotal = discountedUnitPrice * quantity;
 
     // --- SHEET HANDLING ---
@@ -92,7 +94,7 @@ function doPost(e) {
         'Model: ' + shoeModel + '\n' +
         'Size: ' + shoeSize + '\n' +
         'Quantity: ' + quantity + '\n' +
-        'Total Price: ' + subtotal.toFixed(2) + ' CHF (Pre-Order Promo Discount Applied)\n\n' +
+        'Total Price: ' + subtotal.toFixed(2) + ' CHF\n\n' +
         'View Google Sheet Database: ' + ss.getUrl()
     });
 
@@ -143,14 +145,14 @@ function generateShoeEmailHtml(name, model, size, qty, total) {
     '</div>' +
     '<div style="padding: 30px; line-height: 1.6;">' +
     '<p style="font-size: 16px;">Hi <strong>' + name + '</strong>,</p>' +
-    '<p>Thank you for pre-ordering your premium **Panamio Dance Shoes** through the MasteryLab collection. Your custom order is now secured at our special promotional price!</p>' +
+    '<p>Thank you for pre-ordering your premium **Panamio Dance Shoes** through the MasteryLab collection. Your custom order is now secured!</p>' +
     
     '<div style="background: #f7f8fa; padding: 20px; border-left: 4px solid ' + modelColor + '; margin: 25px 0; border-radius: 4px;">' +
     '<h3 style="margin-top: 0; color: #000000; font-size: 16px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px;">Order Details</h3>' +
     '<p style="margin: 6px 0;"><strong>👟 Model:</strong> Panamio ' + model + '</p>' +
     '<p style="margin: 6px 0;"><strong>📏 Size:</strong> EU ' + size + '</p>' +
     '<p style="margin: 6px 0;"><strong>🔢 Quantity:</strong> ' + qty + '</p>' +
-    '<p style="margin: 6px 0; font-size: 16px; color: ' + modelColor + ';"><strong>💰 Price:</strong> <strong>' + total.toFixed(2) + ' CHF</strong> <span style="font-size: 12px; color: #777;">(Special Pre-Order Discount Applied!)</span></p>' +
+    '<p style="margin: 6px 0; font-size: 16px; color: ' + modelColor + ';"><strong>💰 Price:</strong> <strong>' + total.toFixed(2) + ' CHF</strong></p>' +
     '</div>' +
     
     '<h3 style="color: #000000; font-size: 16px; margin-top: 25px;">Next Steps:</h3>' +
