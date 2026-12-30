@@ -394,8 +394,13 @@
 .home-page #teacher-education .teacher-home-card[data-lab-color]:is(:hover,:focus-visible,:focus-within){border-color:#c4adf5!important}
 </style>
 <style id="teacher-date-button-hover">
-.home-page #teacher-education .teacher-programme-dates a:hover{border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;outline:none}
-.home-page #teacher-education .teacher-programme-dates a:focus-visible{border-color:#ff4054!important;outline:2px solid #ff4054;outline-offset:2px}
+.home-page #teacher-education .teacher-programme-dates a:hover,
+.home-page #about [data-lab-color] :is(.hero-teacher-dates,.mobile-teacher-dates) a:hover,
+.home-page #schedule-2027 [data-lab-color] .season-teacher-dates a:hover{border-color:#c4adf5!important;background:rgba(196,173,245,.12)!important;outline:none}
+.home-page #teacher-education .teacher-programme-dates a:focus-visible,
+.home-page #about [data-lab-color] :is(.hero-teacher-dates,.mobile-teacher-dates) a:focus-visible,
+.home-page #schedule-2027 [data-lab-color] .season-teacher-dates a:focus-visible{border-color:#c4adf5!important;outline:2px solid #c4adf5;outline-offset:2px}
+.home-page #about :is(.education-hero-card,.mobile-teacher-ticket)[data-lab-color]:is(:hover,:focus-visible,:focus-within){border-color:#c4adf5!important}
 </style>
 <style id="teacher-calendar-violet-hover">
 .home-page #schedule-2027 .education-season-card[data-lab-color]:is(:hover,:focus-visible,:focus-within){border-color:#c4adf5!important}
