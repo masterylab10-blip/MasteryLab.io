@@ -155,5 +155,21 @@
     "endDate": "2027-10-10",
     "aboEligible": false,
     "openLevel": false
+  },
+  {
+    "id": "dancers-oct-2027",
+    "title": "Bachata Dancers Lab",
+    "artists": "To be announced",
+    "dateLabel": "Proposed: 30–31 October 2027 · date to be confirmed",
+    "url": "/#dancers-oct-2027",
+    "description": "A second Dancers Lab is planned for October. Date, artists and programme are subject to confirmation.",
+    "proposedStartDate": "2027-10-30",
+    "proposedEndDate": "2027-10-31",
+    "dateStatus": "tentative",
+    "openLevel": true,
+    "aboEligible": true,
+    "bookingStatus": "coming_soon",
+    "anchor": "dancers-oct-2027",
+    "linkLabel": "DETAILS TO BE CONFIRMED"
   }
 ]
