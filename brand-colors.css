@@ -150,3 +150,15 @@ body[data-ml-brand] :is(.teacher-programme-dates a,.hero-teacher-dates a,.mobile
 body[data-ml-brand] .ml-pass-promo .ml-button:is(:hover,:focus-visible){border-color:var(--ml-brand-red)!important;background-color:rgba(214,0,28,.12)!important}
 body[data-ml-brand] :is(.form-input,.mm-register input,.mm-register select,.mm-register textarea,.contact-form input,.contact-form select,.contact-form textarea):not([aria-invalid="true"]):not(:disabled){border-color:var(--ml-control-line)!important}
 body[data-ml-brand] :is(.form-input,.mm-register input,.mm-register select,.mm-register textarea,.contact-form input,.contact-form select,.contact-form textarea):not([aria-invalid="true"]):not(:disabled):focus{border-color:var(--ml-brand-accent)!important;outline-color:var(--ml-brand-accent)}
+
+/* Complete frames inherited from older inline Lab layouts. */
+body[data-ml-brand]#lab-start :is(.mm-register,.mm-register article,.september-ticket-grid article,.september-artist){border-color:var(--ml-frame-line)!important;box-shadow:none!important}
+body[data-ml-brand]#lab-start :is(.mm-register article,.september-ticket-grid article,.september-artist):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-brand] :is(#dates,#dates-location,#teacher-dates,#accommodations) div[style*="border:"]{border-color:var(--ml-frame-line)!important;box-shadow:none!important}
+body[data-ml-brand] :is(#dates,#dates-location) div[style*="border:"]:not(:has(div[style*="border:"])):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-brand] #accommodations div[style*="border:"]:has(>div>img):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-brand] #accommodations span[style*="#00d26a"]{background:#101014!important;color:var(--ml-brand-red)!important}
+body[data-ml-brand] #accommodations div[style*="color: #00d26a"]{color:#fff!important}
+body[data-ml-brand] #accommodations a[href*="iipapartments.ch"]{color:#fff!important;background:#101014!important;box-shadow:inset 0 0 0 1px var(--ml-control-line)!important}
+body[data-ml-brand] #accommodations a[href*="iipapartments.ch"]:is(:hover,:focus-visible){background:var(--ml-brand-tint)!important;box-shadow:inset 0 0 0 1px var(--ml-brand-accent)!important;outline-color:var(--ml-brand-accent)}
+body[data-ml-brand] .photo-frame{transform:none!important}
