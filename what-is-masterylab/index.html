@@ -215,6 +215,191 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 @media(max-width:680px){.about-page .about-benefits-grid{grid-template-columns:1fr;gap:10px}}
 @media(prefers-reduced-motion:reduce){.about-page .about-benefit-card{transition:none}}
 </style>
+<style id="about-home-lab-cards">
+#other-labs{padding:clamp(2.5rem,5vw,4.5rem) 0;background:#09090c;border-top:1px solid rgba(255,255,255,.08)}
+.other-labs-heading{text-align:center;margin:0 auto 2rem;max-width:760px}
+.other-labs-heading h2{font:400 clamp(2.4rem,5vw,3.75rem)/1.1 Anton,sans-serif;letter-spacing:.03em;color:#fff;text-transform:uppercase;margin:0 0 .6rem}
+.other-labs-heading p{color:#bdbdbd;font:400 1.05rem/1.55 Outfit,sans-serif}
+.other-labs-grid{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:center;align-items:stretch;max-width:1280px;margin:0 auto}
+.other-lab-card{flex:0 0 calc((100% - 2.5rem)/3);min-width:0;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.15);border-radius:12px;overflow:hidden;background:#101014;color:#fff;text-decoration:none;transition:border-color .2s,transform .2s}
+.other-lab-card:hover,.other-lab-card:focus-visible{border-color:#e6243d;transform:translateY(-3px)}
+.other-lab-card:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.other-lab-picture{position:relative;aspect-ratio:4/3;overflow:hidden;background:#17171b}
+.other-lab-picture img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.other-lab-picture:after{display:none}
+#other-labs .planned-lab-picture{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#101014}
+#other-labs .planned-lab-picture img{width:100%;height:100%;object-fit:contain;object-position:center}
+.other-lab-detail{padding:1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.other-lab-kind{color:#ff4a5d;font:700 .72rem/1.2 Outfit,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.55rem}
+.other-lab-card.education{border-color:#514064;background:#11111a}.other-lab-card.education:hover,.other-lab-card.education:focus-visible{border-color:#c084fc}.other-lab-card.education .other-lab-picture{aspect-ratio:1/1;background:#0d0d13}.other-lab-card.education .other-lab-kind{color:#c084fc}
+.other-lab-card h3{font:400 clamp(1.4rem,2vw,1.85rem)/1.2 Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#fff;margin:0 0 .6rem}
+.other-lab-date{font:700 .9rem/1.45 Outfit,sans-serif;margin:0 0 .45rem;color:#fff}
+.other-lab-artists{font:400 .95rem/1.5 Outfit,sans-serif;color:#bcbcbc;margin:0 0 1rem}
+.other-lab-link{font:700 .8rem/1.35 Outfit,sans-serif;letter-spacing:.08em;color:#ff4a5d;margin-top:auto;text-transform:uppercase}
+.other-lab-card.education .other-lab-link{color:#c084fc}
+@media(max-width:900px){.other-lab-card{flex-basis:calc((100% - 1.25rem)/2)}}
+@media(max-width:560px){.other-lab-card{flex-basis:100%}.other-labs-grid{gap:1rem}.other-lab-picture{aspect-ratio:4/3}.other-lab-detail{padding:1rem}.other-lab-card h3{font-size:1.55rem}}
+
+
+/* Enlarge both Michael & Mayra cards without cropping faces. */
+#other-labs .other-lab-card:is([href="/michael-mayra-2027/#lab-start"],[href="/michael-mayra-show-team-2027/#lab-start"]) .other-lab-picture{aspect-ratio:1/1}
+#other-labs .other-lab-card[href="/michael-mayra-2027/#lab-start"] .other-lab-picture{background:#000}
+#other-labs .other-lab-card[href="/michael-mayra-2027/#lab-start"] .other-lab-picture img{object-fit:contain;object-position:center;transform:scale(1.10);transform-origin:50% 0}
+#other-labs .other-lab-card[href="/man-lady-styling-lab/#lab-start"] .other-lab-picture{aspect-ratio:1/1}
+#other-labs .other-lab-card[href="/man-lady-styling-lab/#lab-start"] .other-lab-picture img{object-fit:contain;object-position:center}
+#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .other-lab-picture{aspect-ratio:960/325;display:block;background:#0b0b0e;overflow:hidden}
+#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .other-lab-picture img{width:100%;height:100%;object-fit:cover;object-position:center 23.2%}
+#other-labs .other-lab-card[href="/michael-mayra-show-team-2027/#lab-start"] .other-lab-picture img{object-fit:cover;object-position:50% 50%}
+#other-labs .other-lab-card[href="/michael-mayra-show-team-2027/#lab-start"] .other-lab-picture:after{content:"";display:block;position:absolute;inset:auto 2% 2%;aspect-ratio:294/150;background:url('/media/masterylab-header-wings-optimized.webp') center top/157.5% auto no-repeat;pointer-events:none;filter:drop-shadow(0 5px 8px rgba(0,0,0,.5))}
+
+.teacher-nav-link{border-color:#b8a0e2!important;color:#d7c4ff!important}
+.education-hero-card h3{color:#c4adf5!important}
+#teacher-education{scroll-margin-top:calc(var(--nav-height,85px) + 20px)}
+.teacher-home{padding:clamp(3rem,6vw,5rem) 0 20px;background:radial-gradient(ellipse at 50% 0,rgba(139,95,194,.15),transparent 65%),#0b0b10;border-block:1px solid #3d334e}
+.teacher-home-kicker{color:#c4adf5!important;font-weight:700!important;font-size:.78rem!important;letter-spacing:.16em;text-transform:uppercase;margin:0 0 1rem}
+.teacher-home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;max-width:1030px;margin:0 auto}
+.teacher-home-card{display:flex;flex-direction:column;background:#11111a;border:1px solid #423555;border-radius:12px;overflow:hidden;color:#fff;text-decoration:none}
+.teacher-home-card.dominican{border-color:#423555}
+.teacher-home-card:hover,.teacher-home-card:focus-visible{border-color:#c4adf5}
+.teacher-home-card.dominican:hover,.teacher-home-card.dominican:focus-visible{border-color:#c4adf5}
+.teacher-home-picture{height:clamp(225px,28vw,290px);background:#0d0d13}
+.teacher-home-picture img{width:100%;height:100%;display:block;object-fit:contain;object-position:center}
+.teacher-home-detail{padding:1.5rem;display:flex;flex-direction:column;flex:1}
+.teacher-home-kind,.teacher-home-link{color:#c4adf5;font:700 .76rem/1.3 Outfit,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.dominican .teacher-home-kind,.dominican .teacher-home-link{color:#dfbe80}
+.teacher-home-card h3{color:#fff;font:400 clamp(1.5rem,2.6vw,2.2rem)/1.15 Anton,sans-serif;text-transform:uppercase;margin:.65rem 0}
+.teacher-home-date{color:#fff;font-weight:700;margin:.2rem 0}
+.teacher-home-artists{color:#bcb9c6;margin:.2rem 0 1rem}
+.teacher-home-link{margin-top:auto}
+.teacher-home-more{border-color:#fff!important;color:#fff!important}
+#other-labs .other-lab-card{flex-basis:calc((100% - 1.25rem)/2);max-width:475px}
+@media(min-width:1500px){#other-labs .other-lab-card{flex-basis:calc((100% - 3.75rem)/4);max-width:none}}
+@media(min-width:1280px){.about-page .navbar .nav-ticket-group{gap:5px}.about-page .navbar .nav-ticket-group a{padding-inline:clamp(5px,.45vw,9px);font-size:.65rem}}
+@media(min-width:1024px) and (max-width:1279px){.about-page .navbar .nav-links{gap:4px}.about-page .navbar .nav-links a{padding-inline:6px;font-size:.65rem}}
+@media(max-width:680px){.teacher-home-grid{grid-template-columns:1fr}#other-labs .other-lab-card{flex-basis:100%;max-width:none}}
+
+
+.teacher-ticket-group,.grouped-teacher-card{position:relative}
+.teacher-ticket-main{color:inherit;text-decoration:none}
+.teacher-ticket-main::after,.grouped-teacher-card .teacher-home-link::after{content:"";position:absolute;inset:0;z-index:1}
+.hero-teacher-dates,.season-teacher-dates{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:.35rem 0}
+.hero-teacher-dates a,.season-teacher-dates a{position:relative;z-index:3;display:inline-block;border:1px solid #665481;border-radius:4px;color:#eee3ff;font-weight:700;font-size:.82rem;line-height:1.35;padding:4px 7px;text-decoration:none}
+.hero-teacher-dates a:hover,.season-teacher-dates a:hover{background:#39264d}
+.teacher-programme-dates a,.mobile-teacher-dates a{position:relative;z-index:3}
+.education-season-card{border-color:#665481!important}
+.education-season-card .event-date,.education-season-card .event-link{color:#c4adf5!important}
+.season-teacher-dates{justify-content:flex-start}
+@media(max-width:767px){.mobile-teacher-dates a{min-height:28px}}
+
+
+/* One palette for header cards, phone tickets, programme cards and the 2027 calendar. */
+.about-page { --lab-dancers: #ff4054; --lab-sensual: #c4adf5; --lab-dominican: var(--lab-sensual); --lab-mym: var(--lab-dancers); --lab-styling: var(--lab-dancers); }
+.about-page [data-lab-color="dancers"] { --lab-accent: var(--lab-dancers); }
+.about-page [data-lab-color="sensual"] { --lab-accent: var(--lab-sensual); }
+.about-page [data-lab-color="dominican"] { --lab-accent: var(--lab-dominican); }
+.about-page [data-lab-color="gold"] { --lab-accent: var(--lab-mym); }
+.about-page [data-lab-color="styling"] { --lab-accent: var(--lab-styling); }
+.about-page [data-lab-color="combined"] { --lab-accent: var(--lab-dancers); }
+#about .hero-card[data-lab-color], #about .mobile-ticket[data-lab-color] { border-bottom-color: var(--lab-accent); }
+#about .hero-card[data-lab-color] h3, #about .mobile-ticket[data-lab-color] :is(strong,.mobile-ticket-title),
+#schedule-2027 .season-card[data-lab-color] :is(h3,.event-date,.event-link),
+#other-labs .other-lab-card[data-lab-color] :is(h3,.other-lab-kind,.other-lab-link),
+#teacher-education .teacher-home-card[data-lab-color] :is(h3,.teacher-home-kind,.teacher-home-link),
+#about .mobile-teacher-ticket[data-lab-color] .mobile-ticket-subtitle { color: var(--lab-accent) !important; }
+#about .hero-card[data-lab-color] h3 a, #teacher-education .teacher-home-card[data-lab-color] h3 a { color: inherit; }
+#schedule-2027 .season-card[data-lab-color], #teacher-education .teacher-home-card[data-lab-color] {
+  border-color: var(--lab-accent) !important;
+  border-color: color-mix(in srgb, var(--lab-accent) 63%, #25252c) !important;
+}
+#about :is(.hero-card,.mobile-ticket)[data-lab-color]:is(:hover,:focus-within),
+#other-labs .other-lab-card[data-lab-color]:is(:hover,:focus-visible),
+#teacher-education .teacher-home-card[data-lab-color]:is(:hover,:focus-within),
+#schedule-2027 .season-card[data-lab-color]:is(:hover,:focus-within) { border-color: var(--lab-accent) !important; }
+#about [data-lab-color] :is(.hero-teacher-dates,.mobile-teacher-dates) a,
+#schedule-2027 [data-lab-color] .season-teacher-dates a, #teacher-education [data-lab-color] .teacher-programme-dates a { color: var(--lab-accent); border-color: var(--lab-accent); border-color: color-mix(in srgb, var(--lab-accent) 60%, #292931); }
+#teacher-education [data-lab-color] .teacher-programme-dates a:after { color: var(--lab-accent); }
+#about [data-lab-color] :is(.hero-teacher-dates,.mobile-teacher-dates) a:hover,
+#schedule-2027 [data-lab-color] .season-teacher-dates a:hover,
+#teacher-education [data-lab-color] .teacher-programme-dates a:hover { background: color-mix(in srgb, var(--lab-accent) 15%, #101014); }
+.about-page [data-lab-color="combined"] :is(h3,strong) { color: var(--lab-accent) !important; }
+.about-page [data-lab-color="combined"] .lab-word-dominican { color: inherit; }
+.about-page [data-lab-color="combined"] .lab-word-sensual { color: inherit; }
+#about :is(.hero-card,.mobile-ticket)[data-lab-color="combined"] { border-bottom:2px solid var(--lab-accent); }
+
+.about-page :is(.education-hero-card,.mobile-teacher-ticket,.teacher-home-card,.education-season-card)[data-lab-color]{--lab-accent:var(--lab-sensual)}
+
+#other-labs .grouped-dancers-card{position:relative}
+#other-labs .grouped-dancers-card .other-lab-link::after{content:"";position:absolute;inset:0;z-index:1}
+#other-labs .grouped-dancers-card:focus-within{border-color:var(--lab-accent)}
+#other-labs .dancers-programme-dates{display:grid;gap:0;margin:0 0 .45rem}
+#other-labs .dancers-programme-dates a{position:relative;z-index:3;min-height:26px;display:flex;align-items:center;color:inherit;font:inherit;line-height:1.4;text-decoration:none}
+#other-labs .dancers-programme-dates a:hover,#other-labs .dancers-programme-dates a:focus-visible{color:var(--lab-accent);outline:2px solid var(--lab-accent);outline-offset:2px}
+@media(min-width:1200px){
+#other-labs>.container{width:calc(100% - 64px);max-width:1760px}
+#other-labs .other-labs-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:none;gap:clamp(.8rem,1.25vw,1.25rem)}
+#other-labs .other-lab-card{min-width:0;width:100%;max-width:none}
+#other-labs .other-lab-detail{padding:clamp(.8rem,1.05vw,1.1rem)}
+#other-labs .other-lab-card h3{font-size:clamp(1.25rem,1.55vw,1.65rem)}
+}
+
+
+/* Consistent neutral outlines; MasteryLab red on pointer or keyboard interaction. */
+.about-page #about :is(.hero-card,.mobile-ticket)[data-lab-color],
+.about-page #other-labs .other-lab-card[data-lab-color],
+.about-page #teacher-education .teacher-home-card[data-lab-color],
+.about-page #schedule-2027 .season-card[data-lab-color],
+.about-page #partners .partner-card{border-color:rgba(255,255,255,.19)!important;transition:border-color .2s,transform .2s,box-shadow .2s}
+.about-page #about :is(.hero-card,.mobile-ticket)[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.about-page #other-labs .other-lab-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.about-page #teacher-education .teacher-home-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.about-page #schedule-2027 .season-card[data-lab-color]:is(:hover,:focus-visible,:focus-within),
+.about-page #partners .partner-card:is(:hover,:focus-visible,:focus-within){border-color:#ff4054!important}
+
+
+/* Two rows composed from the original flyer pixels; no regenerated faces or names. */
+#other-labs .other-lab-card[href="/bachata-dominican-sensual-lab-2027/#lab-start"] .september-lineup-picture{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1%;background:radial-gradient(ellipse at 50% 32%,#4b1019 0%,#15080b 59%,#0b0b0e 100%);overflow:hidden}
+#other-labs .september-lineup-row{flex:none;background-image:url('/media/dominican-sensual-lab-2027-960.webp');background-repeat:no-repeat;background-position-y:28.78%}
+#other-labs .september-lineup-row.lineup-top{width:100%;aspect-ratio:565/262;background-size:169.9115% auto;background-position-x:0%}
+#other-labs .september-lineup-row.lineup-bottom{width:69.9115%;aspect-ratio:395/262;background-size:243.038% auto;background-position-x:100%}
+
+
+.about-page #teacher-education .teacher-home-card[data-lab-color] :is(.teacher-home-artists,.teacher-home-date,.teacher-programme-dates a),
+.about-page #schedule-2027 .education-season-card[data-lab-color] :is(.event-date,.artists,.description,.season-teacher-dates a),
+.about-page #about :is(.education-hero-card,.mobile-teacher-ticket)[data-lab-color] :is(p,.mobile-ticket-subtitle,.hero-teacher-dates a,.mobile-teacher-dates a){color:#fff!important}
+.about-page #teacher-education .teacher-home-card[data-lab-color] .teacher-programme-dates a:after{color:#fff}
+
+
+#dancers-lab-section .lab-category-link{background:#101014;border-color:rgba(255,255,255,.30);color:#fff;transition:border-color .2s,background-color .2s,color .2s,transform .2s}
+#dancers-lab-section .lab-category-link.dancers-category:is(:hover,:focus-visible),
+#dancers-lab-section .lab-info .btn-outline:is(:hover,:focus-visible),
+#other-labs .btn-outline[href="#schedule-2027"]:is(:hover,:focus-visible),
+#teacher-education .teacher-home-more:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important;color:#fff!important;outline-color:#ff4054}
+#dancers-lab-section .lab-category-link.teacher-category:is(:hover,:focus-visible){border-color:#c4adf5!important;background:rgba(196,173,245,.12)!important;color:#fff!important;outline-color:#c4adf5}
+
+
+#other-labs .other-lab-card .other-lab-link{cursor:pointer;transition:color .2s,text-shadow .2s}
+#other-labs .other-lab-card:is(:hover,:focus-within) .other-lab-link{color:#ff6373!important;text-decoration:underline;text-underline-offset:4px}
+#teacher-education .teacher-home-card:is(:hover,:focus-within) .teacher-home-link{color:#c4adf5!important;text-decoration:underline;text-underline-offset:4px}
+
+
+.about-page #teacher-education .teacher-home-card[data-lab-color]:is(:hover,:focus-visible,:focus-within){border-color:#c4adf5!important}
+
+.about-page .about-programmes{padding-block:var(--home-section-space)!important;background:#09090c}
+.about-page #other-labs{padding-top:0;border-top:none;background:transparent}
+.about-page #teacher-education{padding-top:clamp(2rem,4vw,3rem);padding-bottom:0;background:transparent;border:0}
+.about-page #teacher-education .teacher-home-card h3{margin:.65rem 0}
+.about-page .teacher-home-card .teacher-home-picture{display:block}
+.about-page .grouped-teacher-card h3 a{color:inherit;text-decoration:none}
+.about-page .teacher-programme-dates{display:grid;gap:8px;margin:12px 0 18px}
+.about-page .teacher-programme-dates a{display:flex;min-height:44px;align-items:center;justify-content:space-between;background:#181323;color:#fff;border:1px solid #534169;padding:8px 12px;border-radius:5px;font:700 .92rem/1.4 Outfit,sans-serif}
+.about-page .teacher-programme-dates a:after{content:"›";color:#fff;font-size:1.2rem}
+.about-page #teacher-education .teacher-programme-dates a:is(:hover,:focus-visible){border-color:#c4adf5!important;outline:2px solid #c4adf5;outline-offset:2px}
+.about-page .about-pass-eligibility{font:600 .78rem/1.35 Outfit,sans-serif;color:#fff;margin:0 0 .8rem}
+.about-page .about-october-date{position:relative;z-index:3;color:inherit;text-decoration:none}
+.about-page .about-october-date:hover{text-decoration:underline;color:#ff4054}
+.about-page #other-labs .btn-outline:is(:hover,:focus-visible){border-color:#ff4054!important;background:rgba(214,0,28,.12)!important}
+.about-page #other-labs .other-lab-card,.about-page #teacher-education .teacher-home-card{cursor:pointer}
+</style>
 </head>
 <body class="about-page" style="background: #050505; color: white;">
 <!-- Navigation -->
@@ -293,18 +478,16 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </div>
 </section>
 <!-- OUR LABS -->
-<section class="about-programmes" id="our-labs" aria-labelledby="about-programmes-title">
-<div class="container">
-<div class="about-programmes-heading text-center"><h2 id="about-programmes-title" class="glow-white-premium">OUR LABS 2027</h2><p>Two distinct pathways. One commitment to high-quality dance education.</p></div>
-<div class="about-programmes-group"><h3 class="about-group-heading">DANCERS LABS</h3><p class="about-group-intro">Explore our open-level dance training experiences in Switzerland: technique, styling, partnerwork, performance and musicality.</p><div class="about-programme-grid"><article class="about-programme-card"><p class="about-programme-date">6–7 February 2027<br>30–31 October 2027 · Proposed</p><h3>Bachata Sensual Dancers Lab</h3><p class="about-programme-artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="about-programme-description">8h per Lab · Technique, musicality and partnerwork.</p><p class="about-programme-status">Pass eligible · October proposed</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dancers-lab/#lab-start">February Lab →</a><a class="about-programme-link" href="/bachata-dancers-lab-october-2027/#lab-start">October Lab (proposed) →</a></div></article>
-<article class="about-programme-card"><p class="about-programme-date">14–16 May 2027</p><h3>Technique Lab Vol. 3</h3><p class="about-programme-artists">Michael &amp; Mayra</p><p class="about-programme-description">8h during the Lab weekend · Technical precision, body control and connection.</p><p class="about-programme-status">Pass eligible</p><div class="about-programme-actions"><a class="about-programme-link" href="/michael-mayra-2027/#lab-start">Explore the Lab →</a></div></article>
-<article class="about-programme-card"><p class="about-programme-date">14–16 May 2027</p><h3>Show Team Lab</h3><p class="about-programme-artists">Michael &amp; Mayra</p><p class="about-programme-description">Choreography, performance and stage training. Further details coming soon.</p><p class="about-programme-status">Separate booking · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/michael-mayra-show-team-2027/#lab-start">Explore the Lab →</a></div></article>
-<article class="about-programme-card"><p class="about-programme-date">26–27 June 2027</p><h3>Men &amp; Ladies Styling Lab</h3><p class="about-programme-artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><p class="about-programme-description">8h · Sensual, Fusion and Dominican styling.</p><p class="about-programme-status">Pass eligible</p><div class="about-programme-actions"><a class="about-programme-link" href="/man-lady-styling-lab/#lab-start">Explore the Lab →</a></div></article>
-<article class="about-programme-card"><p class="about-programme-date">17–19 September 2027</p><h3>Dominican &amp; Sensual Lab</h3><p class="about-programme-artists">Mika &amp; Dori (live musicians) · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p><p class="about-programme-description">8h Lab · 5 pre-party workshops · 3 parties · Live music.</p><p class="about-programme-status">Pass eligible · Counts as one Lab</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dominican-sensual-lab-2027/#lab-start">Explore the Lab →</a></div></article></div></div>
-<div class="about-programmes-group about-teacher-group"><h3 class="about-group-heading">TEACHER EDUCATION</h3><p class="about-group-intro">Structured professional education for dance educators. Teacher Education is booked separately from Multi-Lab Passes.</p><div class="about-programme-grid"><article class="about-programme-card about-teacher-card"><p class="about-programme-date">27–28 February · 12–13 June<br>9–10 October 2027</p><h3>Bachata Sensual Teacher Education</h3><p class="about-programme-artists">Christina &amp; Rebeca</p><p class="about-programme-description">8h per Lab · Teaching methodology and pedagogy. Join any scheduled date.</p><p class="about-programme-status">Separate application · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-teachers-lab/#lab-start">Explore the programme →</a></div></article>
-<article class="about-programme-card about-teacher-card"><p class="about-programme-date">19–20 June 2027<br>11–12 September 2027</p><h3>Bachata Dominican Teacher Education</h3><p class="about-programme-artists">Angela Mariano</p><p class="about-programme-description">15h in June · Musicality, cultural understanding and teaching methodology. September duration pending.</p><p class="about-programme-status">Separate application · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dominican-teacher-education/#lab-start">Explore the programme →</a></div></article></div></div>
-<div class="text-center about-calendar-link"><a class="nav-btn-outline ticket-shape" href="/#schedule-2027">VIEW FULL 2027 CALENDAR</a></div>
-</div></section>
+<section class="about-programmes" id="our-labs" aria-labelledby="about-programmes-title"><div class="container"><div class="about-programmes-heading text-center"><h2 id="about-programmes-title" class="glow-white-premium">OUR LABS 2027</h2><p>Two distinct pathways. One commitment to high-quality dance education.</p></div></div><section id="other-labs" aria-labelledby="other-labs-heading"><div class="container"><div class="other-labs-heading"><h2 id="other-labs-heading">DANCERS LABS 2027</h2><p>Explore our open-level dance training experiences in Switzerland:<br>technique, styling, partnerwork, performance and musicality.</p></div><div class="other-labs-grid">
+<article class="other-lab-card grouped-dancers-card" data-lab-color="dancers"><div class="other-lab-picture planned-lab-picture"><img src="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp" srcset="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-480.webp 480w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp 960w" sizes="(max-width:680px) 90vw,475px" alt="Ale &amp; Xidan · Aitor &amp; Sara" loading="lazy" decoding="async" width="960" height="960"></div><div class="other-lab-detail"><h3>Bachata Sensual Dancers Lab</h3><p class="other-lab-date">6–7 Feb 2027 · 8h<br><a class="about-october-date" href="/bachata-dancers-lab-october-2027/#lab-start">30–31 Oct 2027 · 8h <span class="planned-date-note">(Proposed)</span></a></p><p class="other-lab-artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="about-pass-eligibility">Pass eligible</p><a class="other-lab-link" href="/#dancers-lab">EXPLORE THE LAB →</a></div></article>
+
+<a class="other-lab-card" href="/michael-mayra-2027/#lab-start" data-lab-color="gold"><div class="other-lab-picture" style="--card-pos:50% 36%"><img src="/media/site-optimized/mym-2027-cover-new-4abfc5-960.webp" alt="Technique Lab Vol. 3 · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><h3>Technique Lab Vol. 3</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend · 8h</p><p class="other-lab-artists">Michael &amp; Mayra</p><p class="about-pass-eligibility">Pass eligible</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/michael-mayra-show-team-2027/#lab-start" data-lab-color="gold"><div class="other-lab-picture" style="--card-pos:50% 25%"><img src="/media/site-optimized/michael-mayra-artists-real-b4a27d-1600.webp" alt="Show Team Lab · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><h3>Show Team Lab</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra<br>Further details coming soon</p><p class="about-pass-eligibility">Separate booking · No pass</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/man-lady-styling-lab/#lab-start" data-lab-color="styling"><div class="other-lab-picture" style="--card-pos:50% 40%"><img src="/media/site-optimized/dominican-sensual-cover-120b65-960.webp" alt="Men &amp; Ladies Styling Lab · Gloria &amp; Micka · Angela Mariano &amp; Ramon" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><h3>Men &amp; Ladies Styling Lab</h3><p class="other-lab-date">26–27 June 2027 · 8h</p><p class="other-lab-artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><p class="about-pass-eligibility">Pass eligible</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+<a class="other-lab-card" href="/bachata-dominican-sensual-lab-2027/#lab-start" data-lab-color="combined"><div class="other-lab-picture september-lineup-picture" role="img" aria-label="Mika and Dori, Angela Mariano and Ramon, Samy El Magico, Michael and Mayra, Ale and Xidan – original artist portraits"><div class="september-lineup-row lineup-top" aria-hidden="true"></div><div class="september-lineup-row lineup-bottom" aria-hidden="true"></div></div><div class="other-lab-detail"><h3><span class="lab-word-dominican">Dominican</span> &amp; <span class="lab-word-sensual">Sensual</span> Lab</h3><p class="other-lab-date">17–19 September 2027 · 8h</p><p class="other-lab-artists">Mika &amp; Dori (Live musicians) ·&nbsp;Angela Mariano &amp; Ramon ·&nbsp;Samy El Magico ·&nbsp;Michael &amp; Mayra ·&nbsp;Ale &amp; Xidan</p><p class="about-pass-eligibility">Pass eligible · Counts as one Lab</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
+</div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape" href="/#schedule-2027">VIEW FULL 2027 CALENDAR</a></div></div></section><section class="teacher-home" id="teacher-education" aria-labelledby="teacher-home-heading"><div class="container"><div class="other-labs-heading"><h2 id="teacher-home-heading">TEACHER EDUCATION</h2><p>Structured professional education for dance educators. Teacher Education is booked separately from Multi-Lab Passes.</p></div><div class="teacher-home-grid"><article class="teacher-home-card sensual grouped-teacher-card" data-lab-color="sensual"><a class="teacher-home-picture" href="/bachata-teachers-lab/#lab-start" aria-label="Explore Bachata Sensual Teacher Education"><img src="/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp" alt="Christina &amp; Rebeca" loading="lazy" decoding="async" width="960" height="540"></a><div class="teacher-home-detail"><h3><a href="/bachata-teachers-lab/#lab-start">Bachata Sensual Teacher Education</a></h3><p class="teacher-home-artists">Christina &amp; Rebeca</p><p class="teacher-home-date">8h per Lab · Join any scheduled date</p><div class="teacher-programme-dates" aria-label="Choose an educational Lab date"><a href="/bachata-teachers-lab/?date=2027-02-27#lab-start">27–28 February 2027</a><a href="/bachata-teachers-lab/?date=2027-06-12#lab-start">12–13 June 2027</a><a href="/bachata-teachers-lab/?date=2027-10-09#lab-start">9–10 October 2027</a></div><p class="about-pass-eligibility">Separate application · No pass</p><a class="teacher-home-link" href="/bachata-teachers-lab/#lab-start">EXPLORE THE PROGRAMME →</a></div></article>
+<article class="teacher-home-card dominican grouped-teacher-card" data-lab-color="dominican"><a class="teacher-home-picture" href="/bachata-dominican-teacher-education/#lab-start"><img src="/media/angela_mariano_new.webp" alt="Angela Mariano" loading="lazy" decoding="async" width="1000" height="1499"></a><div class="teacher-home-detail"><h3><a href="/bachata-dominican-teacher-education/#lab-start">Bachata Dominican Teacher Education</a></h3><p class="teacher-home-artists">Angela Mariano</p><p class="teacher-home-date">Two educational weekends · 15h in June</p><div class="teacher-programme-dates" aria-label="Educational Lab dates"><a href="/bachata-dominican-teacher-education/#lab-start" aria-label="19–20 June 2027 · Bachata Dominican Teacher Education">19–20 June 2027</a><a href="/bachata-dominican-teacher-education/#lab-start" aria-label="11–12 September 2027 · Bachata Dominican Teacher Education">11–12 September 2027</a></div><p class="about-pass-eligibility">Separate application · No pass</p><a class="teacher-home-link" href="/bachata-dominican-teacher-education/#lab-start">EXPLORE THE PROGRAMME →</a></div></article></div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape teacher-home-more" href="/teacher-education/">EXPLORE TEACHER EDUCATION →</a></div></div></section></section>
+
 <!-- BENEFITS -->
 <section class="about-benefits" aria-labelledby="about-benefits-title">
 <div class="container">
