@@ -312,6 +312,23 @@
 #other-labs .dancers-programme-dates a{position:relative;z-index:3;min-height:44px;display:flex;align-items:center;padding:8px 12px;border:1px solid color-mix(in srgb,var(--lab-accent) 60%,#292931);border-radius:5px;color:var(--lab-accent);font:700 .92rem/1.4 Outfit,sans-serif;text-decoration:none}
 #other-labs .dancers-programme-dates a:hover,#other-labs .dancers-programme-dates a:focus-visible{background:color-mix(in srgb,var(--lab-accent) 15%,#101014);outline:2px solid var(--lab-accent);outline-offset:2px}
 </style>
+<style id="contact-ux">
+#contact .contact-intro{margin-bottom:1.75rem}
+#contact .contact-intro p{max-width:600px;margin:1rem auto;color:var(--color-text-muted)}
+#contact .contact-direct-links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.85rem 1.25rem;margin:1.25rem auto 0}
+#contact .contact-email-link{color:#fff;overflow-wrap:anywhere;text-underline-offset:.22em}
+#contact .contact-form-container{max-width:780px;padding:clamp(1.2rem,4vw,2.5rem)}
+#contact .contact-form-note,#contact .contact-data-note{font-size:.9rem;line-height:1.45;color:var(--color-text-muted);margin:0 0 1rem}
+#contact .contact-data-note a{color:#fff;text-decoration:underline}
+#contact .form-label{font-size:.88rem;letter-spacing:.05em;margin-bottom:.45rem}
+#contact .form-label span{font-weight:400;color:var(--color-text-muted);text-transform:none}
+#contact .form-input{font-size:1rem;padding:.9rem;min-height:48px}
+#contact select.form-input{color-scheme:dark;appearance:auto}
+#contact select.form-input option{background:#151515;color:#fff}
+#contact .contact-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.2rem}
+#contact #contactSubmitBtn{min-width:220px}
+@media(max-width:640px){#contact .contact-fields{grid-template-columns:1fr}#contact .contact-direct-links{flex-direction:column}#contact #contactSubmitBtn{width:100%;min-width:0}}
+</style>
 </head>
 <body class="home-page">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
@@ -454,46 +471,61 @@
 <details><summary>Are tickets refundable or transferable?</summary><p>Tickets are generally non-refundable if you cancel. However, if your plans change, you may arrange a transfer to another participant (same dance role where applicable) or request a credit towards a future eligible Dance Lab, subject to availability and approval. Please contact us as early as possible, at least 72 hours before the Lab, so we can discuss the available options. Exceptions may be agreed in justified cases. If MasteryLab cancels the event, paid fees will be refunded. <a href="/terms-of-service/">Read our Terms &amp; Conditions →</a></p></details></div></section>
 </main>
 <!-- Contact Section -->
-<section class="section-padding" id="contact">
+<section class="section-padding" id="contact" aria-labelledby="contact-heading">
 <div class="container">
-<div class="text-center" style="margin-bottom: 3rem;">
-<span class="text-futuristic" data-text="GET IN TOUCH">Get In Touch</span>
-<p style="color: var(--color-text-muted); max-width: 600px; margin: 1rem auto;">
-                    Have questions about our labs? Want to book a private session? We'd love to hear from you.
-                </p>
+<div class="text-center contact-intro">
+<h2 id="contact-heading" class="text-futuristic" data-text="GET IN TOUCH">Get In Touch</h2>
+<p>Have questions about our Labs, Teacher Education or Multi-Lab Passes? We're happy to help.</p>
+<div class="contact-direct-links">
+<a class="btn btn-outline ticket-shape" href="https://wa.me/41778050286?text=Hello%20MasteryLab%21%20I%20have%20a%20question." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
+<a class="contact-email-link" href="mailto:labmastery@outlook.com">labmastery@outlook.com</a>
+</div>
 </div>
 <div class="contact-form-container">
 <form action="https://formsubmit.co/labmastery@outlook.com" id="contactForm" method="POST">
-<!-- FormSubmit Configuration -->
 <input name="_subject" type="hidden" value="New Submission from MasteryLab Website"/>
 <input name="_captcha" type="hidden" value="false"/>
 <input name="_next" type="hidden" value="https://masterylab.ch/contact-thank-you"/>
-<div class="grid-2">
+<p class="contact-form-note">Send us a message. Fields marked * are required.</p>
+<div class="grid-2 contact-fields">
 <div class="form-group">
-<label class="form-label">First Name</label>
-<input class="form-input" name="first_name" placeholder="First Name" required="" type="text"/>
-</div>
-<div class="form-group">
-<label class="form-label">Last Name</label>
-<input class="form-input" name="last_name" placeholder="Last Name" required="" type="text"/>
-</div>
+<label class="form-label" for="contact-first">First name *</label>
+<input class="form-input" id="contact-first" name="first_name" placeholder="First name" required type="text" autocomplete="given-name"/>
 </div>
 <div class="form-group">
-<label class="form-label">Telephone Number</label>
-<input class="form-input" name="phone" placeholder="+41 79 000 00 00" required="" type="tel"/>
+<label class="form-label" for="contact-last">Last name *</label>
+<input class="form-input" id="contact-last" name="last_name" placeholder="Last name" required type="text" autocomplete="family-name"/>
 </div>
 <div class="form-group">
-<label class="form-label">Subject</label>
-<input class="form-input" name="subject" placeholder="What is this regarding?" required="" type="text"/>
+<label class="form-label" for="contact-email">Email address *</label>
+<input class="form-input" id="contact-email" name="email" placeholder="you@example.com" required type="email" autocomplete="email"/>
 </div>
 <div class="form-group">
-<label class="form-label">Message</label>
-<textarea class="form-input" name="message" placeholder="Your Message..." required=""></textarea>
+<label class="form-label" for="contact-phone">Phone <span>(optional)</span></label>
+<input class="form-input" id="contact-phone" name="phone" placeholder="+41 79 000 00 00" type="tel" autocomplete="tel"/>
 </div>
+</div>
+<div class="form-group">
+<label class="form-label" for="contact-subject">What can we help you with? *</label>
+<select class="form-input" id="contact-subject" name="subject" required>
+<option value="" disabled selected>Choose a topic</option>
+<option value="Dance Labs &amp; registration">Dance Labs &amp; registration</option>
+<option value="Teacher Education">Teacher Education</option>
+<option value="Multi-Lab Passes">Multi-Lab Passes</option>
+<option value="Private sessions">Private sessions</option>
+<option value="Dance shoes &amp; outfit">Dance shoes &amp; outfit</option>
+<option value="Other enquiry">Other enquiry</option>
+</select>
+</div>
+<div class="form-group">
+<label class="form-label" for="contact-message">Your message *</label>
+<textarea class="form-input" id="contact-message" name="message" placeholder="Tell us how we can help..." required rows="4"></textarea>
+</div>
+<p class="contact-data-note">We'll use your details to respond to your enquiry. <a href="/privacy-policy/">Privacy Policy</a>.</p>
 <div class="text-center">
-<button class="btn btn-primary ticket-shape" id="contactSubmitBtn" style="min-width: 200px;" type="submit">Send Message</button>
+<button class="btn btn-primary ticket-shape" id="contactSubmitBtn" type="submit">Send Message</button>
 </div>
- </form>
+</form>
 </div>
 </div>
 </section>
@@ -707,12 +739,16 @@
                 data.append('timestamp', new Date().toISOString());
 
                 try {
-                    await SiteForms.submit(googleScriptURL, {
+                    const receipt = await SiteForms.submit(googleScriptURL, {
                         method: 'POST',
                         body: data,
                         mode: 'cors',
                         keepalive: true
                     });
+                    if (receipt.delivery === 'email') {
+                        window.location.assign(contactForm.querySelector('[name="_next"]').value);
+                        return;
+                    }
                 } catch (err) {
                     SiteForms.error(contactForm, btn);
                     btn.innerText = originalText;
