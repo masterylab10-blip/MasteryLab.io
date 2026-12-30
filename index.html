@@ -175,16 +175,23 @@
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&amp;family=Montserrat:wght@400;600;700;800&amp;display=swap">
 <style id="masterylab-faq-v14">
-#masterylab-faq{padding:24px 0 42px;background:#0b0b0d;color:#f7f5f2;border-top:1px solid #2e2b31;scroll-margin-top:100px;text-align:left;font:16px/1.6 'Montserrat',Arial,sans-serif}
+#masterylab-faq{padding:24px 0 42px;background:#0b0b0d;color:#f7f5f2;border-top:1px solid #2e2b31;scroll-margin-top:100px;text-align:left;font:16px/1.6 Outfit,sans-serif}
 #masterylab-faq .faq-wrap{width:min(1280px,calc(100% - 48px));margin:auto}
-#masterylab-faq .faq-eyebrow{color:#ed4354;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:12px}
-#masterylab-faq h2{font:700 clamp(30px,4vw,52px)/1.08 'Oswald','Arial Narrow',Impact,sans-serif;letter-spacing:.015em;text-transform:uppercase;margin:.2em 0 .35em;color:#f7f5f2;text-shadow:none}
-#masterylab-faq details{border-bottom:1px solid #39363d;padding:18px 0}
-#masterylab-faq summary{display:list-item;font-weight:700;font-size:16px;line-height:1.6;cursor:pointer;color:#f7f5f2;list-style:revert}
-#masterylab-faq summary:focus-visible{outline:2px solid #ed4354;outline-offset:4px}
-#masterylab-faq details p{color:#bdbbc2;margin:.6em 0 0;font:400 16px/1.6 Montserrat,Arial,sans-serif;max-width:100ch}
-#masterylab-faq a{color:#ff8994;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:760px){#masterylab-faq{padding:20px 0 32px}#masterylab-faq .faq-wrap{width:calc(100% - 34px)}}
+#masterylab-faq .faq-eyebrow{color:#ff4054;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:10px}
+#masterylab-faq h2{font:400 clamp(30px,4vw,52px)/1.08 Anton,sans-serif;letter-spacing:.025em;text-transform:uppercase;margin:.2em 0 .6em;color:#f7f5f2;text-shadow:none}
+#masterylab-faq details{border:1px solid rgba(255,255,255,.16);border-radius:7px;background:#111114;padding:0;margin:0 0 9px;transition:border-color .2s,background-color .2s}
+#masterylab-faq details:is(:hover,[open]){border-color:#ff4054;background:#151014}
+#masterylab-faq summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;padding:12px 17px;font-weight:700;font-size:16px;line-height:1.4;cursor:pointer;color:#f7f5f2;list-style:none}
+#masterylab-faq summary::-webkit-details-marker{display:none}
+#masterylab-faq summary::marker{content:""}
+#masterylab-faq summary::after{content:"+";display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border:1px solid rgba(255,64,84,.48);border-radius:50%;color:#ff4054;font:600 20px/1 Outfit,sans-serif}
+#masterylab-faq details[open] summary{color:#ff4054}
+#masterylab-faq details[open] summary::after{content:"−";background:#ff4054;color:#09090c}
+#masterylab-faq summary:focus-visible{outline:2px solid #ff4054;outline-offset:-3px;border-radius:7px}
+#masterylab-faq details p{color:#e1dfe3;margin:0;padding:0 17px 16px;font:400 16px/1.6 Outfit,sans-serif;max-width:100ch}
+#masterylab-faq a{color:#ff7583;text-decoration:underline;text-underline-offset:3px}
+#schedule-2027 #man-lady-styling{position:absolute;top:0}
+@media(max-width:760px){#masterylab-faq{padding:20px 0 32px}#masterylab-faq .faq-wrap{width:calc(100% - 34px)}#masterylab-faq summary{padding:12px 13px}#masterylab-faq details p{padding:0 13px 14px}}
 </style>
 <style id="whole-card-navigation">
 #about .hero-card,#other-labs .other-lab-card,.teacher-home-card,#schedule-2027 .season-card{cursor:pointer}
