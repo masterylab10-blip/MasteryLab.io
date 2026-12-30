@@ -153,3 +153,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .weekend-feature .lab-info > .btn {border-color:#83a9dc;color:#dce9ff;background:rgba(23,55,95,.35);}
 .weekend-feature .lab-info > .btn:hover {background:#17375f;}
 @media(max-width:767px){.weekend-feature .weekend-heading{margin-bottom:2rem;}.weekend-heading::before{font-size:.65rem;letter-spacing:.14em;}}
+
+/* MasteryLab full winged wordmark in the existing header; nav dimensions stay unchanged. */
+.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark {content:url('/media/masterylab-header-wings.png');width:148px;height:70px;max-width:46vw;max-height:calc(var(--nav-height) - 12px);object-fit:contain;object-position:center;}
+@media(max-width:767px){.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark{width:126px;height:60px;}}

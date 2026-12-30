@@ -1,5 +1,6 @@
 'use strict';
 document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.navbar img.logo-wordmark').forEach(logo => { logo.removeAttribute('srcset'); logo.removeAttribute('sizes'); logo.width=465; logo.height=220; logo.src='/media/masterylab-header-wings.png'; });
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const phone = matchMedia('(max-width: 767px)');
   const videos = [...document.querySelectorAll('video[data-desktop-src],video[data-decorative]')];
