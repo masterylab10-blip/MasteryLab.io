@@ -68,8 +68,8 @@
 </div>
 </nav>
 <!-- Hero Section -->
-<header class="bio-hero ml-lab-hero ml-violet" aria-labelledby="ml-lab-title"><div class="ml-lab-bg" style="background: url('/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp') center top/cover no-repeat; transform-origin: top center;"></div><div class="ml-lab-inner"><p class="ml-lab-kind">TEACHER EDUCATION</p><h1 id="ml-lab-title" class="ml-lab-title">BACHATA SENSUAL TEACHER EDUCATION</h1><p class="ml-lab-artists">Christina &amp; Rebeca</p><div class="ml-lab-meta"><span>27–28 February 2027</span><span>12–13 June 2027</span><span>9–10 October 2027</span><span>Baden, Switzerland · Venue to be announced</span><span>8 hours per Lab · Application-based</span></div><p class="ml-lab-desc">Whether you’re starting or continuing your journey, apply to join at any scheduled Lab date. Master movement mechanics and pedagogy, and learn to teach the why behind every movement.</p><div class="ml-lab-actions"><a href="#teacher-overview">EXPLORE THE PROGRAMME</a><a href="#teacher-apply">APPLICATION</a></div></div></header>
-<nav class="lab-flow-nav education-flow" aria-label="Teacher Education sections"><div class="container lab-flow-links"><a href="#teacher-overview">Education</a><a href="#instructors">Educators</a><a href="#levels">Curriculum</a><a href="#teacher-apply">Application</a></div></nav>
+<header class="bio-hero ml-lab-hero ml-violet" aria-labelledby="ml-lab-title"><div class="ml-lab-bg" style="background: url('/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp') center top/cover no-repeat; transform-origin: top center;"></div><div class="ml-lab-inner"><p class="ml-lab-kind">TEACHER EDUCATION</p><h1 id="ml-lab-title" class="ml-lab-title">BACHATA SENSUAL TEACHER EDUCATION</h1><p class="ml-lab-artists">Christina &amp; Rebeca</p><div class="ml-lab-meta"><span data-selected-teacher-date>27–28 February 2027</span><span>Baden, Switzerland · Venue to be announced</span><span>8 hours per Lab · Application-based</span></div><p class="ml-lab-desc">Whether you’re starting or continuing your journey, apply to join at any scheduled Lab date. Master movement mechanics and pedagogy, and learn to teach the why behind every movement.</p><div class="ml-lab-actions"><a href="#teacher-overview">EXPLORE THE PROGRAMME</a><a href="#teacher-apply">APPLICATION</a></div></div></header>
+<nav class="lab-flow-nav education-flow" aria-label="Teacher Education sections"><div class="container lab-flow-links"><a href="#teacher-overview">Education</a><a href="#instructors">Educators</a><a href="#levels">Curriculum</a><a href="#teacher-dates">Dates</a><a href="#teacher-apply">Application</a></div></nav>
 <!-- Artist Introduction -->
 <section id="teacher-overview" class="container section-padding" style="padding-bottom: 2rem;">
     <div style="text-align: center; margin-bottom: 3.5rem;">
@@ -389,7 +389,7 @@
                         🗓️ OFFICIAL 2027 SCHEDULE
                     </span>
                     <h3 style="font-family: 'Anton'; font-size: 1.8rem; color: #fff; margin: 0.5rem 0 0; letter-spacing: 0.5px;">
-                        BACHATA SENSUAL TEACHER LAB · 2027 DATES
+                        UPCOMING TEACHER LABS · 2027
                     </h3>
                 </div>
                 <span style="color: #c084fc; font-size: 0.85rem; font-weight: 600;">Christina &amp; Rebeca</span>
@@ -458,9 +458,9 @@
 </section>
 
 <section id="teacher-apply" class="section-padding" style="text-align: center; background: #050505;">
-<div class="container"><h2>NEXT TEACHERS EDUCATION LAB</h2>
-<p>27–28 February 2027 · Christina &amp; Rebeca</p>
-<p>8 hours of teacher certification training and anatomical pedagogy.<br>Baden, Switzerland (exact venue to be announced)</p>
+<div class="container"><h2>TEACHER EDUCATION APPLICATION</h2>
+<p><span data-selected-teacher-date>27–28 February 2027</span> · Christina &amp; Rebeca</p>
+<p>8 hours of professional teacher education. Select your preferred date when applying.<br>Baden, Switzerland (exact venue to be announced)</p>
 <p class="static-ticket-price">CHF 400</p>
 <a class="btn btn-outline" href="/registration-bachata-sensual?track=teachers">APPLY NOW</a>
 </div></section>
@@ -1035,6 +1035,20 @@
         }
     </style>
 <aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>2027 season passes are available</strong><p>Five planned Labs to choose from. Select your 3- or 4-Lab pass.</p></div><a class="ml-button" href="/passes/">Compare passes ↗</a></aside>
+<script id="teacher-date-selection">
+(() => {
+  const dates = {
+    "2027-02-27": "27–28 February 2027",
+    "2027-06-12": "12–13 June 2027",
+    "2027-10-09": "9–10 October 2027"
+  };
+  const key = new URLSearchParams(location.search).get("date");
+  const today = new Date().toISOString().slice(0,10);
+  const fallback = Object.keys(dates).find(d => d >= today) || "2027-10-09";
+  const label = Object.hasOwn(dates, key) ? dates[key] : dates[fallback];
+  document.querySelectorAll("[data-selected-teacher-date]").forEach(el => {el.textContent = label;});
+})();
+</script>
 </body>
 </html>
 <!-- Dynamic Script Injection -->
