@@ -288,6 +288,13 @@
 .home-page [data-lab-color="combined"] .lab-word-sensual { color: var(--lab-sensual); }
 #about :is(.hero-card,.mobile-ticket)[data-lab-color="combined"] { border-bottom: 2px solid transparent; background: linear-gradient(#101014,#101014) padding-box, linear-gradient(90deg,var(--lab-dominican),var(--lab-sensual)) border-box; }
 </style>
+<style id="calendar-two-colour-palette">
+/* The calendar uses the MasteryLab red and Teacher Education violet only. */
+#schedule-2027 .season-card[data-lab-color]{--lab-accent:var(--lab-dancers)}
+#schedule-2027 .season-card.education-season-card[data-lab-color]{--lab-accent:var(--lab-sensual)}
+#schedule-2027 .season-card[data-lab-color="combined"] h3{color:var(--lab-accent)!important}
+#schedule-2027 .season-card[data-lab-color="combined"] :is(.lab-word-dominican,.lab-word-sensual){color:inherit}
+</style>
 </head>
 <body class="home-page">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
