@@ -113,6 +113,31 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 @media(max-width:640px){.about-page .about-hero{padding:calc(var(--nav-height,85px) + 20px) 0 26px!important}.about-page .about-hero h1{font-size:clamp(2.8rem,12vw,4.2rem)!important}.about-page .about-legacy-labs .grid-3{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 <style id="about-season-line">.about-page .season-passes-announcement{display:inline-block;max-width:100%;white-space:normal}@media(min-width:600px){.about-page .season-passes-announcement{white-space:nowrap}}</style>
+<style id="about-current-programmes">
+.about-page .about-programmes{padding:clamp(2.5rem,5vw,4.5rem) 0;background:#0d0d10}
+.about-page .about-programmes-heading{margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+.about-page .about-programmes-heading h2{font:400 clamp(2.4rem,5vw,3.5rem)/1.1 Anton,sans-serif;margin:0 0 .6rem;text-transform:uppercase}
+.about-page .about-programmes-heading p,.about-page .about-group-intro{color:#c7c5ca;max-width:720px;line-height:1.55;margin:0 auto;text-align:center}
+.about-page .about-programmes-group{margin-bottom:clamp(2rem,4vw,3.25rem)}
+.about-page .about-group-heading{font:400 clamp(1.65rem,3vw,2.2rem)/1.2 Anton,sans-serif;color:#fff;text-align:center;margin:0 0 .45rem}
+.about-page .about-group-intro{margin-bottom:1.25rem}
+.about-page .about-programme-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;align-items:stretch}
+.about-page .about-programme-card{--about-accent:#ff4054;position:relative;min-width:0;flex:0 1 calc((100% - 28px) / 3);display:flex;flex-direction:column;gap:.55rem;padding:clamp(16px,2vw,24px);background:#111116;border:1px solid rgba(255,255,255,.19);border-radius:8px;text-align:left;transition:border-color .2s}
+.about-page .about-programme-card.about-teacher-card{--about-accent:#c4adf5;flex-basis:calc((100% - 14px)/2)}
+.about-page .about-programme-card:is(:hover,:focus-within){border-color:var(--about-accent)}
+.about-page .about-programme-card h3{font:400 clamp(1.3rem,2vw,1.7rem)/1.15 Anton,sans-serif;color:var(--about-accent);margin:0;text-transform:uppercase}
+.about-page .about-programme-card p{font:400 .94rem/1.45 Outfit,sans-serif;color:#eee;margin:0}
+.about-page .about-programme-card .about-programme-date,.about-page .about-programme-card .about-programme-artists{font-weight:700}
+.about-page .about-programme-card .about-programme-description{color:#c7c5ca}
+.about-page .about-programme-card .about-programme-status{font-size:.78rem;font-weight:700;color:#fff;margin-top:.2rem}
+.about-page .about-programme-actions{display:grid;gap:4px;margin-top:auto;padding-top:.25rem}
+.about-page .about-programme-link{font:700 .86rem/1.35 Outfit,sans-serif;color:var(--about-accent);min-height:30px;text-transform:uppercase;display:inline-flex;align-items:center;overflow-wrap:anywhere;text-decoration:none}
+.about-page .about-programme-card:is(:hover,:focus-within) .about-programme-link,.about-page .about-programme-link:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+.about-page .about-calendar-link{margin-top:.75rem}
+@media(min-width:1200px){.about-page .about-programme-card:not(.about-teacher-card){flex-basis:calc((100% - 56px) / 5)}.about-page .about-programme-card:not(.about-teacher-card) h3{font-size:clamp(1.15rem,1.5vw,1.5rem)}}
+@media(max-width:900px){.about-page .about-programme-card{flex-basis:calc((100% - 14px)/2)}}
+@media(max-width:580px){.about-page .about-programme-card,.about-page .about-programme-card.about-teacher-card{flex-basis:100%}}
+</style>
 </head>
 <body class="about-page" style="background: #050505; color: white;">
 <!-- Navigation -->
@@ -191,84 +216,18 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </div>
 </section>
 <!-- OUR LABS -->
-<section class="about-legacy-labs" style="padding: 100px 0; background: rgba(255,255,255,0.02);">
+<section class="about-programmes" id="our-labs" aria-labelledby="about-programmes-title">
 <div class="container">
-<div class="text-center" style="margin-bottom: 4rem;">
-<h2 class="glow-white-premium" style="font-family: 'Anton'; font-size: 3rem;">OUR LABS</h2>
-<p style="color: #666; font-size: 1.1rem; letter-spacing: 2px;">CONTINUOUS EDUCATION LABS</p>
-</div>
-<div class="grid-3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
-<!-- M&M -->
-<div style="background: rgba(255,255,255,0.03); border: 1px solid rgba(230, 175, 21, 0.3); padding: 2.5rem; border-radius: 15px; position: relative; overflow: hidden;">
-<div style="position: absolute; top: -10px; right: -10px; font-size: 8rem; opacity: 0.05; pointer-events: none;">
-                        ✨</div>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; margin-bottom: 0.5rem; color: #e6af15;">M&amp;M
-                        TECHNIQUE &amp; PARTNERWORK LAB</h3>
-<p style="font-size: 0.9rem; color: #aaa; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">
-                        with Michael &amp; Mayra 2027</p>
-<p style="color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
-                        An <strong>academic and structured approach</strong> to Bachata partnerwork. Focusing on
-                        connection, technical precision, and fluid body movement.
-                    </p>
-<ul style="list-style: none; padding: 0; color: #aaa; margin-bottom: 2rem;">
-<li style="margin-bottom: 0.5rem;">✓ Partnerwork Mechanics</li>
-<li style="margin-bottom: 0.5rem;">✓ Connection &amp; Flow</li>
-<li style="margin-bottom: 0.5rem;">✓ Advanced Styling</li>
-</ul>
-<a class="btn btn-primary" href="/michael-mayra-2027/#lab-start" style="background: transparent; border: 1px solid #e6af15; color: #e6af15; padding: 0.8rem 1.5rem; font-size: 0.9rem;">EXPLORE
-                        LAB</a>
-</div>
-<!-- Bachata Sensual -->
-<div style="background: rgba(255,255,255,0.03); border: 1px solid rgba(214, 0, 28, 0.3); padding: 2.5rem; border-radius: 15px; position: relative; overflow: hidden;">
-<div style="position: absolute; top: -10px; right: -10px; font-size: 8rem; opacity: 0.05; pointer-events: none;">
-                        🔥</div>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; margin-bottom: 0.5rem; color: #D6001C;">BACHATA
-                        SENSUAL LAB</h3>
-<p style="font-size: 0.9rem; color: #aaa; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">
-                        with Christina &amp; Rebeca, Ale &amp; Xidan</p>
-<p style="color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
-<strong>Next-level training</strong> in Bachata Sensual mechanics. Structured progressive
-                        learning covering biomechanics, role rotation, and body movement methodology.
-                    </p>
-<ul style="list-style: none; padding: 0; color: #aaa; margin-bottom: 2rem;">
-<li style="margin-bottom: 0.5rem;">✓ Sensual Fundamentals</li>
-<li style="margin-bottom: 0.5rem;">✓ Role Rotation &amp; Styling</li>
-<li style="margin-bottom: 0.5rem;">✓ Teacher Training Track</li>
-</ul>
-<a class="btn btn-primary" href="/bachata-teachers-lab/#lab-start" style="background: transparent; border: 1px solid #D6001C; color: #D6001C; padding: 0.8rem 1.5rem; font-size: 0.9rem;">EXPLORE
-                        LAB</a>
-</div>
-
-<div style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255, 105, 180, 0.3); padding: 2.5rem; border-radius: 15px; position: relative; overflow: hidden;">
-<div style="position: absolute; top: -10px; right: -10px; font-size: 8rem; opacity: 0.05; pointer-events: none;">
-                        💃</div>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; margin-bottom: 0.5rem; color: #ff69b4;">LADY
-                        STYLE LAB</h3>
-<p style="font-size: 0.9rem; color: #aaa; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">
-                        Solo Mastery</p>
-<p style="color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
-<strong>Empower Your Dance.</strong> Focus on styling, armwork, body movement, and musical
-                        interpretation. Find your own voice and confidence.
-                    </p>
-<a class="btn btn-primary" href="/ladies-mastery/" style="background: transparent; border: 1px solid #ff69b4; color: #ff69b4; padding: 0.8rem 1.5rem; font-size: 0.9rem;">MORE INFO</a>
-</div>
-<!-- Men Style Lab -->
-<div style="background: rgba(255,255,255,0.03); border: 1px solid rgba(0, 191, 255, 0.3); padding: 2.5rem; border-radius: 15px; position: relative; overflow: hidden;">
-<div style="position: absolute; top: -10px; right: -10px; font-size: 8rem; opacity: 0.05; pointer-events: none;">
-                        🕺</div>
-<h3 style="font-family: 'Anton'; font-size: 1.8rem; margin-bottom: 0.5rem; color: #00bfff;">MEN
-                        STYLE LAB</h3>
-<p style="font-size: 0.9rem; color: #aaa; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px;">
-                        Solo Mastery</p>
-<p style="color: #ccc; line-height: 1.6; margin-bottom: 1.5rem;">
-<strong>Refine Your Presence.</strong> Dedicated training for leaders focusing on body control,
-                        footwork, and masculine styling elements.
-                    </p>
-<a class="btn btn-primary" href="/men-style-lab/" style="background: transparent; border: 1px solid #00bfff; color: #00bfff; padding: 0.8rem 1.5rem; font-size: 0.9rem;">MORE INFO</a>
-</div>
-</div>
-</div>
-</section>
+<div class="about-programmes-heading text-center"><h2 id="about-programmes-title" class="glow-white-premium">OUR LABS 2027</h2><p>Two distinct pathways. One commitment to high-quality dance education.</p></div>
+<div class="about-programmes-group"><h3 class="about-group-heading">DANCERS LABS</h3><p class="about-group-intro">Explore our open-level dance training experiences in Switzerland: technique, styling, partnerwork, performance and musicality.</p><div class="about-programme-grid"><article class="about-programme-card"><p class="about-programme-date">6–7 February 2027<br>30–31 October 2027 · Proposed</p><h3>Bachata Sensual Dancers Lab</h3><p class="about-programme-artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="about-programme-description">8h per Lab · Technique, musicality and partnerwork.</p><p class="about-programme-status">Pass eligible · October proposed</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dancers-lab/#lab-start">February Lab →</a><a class="about-programme-link" href="/bachata-dancers-lab-october-2027/#lab-start">October Lab (proposed) →</a></div></article>
+<article class="about-programme-card"><p class="about-programme-date">14–16 May 2027</p><h3>Technique Lab Vol. 3</h3><p class="about-programme-artists">Michael &amp; Mayra</p><p class="about-programme-description">8h during the Lab weekend · Technical precision, body control and connection.</p><p class="about-programme-status">Pass eligible</p><div class="about-programme-actions"><a class="about-programme-link" href="/michael-mayra-2027/#lab-start">Explore the Lab →</a></div></article>
+<article class="about-programme-card"><p class="about-programme-date">14–16 May 2027</p><h3>Show Team Lab</h3><p class="about-programme-artists">Michael &amp; Mayra</p><p class="about-programme-description">Choreography, performance and stage training. Further details coming soon.</p><p class="about-programme-status">Separate booking · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/michael-mayra-show-team-2027/#lab-start">Explore the Lab →</a></div></article>
+<article class="about-programme-card"><p class="about-programme-date">26–27 June 2027</p><h3>Men &amp; Ladies Styling Lab</h3><p class="about-programme-artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><p class="about-programme-description">8h · Sensual, Fusion and Dominican styling.</p><p class="about-programme-status">Pass eligible</p><div class="about-programme-actions"><a class="about-programme-link" href="/man-lady-styling-lab/#lab-start">Explore the Lab →</a></div></article>
+<article class="about-programme-card"><p class="about-programme-date">17–19 September 2027</p><h3>Dominican &amp; Sensual Lab</h3><p class="about-programme-artists">Mika &amp; Dori (live musicians) · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p><p class="about-programme-description">8h Lab · 5 pre-party workshops · 3 parties · Live music.</p><p class="about-programme-status">Pass eligible · Counts as one Lab</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dominican-sensual-lab-2027/#lab-start">Explore the Lab →</a></div></article></div></div>
+<div class="about-programmes-group about-teacher-group"><h3 class="about-group-heading">TEACHER EDUCATION</h3><p class="about-group-intro">Structured professional education for dance educators. Teacher Education is booked separately from Multi-Lab Passes.</p><div class="about-programme-grid"><article class="about-programme-card about-teacher-card"><p class="about-programme-date">27–28 February · 12–13 June<br>9–10 October 2027</p><h3>Bachata Sensual Teacher Education</h3><p class="about-programme-artists">Christina &amp; Rebeca</p><p class="about-programme-description">8h per Lab · Teaching methodology and pedagogy. Join any scheduled date.</p><p class="about-programme-status">Separate application · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-teachers-lab/#lab-start">Explore the programme →</a></div></article>
+<article class="about-programme-card about-teacher-card"><p class="about-programme-date">19–20 June 2027<br>11–12 September 2027</p><h3>Bachata Dominican Teacher Education</h3><p class="about-programme-artists">Angela Mariano</p><p class="about-programme-description">15h in June · Musicality, cultural understanding and teaching methodology. September duration pending.</p><p class="about-programme-status">Separate application · No pass</p><div class="about-programme-actions"><a class="about-programme-link" href="/bachata-dominican-teacher-education/#lab-start">Explore the programme →</a></div></article></div></div>
+<div class="text-center about-calendar-link"><a class="nav-btn-outline ticket-shape" href="/#schedule-2027">VIEW FULL 2027 CALENDAR</a></div>
+</div></section>
 <!-- BENEFITS -->
 <section class="about-benefits" style="padding: 100px 0;">
 <div class="container">
@@ -315,7 +274,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <span style="color: #D6001C; margin-right: 1rem;">✅</span> Teacher certification after completing the required training and passing the final evaluation
                         </li>
 </ul>
-<a class="nav-btn-outline ticket-shape" href="/#programs" style="margin-top: 2rem; display: inline-block;">EXPLORE PROGRAMS</a>
+<a class="nav-btn-outline ticket-shape" href="/#schedule-2027" style="margin-top: 2rem; display: inline-block;">EXPLORE PROGRAMS</a>
 </div>
 </div>
 </div>
