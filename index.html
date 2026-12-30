@@ -71,8 +71,11 @@
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 9;
+    max-height: calc(100vh - var(--nav-height, 85px));
+    max-height: calc(100svh - var(--nav-height, 85px));
+    aspect-ratio: auto 16 / 9;
     object-fit: contain;
+    object-position: center;
     margin-inline: auto;
 }
 #about > .hero-overlay { display: none; }
@@ -81,12 +84,11 @@
     display: block;
     padding-block: clamp(12px, 2vw, 28px);
 }
-#about .hero-cards { width: min(100%, 1700px); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#about .hero-cards { width: min(100%, 1700px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #about .hero-card-date { color: #fff; font-weight: 700; margin: 0.3rem 0; }
 #about .hero-card { display:flex; flex-direction:column; justify-content:center; }
-#about .planned-hero-card { grid-column:1/-1; justify-self:center; width:min(100%, 440px); }
 #dancers-oct-2027 { scroll-margin-top:calc(var(--nav-height) + 20px); }
-@media (min-width: 1600px) { #about .hero-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #about .hero-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 #september-2027, #bs-lab, #mym-2027-lab, #man-lady-lab, #man-lady-styling { scroll-margin-top: calc(var(--nav-height) + 20px); }
 @media (min-width: 1280px) {
     .home-page .navbar .nav-ticket-group { gap: clamp(4px, .5vw, 8px); }
@@ -94,8 +96,9 @@
 }
 @media (max-width: 767px) {
     #about > video.hero-bg {
-        width: min(100%, 540px);
-        aspect-ratio: 3 / 4;
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: auto 3 / 4;
     }
     #about .hero-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -220,12 +223,13 @@
 <div class="hero-footer">
 <div class="hero-cards">
 <a class="hero-card" href="#dancers-lab"><h3 class="text-primary">BACHATA SENSUAL DANCERS LAB</h3><p class="hero-card-date">6–7 February 2027</p><p>Ale &amp; Xidan · Aitor &amp; Sara</p></a>
-<a class="hero-card education-hero-card" href="/teacher-education/"><h3 class="text-primary">BACHATA SENSUAL TEACHER EDUCATION</h3><p class="hero-card-date">27–28 February 2027</p><p>Christina &amp; Rebeca</p></a>
+<a class="hero-card education-hero-card" href="/bachata-teachers-lab/"><h3 class="text-primary">BACHATA SENSUAL TEACHER EDUCATION</h3><p class="hero-card-date">27–28 February<br>12–13 June · 9–10 October 2027</p><p>Christina &amp; Rebeca</p></a>
+<a class="hero-card education-hero-card" href="/bachata-dominican-teacher-education/"><h3 class="text-primary">BACHATA DOMINICAN TEACHER EDUCATION</h3><p class="hero-card-date">2027 · 2 educational weekends</p><p>Angela Mariano · Dates to be confirmed</p></a>
 <a class="hero-card" href="/michael-mayra-2027/"><h3 class="text-primary">M&amp;M TECHNIQUE LAB</h3><p class="hero-card-date">14–16 May 2027 · Lab weekend</p><p>Michael &amp; Mayra</p></a>
 <a class="hero-card" href="/michael-mayra-show-team-2027/"><h3 class="text-primary">SHOW TEAM LAB</h3><p class="hero-card-date">14–16 May 2027 · Lab weekend</p><p>Michael &amp; Mayra</p></a>
 <a class="hero-card" href="/man-lady-styling-lab/"><h3 class="text-primary">MEN &amp; LADY STYLING LAB</h3><p class="hero-card-date">26–27 June 2027</p><p>Gloria &amp; Micka · Angela Mariano &amp; Ramon</p></a>
 <a class="hero-card" href="/bachata-dominican-sensual-lab-2027/"><h3 class="text-primary">DOMINICAN &amp; SENSUAL LAB</h3><p class="hero-card-date">17–19 September 2027</p><p>Mika &amp; Dori (Live musicians)<br>Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p></a>
-<a class="hero-card planned-hero-card" href="#dancers-oct-2027"><h3 class="text-primary">BACHATA DANCERS LAB</h3><p class="hero-card-date">Proposed: 30–31 October 2027</p><p>Aitor &amp; Sara · Ale &amp; Xidan (planned)<br>Date &amp; line-up to be confirmed</p></a>
+<a class="hero-card planned-hero-card" href="/bachata-dancers-lab-october-2027/"><h3 class="text-primary">BACHATA DANCERS LAB</h3><p class="hero-card-date">Proposed: 30–31 October 2027</p><p>Aitor &amp; Sara · Ale &amp; Xidan (planned)<br>Date &amp; line-up to be confirmed</p></a>
 </div>
 </div>
 <a class="scroll-indicator" href="#schedule-2027">
@@ -258,16 +262,16 @@
 </div>
 </section>
 
-<section id="other-labs" aria-labelledby="other-labs-heading"><div class="container"><div class="other-labs-heading"><h2 id="other-labs-heading">MORE UPCOMING DANCE LABS</h2><p>Explore our 2027 Dance Labs in Switzerland. All Dance Labs are open level.</p></div><div class="other-labs-grid">
+<section id="other-labs" aria-labelledby="other-labs-heading"><div class="container"><div class="other-labs-heading"><h2 id="other-labs-heading">MORE UPCOMING DANCERS LABS</h2><p>Explore our 2027 Dance Labs in Switzerland. All Dance Labs are open level.</p></div><div class="other-labs-grid">
 
 <a class="other-lab-card" href="/michael-mayra-2027/"><div class="other-lab-picture" style="--card-pos:50% 36%"><img src="/media/site-optimized/mym-2027-cover-new-4abfc5-960.webp" alt="Technique Lab Vol. 3 · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">TECHNIQUE LAB</span><h3>Technique Lab Vol. 3</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
 <a class="other-lab-card" href="/michael-mayra-show-team-2027/"><div class="other-lab-picture" style="--card-pos:50% 25%"><img src="/media/site-optimized/michael-mayra-artists-real-b4a27d-1600.webp" alt="Show Team Lab · Michael &amp; Mayra" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">SHOW TEAM LAB</span><h3>Show Team Lab</h3><p class="other-lab-date">14–16 May 2027 · Lab weekend</p><p class="other-lab-artists">Michael &amp; Mayra</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
 <a class="other-lab-card" href="/man-lady-styling-lab/"><div class="other-lab-picture" style="--card-pos:50% 40%"><img src="/media/site-optimized/dominican-sensual-cover-120b65-960.webp" alt="Men &amp; Ladies Styling Lab · Gloria &amp; Micka · Angela Mariano &amp; Ramon" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">STYLING LAB</span><h3>Men &amp; Ladies Styling Lab</h3><p class="other-lab-date">26–27 June 2027</p><p class="other-lab-artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
 <a class="other-lab-card" href="/bachata-dominican-sensual-lab-2027/"><div class="other-lab-picture" style="--card-pos:50% 35%"><img src="/media/dominican-sensual-lab-2027-960.webp" alt="Dominican &amp; Sensual Lab · Mika &amp; Dori · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan" loading="lazy" decoding="async" width="960" height="540"></div><div class="other-lab-detail"><span class="other-lab-kind">FLAGSHIP LAB</span><h3>Dominican &amp; Sensual Lab</h3><p class="other-lab-date">17–19 September 2027</p><p class="other-lab-artists">Mika &amp; Dori · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
-<a class="other-lab-card planned-lab-card" href="#dancers-oct-2027"><div class="other-lab-picture planned-lab-picture"><img src="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp" srcset="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-480.webp 480w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp 960w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-1600.webp 1600w" sizes="(max-width: 680px) 90vw, 475px" alt="Aitor &amp; Sara · Ale &amp; Xidan (planned)" loading="lazy" decoding="async" width="960" height="960"></div><div class="other-lab-detail"><span class="other-lab-kind">DANCERS LAB · PLANNED</span><h3>Bachata Dancers Lab</h3><p class="other-lab-date">Proposed: 30–31 October 2027</p><p class="other-lab-artists">Aitor &amp; Sara · Ale &amp; Xidan (planned)<br>Date &amp; line-up to be confirmed</p><span class="other-lab-link">VIEW CALENDAR →</span></div></a>
+<a class="other-lab-card planned-lab-card" href="/bachata-dancers-lab-october-2027/"><div class="other-lab-picture planned-lab-picture"><img src="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp" srcset="/media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-480.webp 480w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-960.webp 960w, /media/site-optimized/bachata-sensual-dancers-cover-3c0e8c-1600.webp 1600w" sizes="(max-width: 680px) 90vw, 475px" alt="Aitor &amp; Sara · Ale &amp; Xidan (planned)" loading="lazy" decoding="async" width="960" height="960"></div><div class="other-lab-detail"><span class="other-lab-kind">DANCERS LAB · PLANNED</span><h3>Bachata Dancers Lab</h3><p class="other-lab-date">Proposed: 30–31 October 2027</p><p class="other-lab-artists">Aitor &amp; Sara · Ale &amp; Xidan (planned)<br>Date &amp; line-up to be confirmed</p><span class="other-lab-link">EXPLORE THE LAB →</span></div></a>
 </div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape" href="#schedule-2027">VIEW FULL 2027 CALENDAR</a></div></div></section>
-<section class="teacher-home" id="teacher-education" aria-labelledby="teacher-home-heading"><div class="container"><div class="other-labs-heading"><p class="teacher-home-kicker">Professional Education · MasteryLab Switzerland</p><h2 id="teacher-home-heading">TEACHER EDUCATION</h2><p>Beyond learning how to dance. Learn how to understand, communicate and teach dance.</p></div><div class="teacher-home-grid"><a class="teacher-home-card sensual" href="/bachata-teachers-lab/"><div class="teacher-home-picture" style="--card-pos:50% 30%"><img src="/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp" alt="Bachata Sensual Teacher Education · Christina &amp; Rebeca" loading="lazy" decoding="async" width="960" height="540"></div><div class="teacher-home-detail"><span class="teacher-home-kind">TEACHER EDUCATION</span><h3>Bachata Sensual Teacher Education</h3><p class="teacher-home-date">27–28 February 2027</p><p class="teacher-home-artists">Christina &amp; Rebeca</p><span class="teacher-home-link">EXPLORE THE PROGRAMME →</span></div></a>
-<a class="teacher-home-card dominican" href="/bachata-dominican-teacher-education/"><div class="teacher-home-picture"><img src="/media/angela_mariano_new.webp" alt="Angela Mariano" loading="lazy" decoding="async" width="1000" height="1499"></div><div class="teacher-home-detail"><span class="teacher-home-kind">BACHATA DOMINICAN</span><h3>Bachata Dominican Teacher Education</h3><p class="teacher-home-date">15 hours · 2 educational weekends</p><p class="teacher-home-artists">Angela Mariano</p><span class="teacher-home-link">EXPLORE THE PROGRAMME →</span></div></a></div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape teacher-home-more" href="/teacher-education/">EXPLORE TEACHER EDUCATION →</a></div></div></section>
+<section class="teacher-home" id="teacher-education" aria-labelledby="teacher-home-heading"><div class="container"><div class="other-labs-heading"><p class="teacher-home-kicker">Professional Education · MasteryLab Switzerland</p><h2 id="teacher-home-heading">TEACHER EDUCATION</h2><p>Beyond learning how to dance. Learn how to understand, communicate and teach dance.</p></div><div class="teacher-home-grid"><a class="teacher-home-card sensual" href="/bachata-teachers-lab/"><div class="teacher-home-picture" style="--card-pos:50% 30%"><img src="/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp" alt="Bachata Sensual Teacher Education · Christina &amp; Rebeca" loading="lazy" decoding="async" width="960" height="540"></div><div class="teacher-home-detail"><span class="teacher-home-kind">TEACHER EDUCATION</span><h3>Bachata Sensual Teacher Education</h3><p class="teacher-home-date">27–28 February 2027<br>12–13 June 2027<br>9–10 October 2027</p><p class="teacher-home-artists">Christina &amp; Rebeca</p><span class="teacher-home-link">EXPLORE THE PROGRAMME →</span></div></a>
+<a class="teacher-home-card dominican" href="/bachata-dominican-teacher-education/"><div class="teacher-home-picture"><img src="/media/angela_mariano_new.webp" alt="Angela Mariano" loading="lazy" decoding="async" width="1000" height="1499"></div><div class="teacher-home-detail"><span class="teacher-home-kind">BACHATA DOMINICAN</span><h3>Bachata Dominican Teacher Education</h3><p class="teacher-home-date">15 hours · 2 educational weekends<br>Dates to be confirmed</p><p class="teacher-home-artists">Angela Mariano</p><span class="teacher-home-link">EXPLORE THE PROGRAMME →</span></div></a></div><div class="text-center" style="margin-top:2rem"><a class="btn btn-outline ticket-shape teacher-home-more" href="/teacher-education/">EXPLORE TEACHER EDUCATION →</a></div></div></section>
 
 <!-- Lab Details Section 5: Bachata Dancers Lab -->
 
@@ -294,14 +298,14 @@
 <!-- EVENTS_GRID_START -->
 <div class="season-grid">
 <article class="season-card" data-event-id="dancers-2027"><p class="event-date">6–7 February 2027</p><h3>Bachata Sensual Dancers Lab</h3><p class="artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="description">Bachata Sensual technique, body movement, connection and partnerwork.</p><a class="event-link" href="/bachata-dancers-lab/">EXPLORE THE LAB →</a></article>
-<article class="season-card" data-event-id="teachers-feb-2027" id="bs-lab"><p class="event-date">27–28 February 2027</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher certification training and anatomical pedagogy.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
+<article class="season-card" data-event-id="teachers-feb-2027" id="bs-lab"><p class="event-date">27–28 February 2027</p><h3>Bachata Sensual Teacher Education</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher certification training and anatomical pedagogy.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="mm-technique-may-2027" id="mym-2027-lab"><p class="event-date">14–16 May 2027 (Lab weekend)</p><h3>M&amp;M Technique Lab Vol. 3</h3><p class="artists">Michael &amp; Mayra</p><p class="description">8 hours of technical training, body control and partner movement mechanics.</p><a class="event-link" href="/michael-mayra-2027/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="mm-show-team-may-2027"><p class="event-date">14–16 May 2027 (Lab weekend)</p><h3>Show Team Lab</h3><p class="artists">Michael &amp; Mayra</p><p class="description">Show Team choreography, performance and stage training. Individual session times to be confirmed.</p><a class="event-link" href="/michael-mayra-show-team-2027/">EXPLORE THE LAB →</a></article>
-<article class="season-card" data-event-id="teachers-jun-2027"><p class="event-date">June 2027 · weekend to be confirmed</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher methodology, partner mechanics and pedagogy. Planned for 12–13 or 19–20 June.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
+<article class="season-card" data-event-id="teachers-jun-2027"><p class="event-date">12–13 June 2027</p><h3>Bachata Sensual Teacher Education</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher methodology, partner mechanics and pedagogy.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="styling-2027" id="man-lady-lab"><span id="man-lady-styling"></span><p class="event-date">26–27 June 2027</p><h3>Men &amp; Lady Styling Lab</h3><p class="artists">Gloria &amp; Micka · Angela Mariano &amp; Ramon</p><p class="description">Sensual, Fusion and Dominican styling for men and ladies.</p><a class="event-link" href="/man-lady-styling-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="mm-technique-sep-2027" id="september-2027"><p class="event-date">17–19 September 2027</p><h3>Dominican &amp; Sensual Lab</h3><p class="artists">Mika &amp; Dori (Live musicians) · Angela Mariano &amp; Ramon · Samy El Magico · Michael &amp; Mayra · Ale &amp; Xidan</p><p class="description">Three days of Dominican and Sensual Bachata education, live music and social dancing. 8 hours of education, five pre-party workshops and three parties.</p><a class="event-link" href="/bachata-dominican-sensual-lab-2027/">EXPLORE THE LAB →</a></article>
-<article class="season-card" data-event-id="teachers-oct-2027"><p class="event-date">9–10 October 2027</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of intermediate and advanced Sensual teaching methodology.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
-<article class="season-card" data-event-id="dancers-oct-2027" id="dancers-oct-2027"><p class="event-date">Proposed: 30–31 October 2027 · date to be confirmed</p><h3>Bachata Dancers Lab</h3><p class="artists">Aitor &amp; Sara · Ale &amp; Xidan (planned)</p><p class="description">A second Dancers Lab is planned for October with the same artists as in February. Date, line-up and programme are subject to confirmation.</p><span class="event-link">DETAILS TO BE CONFIRMED</span></article>
+<article class="season-card" data-event-id="teachers-oct-2027"><p class="event-date">9–10 October 2027</p><h3>Bachata Sensual Teacher Education</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of intermediate and advanced Sensual teaching methodology.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
+<article class="season-card" data-event-id="dancers-oct-2027" id="dancers-oct-2027"><p class="event-date">Proposed: 30–31 October 2027 · date to be confirmed</p><h3>Bachata Dancers Lab</h3><p class="artists">Aitor &amp; Sara · Ale &amp; Xidan (planned)</p><p class="description">A second Dancers Lab is planned for October with the same artists as in February. Date, line-up and programme are subject to confirmation.</p><a class="event-link" href="/bachata-dancers-lab-october-2027/">EXPLORE THE LAB →</a></article>
 </div>
 <!-- EVENTS_GRID_END -->
 </div>

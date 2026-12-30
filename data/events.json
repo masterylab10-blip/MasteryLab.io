@@ -28,7 +28,7 @@
   },
   {
     "id": "teachers-feb-2027",
-    "title": "Teachers Education Lab",
+    "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "27–28 February 2027",
     "url": "/bachata-teachers-lab/",
@@ -81,13 +81,15 @@
   },
   {
     "id": "teachers-jun-2027",
-    "title": "Teachers Education Lab",
+    "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
-    "dateLabel": "June 2027 · weekend to be confirmed",
+    "dateLabel": "12–13 June 2027",
     "url": "/bachata-teachers-lab/",
-    "description": "8 hours of teacher methodology, partner mechanics and pedagogy. Planned for 12–13 or 19–20 June.",
+    "description": "8 hours of teacher methodology, partner mechanics and pedagogy.",
     "aboEligible": false,
-    "openLevel": false
+    "openLevel": false,
+    "startDate": "2027-06-12",
+    "endDate": "2027-06-13"
   },
   {
     "id": "styling-2027",
@@ -146,7 +148,7 @@
   },
   {
     "id": "teachers-oct-2027",
-    "title": "Teachers Education Lab",
+    "title": "Bachata Sensual Teacher Education",
     "artists": "Christina & Rebeca",
     "dateLabel": "9–10 October 2027",
     "url": "/bachata-teachers-lab/",
@@ -161,7 +163,7 @@
     "title": "Bachata Dancers Lab",
     "artists": "Aitor & Sara · Ale & Xidan (planned)",
     "dateLabel": "Proposed: 30–31 October 2027 · date to be confirmed",
-    "url": "/#dancers-oct-2027",
+    "url": "/bachata-dancers-lab-october-2027/",
     "description": "A second Dancers Lab is planned for October with the same artists as in February. Date, line-up and programme are subject to confirmation.",
     "proposedStartDate": "2027-10-30",
     "proposedEndDate": "2027-10-31",
@@ -170,7 +172,7 @@
     "aboEligible": true,
     "bookingStatus": "coming_soon",
     "anchor": "dancers-oct-2027",
-    "linkLabel": "DETAILS TO BE CONFIRMED",
+    "linkLabel": "EXPLORE THE LAB →",
     "artistStatus": "tentative"
   }
 ]
