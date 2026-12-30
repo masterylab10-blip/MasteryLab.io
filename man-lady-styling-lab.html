@@ -446,14 +446,40 @@
 <label for="phone" style="color: #ccc; font-size: 0.85rem; font-weight: 600;">Phone Number *</label>
 <input id="phone" name="phone" onblur="this.style.borderColor='rgba(255,255,255,0.1)'" onfocus="this.style.borderColor='var(--color-primary)'" required="" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 0.8rem; color: #fff; font-size: 1rem; transition: border-color 0.3s;" type="tel"/>
 </div>
+
+<div class="form-group"><label>Full address (street, postcode, city, country)<input type="text" class="form-input" name="address" required maxlength="300"></label></div><div class="form-group"><label>Dance role<select class="form-input" name="dance_role" required><option value="">Choose</option><option>Leader</option><option>Follower</option></select></label></div><div class="form-group"><label>Teacher or dancer<select class="form-input" name="role" required><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></label></div>
+<fieldset id="stylingPartnerFields" hidden disabled style="min-width:0;border:1px solid rgba(230,175,21,.4);border-radius:10px;padding:1rem;display:none;"><legend style="color:#e6af15;font-family:Anton;font-size:1.2rem;padding:0 .45rem;">PARTNER'S DETAILS</legend><div style="display:grid;gap:1rem;"><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_first_name" style="color:#ccc;font-size:.85rem;font-weight:600;">First name *</label><input id="styling_partner_first_name" name="partner_first_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_last_name" style="color:#ccc;font-size:.85rem;font-weight:600;">Family name *</label><input id="styling_partner_last_name" name="partner_last_name" type="text" maxlength="80" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_email" style="color:#ccc;font-size:.85rem;font-weight:600;">Email address *</label><input id="styling_partner_email" name="partner_email" type="email" maxlength="150" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_phone" style="color:#ccc;font-size:.85rem;font-weight:600;">Phone / WhatsApp *</label><input id="styling_partner_phone" name="partner_phone" type="tel" maxlength="40" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_dance_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Dance role *</label><select id="styling_partner_dance_role" name="partner_dance_role" class="form-input" disabled><option value="">Choose</option><option>Leader</option><option>Follower</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_role" style="color:#ccc;font-size:.85rem;font-weight:600;">Teacher or dancer *</label><select id="styling_partner_role" name="partner_role" class="form-input" disabled><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></div><div class="form-group" style="display:flex;flex-direction:column;gap:.4rem;"><label for="styling_partner_address" style="color:#ccc;font-size:.85rem;font-weight:600;">Full address (street, postcode, city, country) *</label><input id="styling_partner_address" name="partner_address" type="text" maxlength="300" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:.8rem;color:#fff;font-size:1rem;" disabled></div></div></fieldset>
 <div id="formMsg" style="margin-top: 1rem; text-align: center; font-size: 0.9rem;"></div>
 <button id="submitBtn" style="margin-top: 1.5rem; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); color: #000; font-family: 'Anton'; font-size: 1.1rem; letter-spacing: 1px; padding: 1rem; border: none; border-radius: 50px; cursor: pointer; text-transform: uppercase; font-weight: 700; transition: transform 0.2s; box-shadow: 0 5px 15px rgba(230,175,21,0.3);" type="submit">
                     Proceed to Payment
                 </button>
-<div class="form-group"><label>Full address (street, postcode, city, country)<input type="text" class="form-input" name="address" required maxlength="300"></label></div><div class="form-group"><label>Dance role<select class="form-input" name="dance_role" required><option value="">Choose</option><option>Leader</option><option>Follower</option></select></label></div><div class="form-group"><label>Teacher or dancer<select class="form-input" name="role" required><option value="">Choose</option><option>Teacher</option><option>Dancer</option></select></label></div></form>
+</form>
 </div>
 </div>
 <script>
+        function stylingValidateRoles() {
+            const form = document.getElementById('regForm');
+            const couple = document.getElementById('ticketTypeInput').value === 'Regular Couple';
+            const role = form.querySelector('[name="dance_role"]');
+            const partner = form.querySelector('[name="partner_dance_role"]');
+            partner.setCustomValidity(couple && role.value && partner.value && role.value === partner.value ? 'Couple tickets need one Leader and one Follower.' : '');
+        }
+        function stylingSyncPartnerFields() {
+            const fieldset = document.getElementById('stylingPartnerFields');
+            const couple = document.getElementById('ticketTypeInput').value === 'Regular Couple';
+            fieldset.hidden = !couple;
+            fieldset.disabled = !couple;
+            fieldset.style.display = couple ? 'block' : 'none';
+            fieldset.querySelectorAll('input,select').forEach(input => { input.disabled = !couple; input.required = couple; });
+            stylingValidateRoles();
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('regForm');
+            form.querySelector('[name="dance_role"]').addEventListener('change', stylingValidateRoles);
+            form.querySelector('[name="partner_dance_role"]').addEventListener('change', stylingValidateRoles);
+            stylingSyncPartnerFields();
+        });
+
         function openModalWithTicket(type) {
             const input = document.getElementById('ticketTypeInput');
             const priceInput = document.getElementById('ticketPriceInput');
@@ -480,6 +506,7 @@
                 return;
             }
 
+            stylingSyncPartnerFields();
             document.getElementById('regModal').style.display = 'flex';
             document.body.style.overflow = 'hidden'; // Prevent scrolling behind modal
         }
@@ -491,14 +518,24 @@
 
         function submitForm(e) {
             e.preventDefault();
+            const form = document.getElementById('regForm');
+            stylingValidateRoles();
+            if (!form.reportValidity()) return;
             const btn = document.getElementById('submitBtn');
             const msg = document.getElementById('formMsg');
-
+            if (btn.disabled) return;
+            btn.dataset.idleLabel = 'Proceed to Payment';
             btn.innerHTML = 'Processing...';
             btn.disabled = true;
 
-            const form = document.getElementById('regForm');
             const formData = new FormData(form);
+            if (document.getElementById('ticketTypeInput').value === 'Regular Couple') {
+                formData.set('partner_name', [formData.get('partner_first_name'), formData.get('partner_last_name')].join(' ').trim());
+                // Also include a compact partner summary for legacy receivers that store a notes field.
+                const partnerSummary = ['first_name','last_name','email','phone','dance_role','role','address']
+                    .map(key => key.replace(/_/g,' ') + ': ' + (formData.get('partner_' + key) || '')).join('\n');
+                formData.set('notes', 'Partner details:\n' + partnerSummary);
+            }
 
             const googleScriptURL = 'https://script.google.com/macros/s/AKfycbzb8BlBMh5BwOl_Z7QuOdTVWJpjReASpqP4SYn18P4l839fNlZTWo2thNy4gzr2f7aNSA/exec';
 
