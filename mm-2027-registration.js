@@ -35,7 +35,7 @@ window.MMRegistration = (() => {
       reference ||= crypto.randomUUID();
       const data = new URLSearchParams(new FormData(form));
       if (select.value === 'couple') data.set('partner_name', `${data.get('partner_first_name')} ${data.get('partner_last_name')}`);
-      data.set('submission_id', reference); data.set('event', 'M&M Technique Lab Vol. 3 — 8–9 May 2027');
+      data.set('submission_id', reference); data.set('event', 'M&M Technique Lab Vol. 3 — 14–16 May 2027 (Lab weekend)');
       button.dataset.idleLabel = 'CONTINUE TO STRIPE →'; button.disabled = true; button.textContent='SAVING REGISTRATION…';
       try {
         if (receiver.startsWith('__')) throw new Error('Receiver setup pending');

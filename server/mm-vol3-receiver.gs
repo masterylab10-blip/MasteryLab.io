@@ -26,7 +26,7 @@ function doPost(e) {
   }
   const safe=v=> /^[=+\-@]/.test(String(v)) ? "'"+String(v).slice(0,1000) : String(v).slice(0,1000);
   const phone=String(p.phone || '').trim(), partnerEmail=String(p.partner_email || '').trim();
-  const event=dancers ? 'Bachata Sensual Dancers Lab Vol. 1 — 6–7 February 2027' : 'M&M Technique Lab Vol. 3 — 8–9 May 2027';
+  const event=dancers ? 'Bachata Sensual Dancers Lab Vol. 1 — 6–7 February 2027' : 'M&M Technique Lab Vol. 3 — 14–16 May 2027 (Lab weekend)';
   sheet.appendRow([new Date(),ref,event,safe(first),safe(last),safe(partner),safe(email),safe(partnerEmail),safe(phone),ticket.label,ticket.amount,'PENDING — not paid','','PENDING','Registered before Stripe checkout',...['dance_role','role','address','partner_first_name','partner_last_name','partner_dance_role','partner_role','partner_phone','partner_address'].map(k=>safe(p[k] || ''))]);
   const row=sheet.getLastRow();
   try {
