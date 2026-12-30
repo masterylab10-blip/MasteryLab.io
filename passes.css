@@ -198,3 +198,8 @@
 #continue-to-checkout { border:0; min-width:190px; cursor:pointer; }
 #continue-to-checkout:disabled { opacity:.45; cursor:not-allowed; }
 @media(max-width:600px){ #lab-dialog{padding:22px}.lab-dialog-footer{align-items:stretch; flex-direction:column}.abo-select-button{font-size:16px} }
+
+/* Keep the pass header aligned with the shared red winged logo. */
+.pass-nav {padding-block:16px;}
+.pass-nav .pass-brand-logo {width:148px;height:auto;object-fit:contain;}
+@media(max-width:600px){.pass-nav .pass-brand-logo {width:126px;}}
