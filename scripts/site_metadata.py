@@ -8,7 +8,9 @@ def build(root):
     for event in events:
         e={key:html.escape(str(value),quote=True)for key,value in event.items()}
         price = f'<p class="static-ticket-price">{e["priceLabel"]}</p>' if e.get("priceLabel") else ""
-        cards.append(f'''<article class="season-card" data-event-id="{e['id']}"><p class="event-date">{e['dateLabel']}</p><h3>{e['title']}</h3><p class="artists">{e['artists']}</p><p class="description">{e['description']}</p>{price}<a class="event-link" href="{e['url']}">EXPLORE THE LAB →</a></article>''')
+        anchor = f' id="{e["anchor"]}"' if e.get("anchor") else ""
+        link_label = e.get("linkLabel", "EXPLORE THE LAB →")
+        cards.append(f'''<article class="season-card" data-event-id="{e['id']}"{anchor}><p class="event-date">{e['dateLabel']}</p><h3>{e['title']}</h3><p class="artists">{e['artists']}</p><p class="description">{e['description']}</p>{price}<a class="event-link" href="{e['url']}">{link_label}</a></article>''')
     homepage=root/'index.html';s=homepage.read_text()
     s=re.sub(r'<!-- EVENTS_GRID_START -->[\s\S]*?<!-- EVENTS_GRID_END -->','<!-- EVENTS_GRID_START -->\n<div class="season-grid">\n'+'\n'.join(cards)+'\n</div>\n<!-- EVENTS_GRID_END -->',s)
     homepage.write_text(s)

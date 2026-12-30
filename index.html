@@ -81,6 +81,11 @@
     display: block;
     padding-block: clamp(12px, 2vw, 28px);
 }
+#about .hero-cards { width: min(100%, 1700px); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#about .hero-card-date { color: #fff; font-weight: 700; margin: 0.3rem 0; }
+#about .hero-card { display:flex; flex-direction:column; justify-content:center; }
+@media (min-width: 1600px) { #about .hero-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+#september-2027 { scroll-margin-top: calc(var(--nav-height) + 20px); }
 @media (min-width: 1280px) {
     .home-page .navbar .nav-ticket-group { gap: clamp(4px, .5vw, 8px); }
     .home-page .navbar .nav-ticket-group a { padding-inline: clamp(6px, .6vw, 12px); }
@@ -135,19 +140,13 @@
 <!-- Lab Navigation at Bottom -->
 <div class="hero-footer">
 <div class="hero-cards">
-<a class="hero-card" href="#man-lady-lab">
-<h3 class="text-primary">MAN-LADY STYLING LAB 2027</h3>
-<p>Micka, Ramon, Gloria &amp; Angela</p>
-</a>
-      <a class="hero-card" href="#bs-lab">
-        <h3 class="text-primary">BACHATA SENSUAL EDUCATION</h3>
-        <p>Christina &amp; Rebeca</p>
-      </a>
-      <a class="hero-card" href="#dancers-lab">
-        <h3 class="text-primary">BACHATA DANCERS LAB 2027</h3>
-        <p>Ale &amp; Xidan · Aitor &amp; Sara</p>
-      </a>
-      <a class="hero-card" href="#mym-2027-lab"><h3 class="text-primary">M&amp;M TECHNIQUE LAB</h3><p>Michael &amp; Mayra</p></a></div>
+<a class="hero-card" href="#dancers-lab"><h3 class="text-primary">BACHATA SENSUAL DANCERS LAB</h3><p class="hero-card-date">6–7 February 2027</p><p>Ale &amp; Xidan · Aitor &amp; Sara</p></a>
+<a class="hero-card" href="#bs-lab"><h3 class="text-primary">BACHATA SENSUAL TEACHER EDUCATION</h3><p class="hero-card-date">27–28 February 2027</p><p>Christina &amp; Rebeca</p></a>
+<a class="hero-card" href="#mym-2027-lab"><h3 class="text-primary">M&amp;M TECHNIQUE LAB</h3><p class="hero-card-date">14–16 May 2027 · Lab weekend</p><p>Michael &amp; Mayra</p></a>
+<a class="hero-card" href="/michael-mayra-show-team-2027/"><h3 class="text-primary">SHOW TEAM LAB</h3><p class="hero-card-date">14–16 May 2027 · Lab weekend</p><p>Michael &amp; Mayra</p></a>
+<a class="hero-card" href="#man-lady-lab"><h3 class="text-primary">MEN &amp; LADY STYLING LAB</h3><p class="hero-card-date">26–27 June 2027</p><p>Gloria &amp; Micka · Angela Mariano &amp; Ramon</p></a>
+<a class="hero-card" href="#september-2027"><h3 class="text-primary">DOMINICAN &amp; SENSUAL LAB</h3><p class="hero-card-date">17–19 September 2027</p><p>International artists · Live music</p></a>
+</div>
 </div>
 <a class="scroll-indicator" href="#schedule-2027">
 <span>UPCOMING LABS</span>
@@ -261,9 +260,10 @@
 <article class="season-card" data-event-id="dancers-2027"><p class="event-date">6–7 February 2027</p><h3>Bachata Sensual Dancers Lab</h3><p class="artists">Ale &amp; Xidan · Aitor &amp; Sara</p><p class="description">Bachata Sensual technique, body movement, connection and partnerwork.</p><a class="event-link" href="/bachata-dancers-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="teachers-feb-2027"><p class="event-date">27–28 February 2027</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher certification training and anatomical pedagogy.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="mm-technique-may-2027"><p class="event-date">14–16 May 2027 (Lab weekend)</p><h3>M&amp;M Technique Lab Vol. 3</h3><p class="artists">Michael &amp; Mayra</p><p class="description">8 hours of technical training, body control and partner movement mechanics.</p><a class="event-link" href="/michael-mayra-2027/">EXPLORE THE LAB →</a></article>
+<article class="season-card" data-event-id="mm-show-team-may-2027"><p class="event-date">14–16 May 2027 (Lab weekend)</p><h3>Show Team Lab</h3><p class="artists">Michael &amp; Mayra</p><p class="description">Show Team choreography, performance and stage training. Individual session times to be confirmed.</p><a class="event-link" href="/michael-mayra-show-team-2027/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="teachers-jun-2027"><p class="event-date">June 2027 · weekend to be confirmed</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of teacher methodology, partner mechanics and pedagogy. Planned for 12–13 or 19–20 June.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
 <article class="season-card" data-event-id="styling-2027"><p class="event-date">26–27 June 2027</p><h3>Men &amp; Lady Styling Lab</h3><p class="artists">Micka · Gloria · Ramon · Angela</p><p class="description">Sensual, Fusion and Dominican styling for men and ladies.</p><a class="event-link" href="/man-lady-styling-lab/">EXPLORE THE LAB →</a></article>
-<article class="season-card" data-event-id="mm-technique-sep-2027"><p class="event-date">18–19 September 2027</p><h3>M&amp;M Technique Lab Vol. 2</h3><p class="artists">Michael &amp; Mayra</p><p class="description">8 hours exploring connection, lead and follow, musicality and partnerwork flow.</p><a class="event-link" href="/michael-mayra-technique-vol2-2027/">EXPLORE THE LAB →</a></article>
+<article class="season-card" data-event-id="mm-technique-sep-2027" id="september-2027"><p class="event-date">17–19 September 2027</p><h3>Dominican &amp; Sensual Lab</h3><p class="artists">International artists &amp; live musicians</p><p class="description">Three days of Dominican and Sensual Bachata education, live music and social dancing. Full program and registration details to follow.</p><a class="event-link" href="/#contact">CONTACT US →</a></article>
 <article class="season-card" data-event-id="teachers-oct-2027"><p class="event-date">9–10 October 2027</p><h3>Teachers Education Lab</h3><p class="artists">Christina &amp; Rebeca</p><p class="description">8 hours of intermediate and advanced Sensual teaching methodology.</p><a class="event-link" href="/bachata-teachers-lab/">EXPLORE THE LAB →</a></article>
 </div>
 <!-- EVENTS_GRID_END -->

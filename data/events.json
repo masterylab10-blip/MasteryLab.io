@@ -49,6 +49,18 @@
     }
   },
   {
+    "id": "mm-show-team-may-2027",
+    "title": "Show Team Lab",
+    "artists": "Michael & Mayra",
+    "dateLabel": "14–16 May 2027 (Lab weekend)",
+    "url": "/michael-mayra-show-team-2027/",
+    "description": "Show Team choreography, performance and stage training. Individual session times to be confirmed.",
+    "startDate": "2027-05-14",
+    "endDate": "2027-05-16",
+    "bookingStatus": "enquiry",
+    "aboEligible": false
+  },
+  {
     "id": "teachers-jun-2027",
     "title": "Teachers Education Lab",
     "artists": "Christina & Rebeca",
@@ -69,14 +81,16 @@
   },
   {
     "id": "mm-technique-sep-2027",
-    "title": "M&M Technique Lab Vol. 2",
-    "artists": "Michael & Mayra",
-    "dateLabel": "18–19 September 2027",
-    "url": "/michael-mayra-technique-vol2-2027/",
-    "description": "8 hours exploring connection, lead and follow, musicality and partnerwork flow.",
-    "startDate": "2027-09-18",
+    "title": "Dominican & Sensual Lab",
+    "artists": "International artists & live musicians",
+    "dateLabel": "17–19 September 2027",
+    "url": "/#contact",
+    "description": "Three days of Dominican and Sensual Bachata education, live music and social dancing. Full program and registration details to follow.",
+    "startDate": "2027-09-17",
     "endDate": "2027-09-19",
-    "bookingStatus": "enquiry"
+    "bookingStatus": "enquiry",
+    "anchor": "september-2027",
+    "linkLabel": "CONTACT US →"
   },
   {
     "id": "teachers-oct-2027",
