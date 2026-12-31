@@ -555,3 +555,109 @@ body[data-ml-detail] :is(.mm-register,.teacher-pricing-card,.september-ticket-gr
 body[data-ml-detail] .covered-topics li>span[style*="color"]{-webkit-text-fill-color:currentColor!important}
 body[data-ml-detail] .ml-standard-fact>span{font-size:.8rem!important}
 body[data-ml-detail] .ml-standard-fact>p{font-size:.92rem!important;color:#e1e1e5!important}
+
+/* Final shared design system — Sensual Dancers Lab is the reference for every programme.
+   Content, IDs, payment/registration logic and the red/violet brand distinction are retained. */
+body[data-ml-detail]{
+ --ml-detail-card-width:900px;--ml-booking-width:760px;--ml-photo-width:330px;--ml-section-pad:clamp(20px,2.2vw,30px);
+ background-color:#050505!important;background-image:none!important;color:#fff!important;
+}
+body[data-ml-detail] :is(#teacher-overview,#dominican,.ml-artist-section){background:#050505!important;border:0!important}
+body[data-ml-detail] :is(.ml-standard-date-section,.ml-lab-hotel){background:#0b0b0e!important}
+body[data-ml-detail] :is(#lab-info,#bio-intro,#teacher-overview){max-width:860px!important}
+body[data-ml-detail] :is(#lab-info,#bio-intro,#teacher-overview) .ml-detail-heading{margin-bottom:14px!important}
+body[data-ml-detail] :is(#lab-info,#bio-intro,#teacher-overview) p{font:400 1.05rem/1.65 Outfit,Arial,sans-serif!important;color:#e1e1e5!important;margin:0 auto 12px!important}
+body[data-ml-detail] .ml-artist-section{padding-block:var(--ml-section-pad)!important;margin:0!important}
+body[data-ml-detail] .ml-artist-section>.container{width:min(1180px,calc(100% - 40px));max-width:1180px;margin-inline:auto;padding:0}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row{
+ display:grid!important;grid-template-columns:minmax(0,clamp(250px,29vw,var(--ml-photo-width))) minmax(0,1fr)!important;
+ align-items:center!important;gap:20px!important;max-width:var(--ml-detail-card-width)!important;width:min(100%,var(--ml-detail-card-width))!important;
+ background:#111114!important;border:1px solid var(--ml-frame-line,rgba(255,255,255,.22))!important;
+ border-radius:8px!important;padding:16px!important;margin:0 auto 12px!important;box-sizing:border-box;box-shadow:none!important;direction:ltr!important;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row:last-child{margin-bottom:0!important}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row:is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-photo{
+ grid-column:1;grid-row:1;width:100%!important;max-width:100%!important;height:auto!important;aspect-ratio:4/5!important;min-width:0!important;min-height:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;align-self:center;
+ padding:0!important;margin:0!important;background:#111114!important;border:0!important;border-radius:5px!important;overflow:hidden;box-shadow:none!important;transform:none!important;direction:ltr!important;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-photo img{
+ display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:cover!important;object-position:50% 0%!important;
+ border:0!important;border-radius:5px!important;transform:none!important;box-shadow:none!important;margin:0!important;padding:0!important;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-photo img[alt="Gloria & Micka"],
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-photo img[alt="Angela Mariano & Ramon"]{object-position:center!important}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy{
+ grid-column:2;grid-row:1;min-width:0!important;text-align:left!important;align-items:flex-start!important;justify-content:center!important;display:flex;flex-direction:column;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy .ml-brand-artist-name{
+ font:400 clamp(1.5rem,2.5vw,2.05rem)/1.15 Anton,Arial,sans-serif!important;letter-spacing:.02em!important;
+ color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;background:none!important;text-shadow:none!important;text-transform:uppercase!important;text-align:left!important;
+ padding:0!important;margin:0 0 10px!important;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy p{
+ font:400 1.06rem/1.65 Outfit,Arial,sans-serif!important;color:#e1e1e5!important;-webkit-text-fill-color:#e1e1e5!important;
+ margin:0 0 10px!important;padding:0!important;border:0!important;text-align:left!important;
+}
+body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy p:last-child{margin-bottom:0!important}
+body[data-ml-detail] .ml-artist-social{color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;font:600 .94rem/1.4 Outfit,Arial,sans-serif!important;margin:0 0 12px!important;text-decoration:underline!important;text-underline-offset:3px}
+body[data-ml-detail] .ml-standard-facts{min-width:0;max-width:1000px!important;gap:14px!important}
+body[data-ml-detail] .ml-standard-fact{min-height:132px;box-sizing:border-box;display:flex;justify-content:center;align-items:center}
+body[data-ml-detail] .ml-teacher-date-facts .ml-standard-fact{min-height:132px}
+body[data-ml-detail] .ml-standard-fact .ml-date-apply{margin-top:8px!important;font-size:.82rem!important;min-height:42px;border-radius:5px!important;padding:.5rem .8rem}
+body[data-ml-detail] .ml-date-note{font:400 .95rem/1.5 Outfit,Arial,sans-serif;color:#e1e1e5;max-width:860px;margin:13px auto 0;text-align:center}
+body[data-ml-detail="dominican-teacher"] .ml-dom-date-section{margin:0 auto!important;padding-block:var(--ml-section-pad)!important}
+body[data-ml-detail="dominican-teacher"] .ml-dom-date-section>.container{width:100%;padding:0;max-width:1000px;margin:0 auto}
+body[data-ml-detail="dominican-teacher"] .ml-standard-overview{margin-bottom:0!important;padding-top:0!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-card-content{text-align:left!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-header-card{min-height:68px!important;animation:none!important}
+body[data-ml-detail] .covered-topics ul,.covered-topics .ml-covered-list,
+body[data-ml-detail] .ml-hotel-info ul,
+body[data-ml-detail="dominican-teacher"] .weekend .module ul{
+ list-style:none!important;padding:0!important;margin:0 0 12px!important;display:grid!important;gap:10px!important;
+}
+body[data-ml-detail] .covered-topics ul>li,body[data-ml-detail] .ml-hotel-info ul>li,
+body[data-ml-detail="dominican-teacher"] .weekend .module ul>li{
+ position:relative!important;padding:0 0 0 24px!important;margin:0!important;list-style:none!important;
+}
+body[data-ml-detail] .covered-topics ul>li::before,body[data-ml-detail] .ml-hotel-info ul>li::before,
+body[data-ml-detail="dominican-teacher"] .weekend .module ul>li::before{
+ content:"✓"!important;position:absolute!important;top:0!important;left:0!important;font:700 1rem/1.55 Outfit,Arial,sans-serif!important;
+ color:var(--ml-brand-accent)!important;-webkit-text-fill-color:var(--ml-brand-accent)!important;opacity:1!important;background:none!important;
+}
+body[data-ml-detail] .ml-pass-promo{width:min(var(--ml-detail-card-width),calc(100% - 40px))!important;max-width:var(--ml-detail-card-width)!important;margin:14px auto!important;padding:16px 18px!important;box-sizing:border-box}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#registration .mm-register,#tickets .mm-register,.ml-booking-panel,#registration-details){
+ max-width:var(--ml-booking-width)!important;width:min(100%,var(--ml-booking-width))!important;
+ margin:0 auto 16px!important;background:#101014!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important;padding:20px!important;box-sizing:border-box;box-shadow:none!important;
+}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#registration .mm-register,#tickets .mm-register,.ml-booking-panel,#registration-details):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;
+ background:#111114!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important;box-shadow:none!important;text-align:left!important;padding:18px!important;min-width:0;
+}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article:hover{border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article :is(a.btn,button.btn){
+ margin-top:auto!important;min-height:44px!important;min-width:0!important;border-radius:26px!important;padding:.7rem 1rem!important;text-align:center!important;display:inline-flex;align-items:center;justify-content:center;
+}
+body[data-ml-detail] .september-ticket-grid{gap:16px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) :is(h2,.ml-detail-heading){text-align:center!important}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article h3{font-size:clamp(1.25rem,2vw,1.62rem)!important}
+body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article .ml-brand-price{font-size:2rem!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+body[data-ml-detail] :is(.ml-booking-panel,#registration-details) p{color:#e1e1e5!important;font:400 1rem/1.6 Outfit,Arial,sans-serif!important;margin-bottom:14px!important}
+body[data-ml-detail] #registration-details{text-align:center!important}
+body[data-ml-detail] footer,body[data-ml-detail] .footer{background:#050505!important}
+body[data-ml-detail] footer p,body[data-ml-detail] .footer p{color:#b5b5be!important;-webkit-text-fill-color:#b5b5be!important}
+@media(max-width:767px){
+ body[data-ml-detail] .ml-artist-section>.container{width:calc(100% - 28px)}
+ body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row{grid-template-columns:1fr!important;gap:12px!important;padding:12px!important}
+ body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-photo{max-width:var(--ml-photo-width)!important;margin:0 auto!important}
+ body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy{grid-column:1;grid-row:2}
+ body[data-ml-detail] :is(#artists,#instructors,#lineup,#educator) .ml-artist-row .ml-artist-copy p{font-size:1rem!important}
+ body[data-ml-detail] .ml-standard-facts{grid-template-columns:1fr;gap:8px!important}
+ body[data-ml-detail] .ml-standard-fact{min-height:0!important}
+ body[data-ml-detail] .ml-pass-promo{width:calc(100% - 28px)!important;padding:14px!important}
+ body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#registration .mm-register,#tickets .mm-register,.ml-booking-panel,#registration-details){padding:14px!important}
+ body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article{padding:14px!important}
+ body[data-ml-detail] .september-ticket-grid{grid-template-columns:1fr!important;gap:10px!important}
+}
