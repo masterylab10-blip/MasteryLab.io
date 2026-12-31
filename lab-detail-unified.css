@@ -423,3 +423,14 @@ body[data-ml-detail] .ml-hotel-actions a:is(:hover,:focus-visible){border-color:
  body[data-ml-detail] .ml-hotel-card{grid-template-columns:1fr;gap:12px;padding:12px}
  body[data-ml-detail] .ml-hotel-actions a{flex:1}
 }
+
+/* Streamlined hero after removing redundant eyebrow and artist list. */
+body[data-ml-detail] .ml-lab-hero{min-height:360px!important}
+body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:275px!important}
+body[data-ml-detail] .ml-lab-hero .ml-lab-inner{gap:12px}
+body[data-ml-detail="dominican-teacher"] #registration-details{max-width:1000px!important;margin-inline:auto!important;text-align:center}
+body[data-ml-detail="dominican-teacher"] #registration-details .registration{justify-content:center}
+@media(max-width:767px){
+ body[data-ml-detail] .ml-lab-hero,body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:0!important}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-inner{gap:10px}
+}
