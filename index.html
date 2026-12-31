@@ -493,6 +493,26 @@ body.home-page[data-ml-brand] #dancers-lab-section .lab-info h3 {
 <style id="desktop-hero-ticket-status">
 .home-page #about .hero-ticket-status{display:block;text-align:center;align-self:center;color:var(--ml-brand-red,#ff4054);font:700 .67rem/1.1 Outfit,sans-serif;letter-spacing:.08em;margin:0 0 5px;text-transform:uppercase}
 </style>
+<style id="premium-lab-status-badges">
+.home-page #about :is(.hero-ticket-status,.mobile-ticket>.mobile-ticket-status) {
+  display:inline-flex; align-items:center; justify-content:center; align-self:center;
+  width:max-content; box-sizing:border-box; white-space:nowrap; max-width:100%;
+  min-height:22px; margin:0 auto 5px; padding:4px 9px; border-radius:5px;
+  background:#b80b25; border:1px solid #ff4054; color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  font:700 .64rem/1.1 Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase;
+}
+.home-page #about .planned-hero-card .hero-ticket-status,
+.home-page #about .mobile-ticket[href="/bachata-dancers-lab-october-2027/#lab-start"]>.mobile-ticket-status {
+  background:#101014; border-color:rgba(255,255,255,.63);
+}
+@media(max-width:767px) {
+  .home-page #about .mobile-ticket>.mobile-ticket-status {
+    min-height:19px; padding:3px 7px; font-size:.59rem;
+    margin-bottom:2px; letter-spacing:.06em;
+  }
+}
+</style>
 </head>
 <body class="home-page" data-ml-brand="2027">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
