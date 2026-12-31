@@ -538,6 +538,16 @@ body.home-page[data-ml-brand] #dancers-lab-section .lab-info h3 {
  .home-page #about .mobile-ticket-grid:not(.mobile-education-grid)>.mobile-ticket:nth-child(n+2):nth-child(-n+5){min-height:70px}
 }
 </style>
+<style id="mobile-scroll-lab-highlight">
+@media(max-width:767px){
+ body.home-page[data-ml-brand] :is(#about .mobile-ticket[data-lab-color],#other-labs .other-lab-card[data-lab-color],#teacher-education .teacher-home-card[data-lab-color],#schedule-2027 .season-card[data-lab-color]).ml-scroll-highlight{
+  border-color:var(--lab-accent,#ff4054)!important;
+  box-shadow:0 0 0 1px var(--lab-accent,#ff4054),0 0 14px color-mix(in srgb,var(--lab-accent,#ff4054) 24%,transparent)!important;
+ }
+ body.home-page[data-ml-brand] :is(#other-labs .other-lab-card,#teacher-education .teacher-home-card,#schedule-2027 .season-card).ml-scroll-highlight :is(.other-lab-link,.teacher-home-link,.event-link){text-decoration:underline;text-underline-offset:4px;}
+}
+@media(prefers-reduced-motion:reduce){body.home-page[data-ml-brand] .ml-scroll-highlight{transition:none!important}}
+</style>
 </head>
 <body class="home-page" data-ml-brand="2027">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
@@ -1011,5 +1021,37 @@ body.home-page[data-ml-brand] #dancers-lab-section .lab-info h3 {
     </script>
 <script src="/script.js?v=fix1"></script>
 <script src="/abo-announcement.js?v=20261231-pop1" defer></script>
+<script id="mobile-scroll-lab-highlight-script">
+(function(){
+ var mobile=window.matchMedia('(max-width:767px)');
+ var cards=Array.from(document.querySelectorAll('#about .mobile-ticket[data-lab-color],#other-labs .other-lab-card[data-lab-color],#teacher-education .teacher-home-card[data-lab-color],#schedule-2027 .season-card[data-lab-color]'));
+ var queued=false;
+ function update(){
+  queued=false;
+  if(!mobile.matches){cards.forEach(function(card){card.classList.remove('ml-scroll-highlight')});return;}
+  var viewport=window.visualViewport, height=viewport?viewport.height:window.innerHeight, top=viewport?viewport.offsetTop:0;
+  var mid=top+height*.5, band=height*.24, nearest=null, score=Infinity;
+  var candidates=cards.map(function(card){return {card:card,rect:card.getBoundingClientRect()}}).filter(function(item){
+   return item.rect.width>0 && item.rect.height>0 && item.rect.bottom>mid-band && item.rect.top<mid+band;
+  });
+  candidates.forEach(function(item){
+   var r=item.rect,dist=Math.max(r.top-mid,mid-r.bottom,0);
+   var distance=dist+Math.abs((r.top+r.bottom)/2-mid)*.01;
+   if(distance<score){score=distance;nearest=item;}
+  });
+  cards.forEach(function(card){
+   var inRow=nearest&&candidates.some(function(item){return item.card===card&&Math.abs(item.rect.top-nearest.rect.top)<12;});
+   card.classList.toggle('ml-scroll-highlight',!!inRow);
+  });
+ }
+ function requestUpdate(){if(!queued){queued=true;window.requestAnimationFrame(update);}}
+ window.addEventListener('scroll',requestUpdate,{passive:true});
+ window.addEventListener('resize',requestUpdate,{passive:true});
+ window.addEventListener('load',requestUpdate);
+ if(window.visualViewport){window.visualViewport.addEventListener('resize',requestUpdate,{passive:true});window.visualViewport.addEventListener('scroll',requestUpdate,{passive:true});}
+ if(mobile.addEventListener)mobile.addEventListener('change',requestUpdate);else mobile.addListener(requestUpdate);
+ requestUpdate();
+})();
+</script>
 </body>
 </html>
