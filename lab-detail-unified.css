@@ -310,3 +310,78 @@ body[data-ml-detail] .september-artist-portrait{height:290px!important;backgroun
 body[data-ml-detail] .september-artist-portrait img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
 body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{width:min(1000px,calc(100% - 40px))!important}
 @media(max-width:767px){body[data-ml-detail] .september-artist-portrait{height:230px!important}body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{width:calc(100% - 28px)!important}}
+
+/* 2027 Artist presentation: full original portraits, consistent sizing and tighter section rhythm. */
+body[data-ml-detail]{
+ --ml-detail-space:clamp(20px,2.2vw,30px);
+ --ml-detail-card-pad:clamp(15px,1.7vw,20px);
+}
+body[data-ml-detail] .ml-lab-hero{
+ min-height:405px!important;
+ padding-top:calc(var(--nav-height,85px) + 22px)!important;
+ padding-bottom:24px!important;
+}
+body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{
+ min-height:320px!important;padding-top:22px!important;padding-bottom:24px!important;
+}
+body[data-ml-detail] :is(h2.ml-detail-heading,.teacher-pricing-title,.section-head h2){
+ margin-bottom:14px!important;
+}
+body[data-ml-detail] .lab-flow-anchor#artists{padding-top:var(--ml-detail-space)!important}
+body[data-ml-detail] #artists.lab-flow-anchor + #micka-gloria{padding-top:0!important}
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela){padding-block:12px!important}
+body[data-ml-detail] #artists.lab-flow-anchor + #micka-gloria{padding-top:0!important}
+body[data-ml-detail] :is(#artists,#instructors) .bio-joint-section-inner{margin:0 auto 14px!important;padding:0!important}
+body[data-ml-detail] :is(#artists,#instructors) div[style*="height: 1px"][style*="margin: 3rem 0"]{margin-block:8px!important}
+body[data-ml-detail] .container[style*="margin-top: 5rem"][style*="margin-bottom: 5rem"]{margin-block:20px!important}
+body[data-ml-detail] :is(.ml-standard-overview,.section-head){margin-bottom:14px!important}
+body[data-ml-detail] :is(#instructors,#artists) .grid-2,
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content,
+body[data-ml-detail] .september-artist,
+body[data-ml-detail="dominican-teacher"] .detailhero{
+ grid-template-columns:minmax(0,clamp(255px,32vw,365px)) minmax(0,1fr)!important;
+ gap:20px!important;padding:16px!important;margin-bottom:12px!important;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image,
+body[data-ml-detail] .september-artist-portrait,
+body[data-ml-detail="dominican-teacher"] .detailhero>.portrait{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:auto!important;aspect-ratio:4/5!important;min-height:0!important;
+ margin:0!important;padding:0!important;background:#111114!important;
+ border:0!important;outline:0!important;border-radius:6px!important;overflow:hidden;
+ box-shadow:none!important;transform:none!important;direction:ltr;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image .photo-frame,
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image picture{
+ display:flex!important;justify-content:center;align-items:center;
+ width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
+ margin:0!important;padding:0!important;min-height:0!important;
+ background:transparent!important;transform:none!important;box-shadow:none!important;border:0!important;outline:0!important;overflow:hidden;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image .photo-frame::after,
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image .corner{display:none!important}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image img,
+body[data-ml-detail] .september-artist-portrait img,
+body[data-ml-detail="dominican-teacher"] .detailhero>.portrait img{
+ display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;
+ object-fit:contain!important;object-position:center!important;transform:none!important;filter:none!important;
+ margin:0!important;padding:0!important;border:0!important;outline:0!important;border-radius:5px!important;box-shadow:none!important;
+}
+body[data-ml-detail] .september-artist{margin-bottom:0!important}
+@media(max-width:767px){
+ body[data-ml-detail]{--ml-detail-space:20px}
+ body[data-ml-detail] .ml-lab-hero,body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:0!important}
+ body[data-ml-detail] .ml-lab-hero{padding-top:calc(var(--nav-height,72px) + 18px)!important}
+ body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{padding-top:18px!important}
+ body[data-ml-detail] :is(#instructors,#artists) .grid-2,
+ body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content,
+ body[data-ml-detail] .september-artist,
+ body[data-ml-detail="dominican-teacher"] .detailhero{
+  grid-template-columns:1fr!important;gap:12px!important;padding:12px!important;
+ }
+ body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image,
+ body[data-ml-detail] .september-artist-portrait,
+ body[data-ml-detail="dominican-teacher"] .detailhero>.portrait{
+  max-width:340px!important;margin:0 auto!important;
+ }
+}
