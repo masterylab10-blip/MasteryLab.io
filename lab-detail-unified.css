@@ -385,3 +385,15 @@ body[data-ml-detail] .september-artist{margin-bottom:0!important}
   max-width:340px!important;margin:0 auto!important;
  }
 }
+
+/* One filled 4:5 portrait area throughout; top alignment protects faces on taller originals. */
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image img,
+body[data-ml-detail] .september-artist-portrait img,
+body[data-ml-detail="dominican-teacher"] .detailhero>.portrait img{
+ object-fit:cover!important;object-position:50% 0%!important;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image img[alt="Micka & Gloria"],
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image img[alt="Ramon & Angela"]{
+ object-position:50% 50%!important;
+}
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{direction:ltr!important}
