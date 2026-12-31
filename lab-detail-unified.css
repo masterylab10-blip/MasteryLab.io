@@ -434,3 +434,14 @@ body[data-ml-detail="dominican-teacher"] #registration-details .registration{jus
  body[data-ml-detail] .ml-lab-hero,body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:0!important}
  body[data-ml-detail] .ml-lab-hero .ml-lab-inner{gap:10px}
 }
+
+/* A single clear Lab title with a restrained attribution, not a separate category label. */
+body[data-ml-detail] .ml-lab-title>.ml-lab-with{
+ display:block;font:500 clamp(.98rem,1.5vw,1.3rem)/1.4 Outfit,Arial,sans-serif!important;
+ letter-spacing:.01em;text-transform:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+ margin:12px auto 0;max-width:950px;text-align:center;text-shadow:none!important
+}
+body[data-ml-detail] .ml-lab-title>.ml-lab-with .ml-with-name{display:inline-block;white-space:nowrap}
+@media(max-width:767px){
+ body[data-ml-detail] .ml-lab-title>.ml-lab-with{font-size:.91rem!important;margin-top:8px;line-height:1.45}
+}
