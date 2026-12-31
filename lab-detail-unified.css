@@ -472,3 +472,86 @@ body[data-ml-detail] .covered-topics h4{
  font:400 clamp(1.25rem,2vw,1.48rem)/1.3 Anton,Arial,sans-serif!important;letter-spacing:.025em!important;text-transform:uppercase!important;margin:0 0 13px!important;
 }
 body[data-ml-detail] .ml-educator-bio{font:400 1rem/1.65 Outfit,Arial,sans-serif;color:#ddd;margin:0;}
+
+/* Sensual Dancers Lab visual reference: neutral background, consistent programme cards and legible copy. */
+body[data-ml-detail]:not([data-ml-branch="teacher"]){background-color:#050505!important;background-image:none!important;color:#fff!important}
+body[data-ml-detail]:not([data-ml-branch="teacher"]) :is(.bio-intro,.bio-pillars-container,.ml-matched-program,#artists,#instructors,#lineup,#micka-gloria,#ramon-angela){background-color:#050505!important;background-image:none!important}
+body[data-ml-detail] :is(#instructors,#artists) .grid-2,
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content,
+body[data-ml-detail] .september-artist,
+body[data-ml-detail="dominican-teacher"] .detailhero{
+ max-width:900px!important;width:min(100%,900px)!important;
+ grid-template-columns:minmax(0,clamp(250px,29vw,330px)) minmax(0,1fr)!important;
+ padding:16px!important;gap:20px!important;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-info :is(p,li,div[style*="font-size:"]),
+body[data-ml-detail] .september-artist-body p,
+body[data-ml-detail] .ml-educator-bio{
+ color:#e1e1e5!important;-webkit-text-fill-color:#e1e1e5!important;
+ font:400 1.06rem/1.65 Outfit,Arial,sans-serif!important;opacity:1!important;
+}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-info p{margin:0 0 11px!important;border-left:0!important;padding-left:0!important}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-info p:last-child{margin-bottom:0!important}
+body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-info :is(strong,span[style*="color"]){-webkit-text-fill-color:currentColor}
+body[data-ml-detail] .ml-artist-social,body[data-ml-detail] .ml-artist-individual-links a{color:var(--ml-brand-accent)!important;display:inline-block;font:600 .95rem/1.4 Outfit,Arial,sans-serif;text-decoration:underline;text-underline-offset:3px}
+body[data-ml-detail] .ml-artist-social{margin-bottom:12px}
+body[data-ml-detail] .ml-artist-individual-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:4px}
+body[data-ml-detail] .ml-matched-program .level-education-wrapper,
+body[data-ml-detail] #levels .level-education-wrapper{max-width:900px!important;margin:0 auto!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .education-level-item{
+ background:#0b0b0d!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important;padding:18px!important;box-shadow:none!important;
+}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .education-level-item:is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-content-wrapper{margin:0!important;padding:0!important;max-width:none!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-header-card{
+ position:relative;overflow:hidden;display:block;padding:14px 19px!important;border:1px solid var(--ml-frame-line)!important;border-radius:6px!important;margin:0 0 18px!important;min-height:0!important;background:linear-gradient(110deg,#210a11,#440f1b)!important;
+}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-header-card .level-card-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;z-index:0}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-card-content{position:relative;z-index:1;text-align:left}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-card-title{
+ color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;text-shadow:none!important;
+ font:400 clamp(1.5rem,2.5vw,2rem)/1.2 Anton,Arial,sans-serif!important;letter-spacing:.02em!important;margin:0!important;text-transform:uppercase!important
+}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-card-subtitle{
+ color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important;background:none!important;text-shadow:none!important;
+ font:600 .82rem/1.4 Outfit,Arial,sans-serif!important;letter-spacing:.05em!important;display:block;margin:0 0 5px!important
+}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-number{
+ color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;text-shadow:none!important;
+ font:400 clamp(1.8rem,4vw,2.65rem)/1.15 Anton,Arial,sans-serif!important;margin:0 0 8px!important;text-transform:uppercase
+}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .level-focus{font:600 1.05rem/1.5 Outfit,Arial,sans-serif!important;color:#fff!important;-webkit-text-fill-color:#fff!important;margin:0 0 14px!important}
+body[data-ml-detail] :is(.ml-matched-program,#levels) :is(.ml-program-description,.level-content-wrapper>p,.covered-topics li){color:#e1e1e5!important;-webkit-text-fill-color:#e1e1e5!important;font:400 1.03rem/1.6 Outfit,Arial,sans-serif!important}
+body[data-ml-detail] .ml-covered-list{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+body[data-ml-detail] .ml-covered-list>li{position:relative;padding-left:25px}
+body[data-ml-detail] .ml-covered-list>li:before{content:"✓";position:absolute;left:0;top:0;color:var(--ml-brand-accent);font-weight:800}
+body[data-ml-detail] .ml-covered-list strong{display:block;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:600}
+body[data-ml-detail] .ml-covered-list li>span{display:block}
+body[data-ml-detail] :is(.ml-matched-program,#levels) .covered-topics{margin:20px 0 0!important}
+body[data-ml-detail] .ml-standard-related{max-width:900px!important}
+body[data-ml-detail][data-ml-branch="teacher"] #levels .level-header-card{background:linear-gradient(110deg,#1a1029,#382652)!important}
+body[data-ml-detail][data-ml-branch="teacher"] #levels .level-header-card .level-card-bg-video{display:none}
+body[data-ml-detail="dominican-teacher"] :is(.curriculum,.learning-benefits,.ml-standard-overview){max-width:900px;margin-inline:auto}
+body[data-ml-detail="dominican-teacher"] .weekends{grid-template-columns:1fr!important;gap:14px!important}
+body[data-ml-detail="dominican-teacher"] .weekend{background:#0b0b0d!important;border:1px solid var(--ml-frame-line)!important;padding:18px!important}
+body[data-ml-detail="dominican-teacher"] .weekend>.num{background:linear-gradient(110deg,#1a1029,#382652);color:#fff!important;font-size:.88rem!important;padding:12px 16px;border-radius:6px;display:block;margin-bottom:12px}
+body[data-ml-detail="dominican-teacher"] .weekend :is(p,li){color:#e2e2e6!important;font-size:1rem!important;line-height:1.6!important}
+body[data-ml-detail] :is(.ml-standard-related,.ml-standard-facts,.mm-register,.september-ticket-grid,.teacher-date-panel,.teacher-pricing-card,.pending) p:not([style*="color:#ff"]){color:#dfdfe3!important;font-size:.96rem!important;line-height:1.55!important}
+body[data-ml-detail] :is(.mm-register article,.september-ticket-grid article,.season-card) :is(h3,h4){color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;background:none!important}
+body[data-ml-detail] :is(.mm-register,.september-ticket-grid,.teacher-pricing-card) :is(label,select,input,button,a.btn){font-size:.94rem!important}
+body[data-ml-detail] .ml-pass-promo :is(strong,p),body[data-ml-detail] .ml-standard-related :is(h3,h4){color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+body[data-ml-detail] .ml-standard-related a{font-size:.94rem!important}
+body[data-ml-detail] :is(.mm-register,.teacher-pricing-card,.september-ticket-grid) :is(h3,h4){min-height:0!important}
+@media(max-width:767px){
+ body[data-ml-detail] :is(#instructors,#artists) .grid-2,
+ body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content,
+ body[data-ml-detail] .september-artist,body[data-ml-detail="dominican-teacher"] .detailhero{grid-template-columns:1fr!important;padding:12px!important;gap:12px!important;}
+ body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-image,body[data-ml-detail] .september-artist-portrait,body[data-ml-detail="dominican-teacher"] .detailhero>.portrait{max-width:330px!important}
+ body[data-ml-detail] :is(.ml-matched-program,#levels) .education-level-item{padding:12px!important}
+ body[data-ml-detail] :is(.ml-matched-program,#levels) .level-header-card{padding:12px!important;margin-bottom:13px!important}
+ body[data-ml-detail] :is(#instructors,#artists,#micka-gloria,#ramon-angela) .lab-info :is(p,li),body[data-ml-detail] .september-artist-body p,body[data-ml-detail] .ml-educator-bio{font-size:1rem!important}
+}
+
+body[data-ml-detail] .covered-topics li>span[style*="color"]{-webkit-text-fill-color:currentColor!important}
+body[data-ml-detail] .ml-standard-fact>span{font-size:.8rem!important}
+body[data-ml-detail] .ml-standard-fact>p{font-size:.92rem!important;color:#e1e1e5!important}
