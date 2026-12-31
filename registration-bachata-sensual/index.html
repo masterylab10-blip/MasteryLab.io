@@ -135,6 +135,31 @@
                 font-size: 0.85rem !important;
             }
         }
+    
+        /* Teacher application follows the site's violet education identity. */
+        .teacher-application .auth-benefits,
+        .teacher-application #registration-benefits-divider,
+        .teacher-application .twint-option-container,
+        .teacher-application #dancer-payment-divider,
+        .teacher-application #payment-disclaimer { display: none !important; }
+        .teacher-application .bg-image { background-image: url('/media/site-optimized/teachers-cristina-rebeca-real-e0c742-1600.webp'); }
+        .teacher-application #registration-title { color: #fff !important; background: none !important; -webkit-text-fill-color: #fff !important; }
+        .teacher-application .registration-container { border-color: rgba(168,85,247,.38); box-shadow: 0 0 40px rgba(0,0,0,.8); max-width: 760px; }
+        .teacher-application .form-input { color:#fff; background-color:#131219; }
+        .teacher-application .form-input option { color:#fff !important; background:#131219; }
+        .teacher-application .form-input:focus { border-color:#a855f7 !important; outline:2px solid rgba(168,85,247,.32); }
+        .teacher-application #teacherUploadSection { border-color:rgba(168,85,247,.5) !important; background:rgba(168,85,247,.06) !important; }
+        .teacher-application #submitBtn { background:#4a2774 !important; border:1px solid #b277f2 !important; box-shadow:none !important; transform:none !important; }
+        .teacher-application #submitBtn:hover { background:#713ca4 !important; }
+        .teacher-application #teacher-application-note { display:block !important; text-align:center; color:#ccc; margin:-.8rem auto 2rem; max-width:580px; }
+        .teacher-application #teacher-application-disclaimer { display:block !important; color:#aaa; font-size:.9rem; text-align:center; margin:1.1rem auto 0; }
+        .teacher-application #teacher-application-disclaimer a { color:#d8b4fe; text-decoration:underline; }
+        .teacher-application #teacherPassGroup p { color:#aaa; font-size:.88rem; margin-top:.8rem; }
+        .teacher-application #teacherPassGroup a { color:#d8b4fe; text-decoration:underline; }
+        @media (max-width: 640px) {
+            .teacher-application .registration-container { padding:1.25rem; }
+            .teacher-application #registration-title { font-size:clamp(1.65rem,6.2vw,2.2rem)!important; }
+        }
     </style>
 <script src="/site-forms.js?v=20261013"></script>
 <link rel="stylesheet" href="/site-ui.css?v=20261013">
@@ -194,14 +219,15 @@
                         </div>
                     </div>
                 </div>
-                <div style="border-top: 1px solid rgba(255,255,255,0.1); margin: 3rem 0;"></div>
-                <h1 class="text-gradient-red"
+                <div id="registration-benefits-divider" style="border-top: 1px solid rgba(255,255,255,0.1); margin: 3rem 0;"></div>
+                <h1 id="registration-title" class="text-gradient-red"
                     style="font-family: 'Anton'; font-size: 3rem; text-align: center; margin-bottom: 0.5rem; text-transform: uppercase;">
                     SECURE YOUR SPOT
                 </h1>
-                <p style="text-align: center; color: #aaa; margin-bottom: 2.5rem; font-size: 1.1rem; font-weight: 300;">
-                    BACHATA SENSUAL EDUCATION LABS - BADEN 2026
+                <p id="registration-subtitle" style="text-align: center; color: #aaa; margin-bottom: 2.5rem; font-size: 1.1rem; font-weight: 300;">
+                    BACHATA SENSUAL LABS
                 </p>
+                <p id="teacher-application-note" hidden>Choose your preferred education date. Each Lab includes 8 hours of training for CHF 400. Submit your application and send your dance video for review. No payment is required before admission is confirmed.</p>
                 <form action="https://formsubmit.co/masterylab1.0@gmail.com" id="bsRegForm" method="POST">
                     <!-- FormSubmit Configuration -->
                     <input name="_subject" type="hidden" value="New Education Lab Registration!" />
@@ -209,18 +235,24 @@
                     <input name="_captcha" type="hidden" value="false" />
                     <input name="_next" type="hidden" value="https://buy.stripe.com/4gMaEZ8Oab8w83oaD8dEs0g" />
                     <div class="form-group" id="teacherPassGroup" hidden>
-                        <label class="form-label" for="teacherPass">Teacher training pass</label>
+                        <label class="form-label" for="teacherPass">Education date *</label>
                         <select class="form-input" id="teacherPass" name="teacher_pass" disabled>
-                            <option value="both-labs">Labs 1 and 2 · CHF 800 total</option>
-                            <option value="february">February lab only · CHF 400</option>
-                            <option value="june">Lab 2 only (date coming soon) · CHF 400</option>
-                            <option value="gold">Lab 3 only · I Made It (date coming soon) · CHF 400</option>
+                            <option value="" disabled selected>Choose your education date</option>
+                            <option value="february">27–28 February 2027 · CHF 400</option>
+                            <option value="june">12–13 June 2027 · CHF 400</option>
+                            <option value="gold">9–10 October 2027 · CHF 400</option>
+                            <option value="both-labs">27–28 February + 12–13 June 2027 · CHF 800</option>
                         </select>
+                        <input type="hidden" id="teacherEducationDate" name="education_date" disabled>
                         <p>The <a href="/bachata-teachers-lab/#teacher-follow-up">optional follow-up program</a> costs CHF 50.</p>
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="firstName">First name</label>
-                        <input class="form-input" id="firstName" name="first_name" required="" type="text" />
+                        <input class="form-input" id="firstName" name="first_name" required="" type="text" autocomplete="given-name" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="lastName">Family name</label>
+                        <input class="form-input" id="lastName" name="last_name" required maxlength="300" type="text" autocomplete="family-name" />
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="address">Address</label>
@@ -233,15 +265,25 @@
                         const googleScriptURL = 'https://script.google.com/macros/s/AKfycbxU27erApehiGH1835Er5GUun9rX0m4uzjIYLUMRGZQTheEUqbTPfVQL1dcJ9r2qWM1/exec';
 
                         if (regForm) {
-                            const isTeacher = new URLSearchParams(window.location.search).get('track') === 'teachers';
+                            const registrationParams = new URLSearchParams(window.location.search);
+                            const isTeacher = registrationParams.get('track') === 'teachers';
                             if (isTeacher) {
+                                document.body.classList.add('teacher-application');
                                 document.getElementById('teacherPassGroup').hidden = false;
                                 const teacherPass = document.getElementById('teacherPass');
+                                const educationDate = document.getElementById('teacherEducationDate');
+                                const byDate = {'2027-02-27':'february','2027-06-12':'june','2027-10-09':'gold'};
+                                const byLevel = {silver:'february',bronze:'june',gold:'gold'};
+                                const dateLabels = {february:'27–28 February 2027',june:'12–13 June 2027',gold:'9–10 October 2027','both-labs':'27–28 February and 12–13 June 2027'};
                                 teacherPass.disabled = false;
-                                if (new URLSearchParams(window.location.search).get('level') === 'gold') {
-                                    teacherPass.value = 'gold';
-                                }
+                                teacherPass.required = true;
+                                educationDate.disabled = false;
+                                teacherPass.value = byDate[registrationParams.get('date')] || byLevel[registrationParams.get('level')] || '';
+                                const updateDate = () => { educationDate.value = dateLabels[teacherPass.value] || ''; };
+                                teacherPass.addEventListener('change', updateDate);
+                                updateDate();
                                 regForm.elements.namedItem('_next').value = new URL('/application-received/', window.location.origin).href;
+                                regForm.elements.namedItem('_subject').value = 'New Bachata Sensual Teacher Education Application';
                             }
                             regForm.addEventListener('submit', function (e) {
                                 // Let the form natively submit to formsubmit.co
@@ -254,7 +296,7 @@
                                 const level = isTeacher ? (teacherLevels[teacherPass] || requestedLevel) : requestedLevel;
 
                                 const btn = document.getElementById('submitBtn');
-                                if (btn) btn.innerText = 'Redirecting...';
+                                if (btn && !isTeacher) btn.innerText = 'Redirecting...';
 
                                 const formData = new FormData(regForm);
                                 const data = new URLSearchParams();
@@ -316,8 +358,7 @@
                         <label class="form-label" style="display: block; margin-bottom: 1rem; color: #fff;">VIDEO
                             SUBMISSION REQUIRED</label>
                         <p style="font-size: 0.85rem; color: #aaa; margin-bottom: 1.5rem;">
-                            Click the link below to send your dance video directly to our instructors via **WhatsApp**
-                            for review.
+                            Send your dance video via <strong>WhatsApp</strong> for review by our educators. Include your full name and preferred education date so we can match it to your application.
                         </p>
                         <div style="display: flex; gap: 1rem; flex-direction: column; align-items: center;">
                             <a class="nav-btn-outline" href="https://wa.me/41778050286"
@@ -348,7 +389,7 @@
                         </a>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: center; margin: 1.5rem 0 1rem 0;">
+                    <div id="dancer-payment-divider" style="display: flex; align-items: center; justify-content: center; margin: 1.5rem 0 1rem 0;">
                         <span style="height: 1px; background: rgba(255,255,255,0.1); flex-grow: 1;"></span>
                         <span style="margin: 0 10px; font-size: 0.8rem; color: #666; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Or</span>
                         <span style="height: 1px; background: rgba(255,255,255,0.1); flex-grow: 1;"></span>
@@ -381,7 +422,8 @@
                             it
                             can be transferred to another person or replaced with another lab from the program)</span>
                     </p>
-                <div class="form-group"><label>Family name<input type="text" class="form-input" name="last_name" required maxlength="300"></label></div></form>
+                    <p id="teacher-application-disclaimer" hidden>By applying, you acknowledge our <a href="/terms-of-service/">Terms &amp; Conditions</a> and <a href="/privacy-policy/">Privacy Policy</a>. We will contact you after reviewing your application.</p>
+                </form>
             </div>
         </div>
     </main>
@@ -394,6 +436,19 @@
         </div>
     </footer>
     <script src="/script.js?v=fix1"></script>
+    <script>
+        // Teacher UI must not depend on authentication or payment services loading.
+        if (document.body.classList.contains('teacher-application')) {
+            document.title = 'Teacher Education Application | MasteryLab';
+            document.getElementById('registration-title').textContent = 'TEACHER EDUCATION APPLICATION';
+            document.getElementById('registration-subtitle').textContent = 'BACHATA SENSUAL · CHRISTINA & REBECA · BADEN 2027';
+            document.getElementById('teacher-application-note').hidden = false;
+            document.getElementById('teacher-application-disclaimer').hidden = false;
+            document.getElementById('teacherUploadSection').style.display = 'block';
+            const teacherSubmit = document.getElementById('submitBtn');
+            teacherSubmit.querySelector('span').textContent = 'SUBMIT APPLICATION';
+        }
+    </script>
     <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
     <script>
         // --- Supabase Config ---
@@ -458,7 +513,7 @@
 
                     // Update Title if needed
                     const h1 = document.querySelector('h1.text-gradient-red');
-                    if (h1) h1.innerText = "TEACHER APPLICATION";
+                    if (h1) h1.innerText = "TEACHER EDUCATION APPLICATION";
                 }
 
                 // Show welcome message
@@ -518,9 +573,9 @@
 
                     const span = submitBtn.querySelector('span');
                     if (span) {
-                        span.textContent = 'APPLY';
+                        span.textContent = 'SUBMIT APPLICATION';
                     } else {
-                        submitBtn.textContent = 'APPLY';
+                        submitBtn.textContent = 'SUBMIT APPLICATION';
                     }
                 }
             }
