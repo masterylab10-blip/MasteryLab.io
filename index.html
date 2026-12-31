@@ -408,8 +408,13 @@
 .home-page #schedule-2027 .education-season-card[data-lab-color]:is(:hover,:focus-visible,:focus-within){border-color:#c4adf5!important}
 </style>
 <style id="sensual-teacher-photo-scale">
-#teacher-education .teacher-home-card.sensual .teacher-home-picture{overflow:hidden}
-#teacher-education .teacher-home-card.sensual .teacher-home-picture img{transform:scale(1.20);transform-origin:50% 12%;object-position:center}
+#teacher-education .teacher-home-card .teacher-home-picture{height:clamp(330px,35vw,380px);overflow:hidden}
+#teacher-education .teacher-home-card.sensual .teacher-home-picture img{transform:scale(1.48);transform-origin:50% 12%;object-position:center}
+#teacher-education .teacher-home-card.dominican .teacher-home-picture img{transform:scale(1.20);transform-origin:50% 5%;object-position:center}
+@media(max-width:767px){
+  #teacher-education .teacher-home-card .teacher-home-picture{height:clamp(275px,78vw,340px)}
+  #teacher-education .teacher-home-card.sensual .teacher-home-picture img{transform:scale(1.48);transform-origin:50% 12%}
+}
 </style>
 <link rel="stylesheet" href="/brand-colors.css?v=20261231-frames2">
 <link rel="stylesheet" href="/navigation-menu.css?v=20261231-nav1">
@@ -459,6 +464,32 @@
   }
 }
 </style>
+<style id="homepage-lab-colour-hierarchy">
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card) h3,
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card) h3 span,
+body.home-page[data-ml-brand] #about .mobile-ticket:not(.mobile-teacher-ticket) strong,
+body.home-page[data-ml-brand] #about .mobile-ticket:not(.mobile-teacher-ticket) strong span,
+body.home-page[data-ml-brand] #other-labs .other-lab-card h3,
+body.home-page[data-ml-brand] #other-labs .other-lab-card h3 span,
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) h3,
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) h3 span,
+body.home-page[data-ml-brand] #dancers-lab-section .lab-info h2 {
+ color:var(--ml-brand-red,#ff4054)!important;
+ -webkit-text-fill-color:var(--ml-brand-red,#ff4054)!important;
+ background-image:none!important;text-shadow:none!important;
+}
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card)>p,
+body.home-page[data-ml-brand] #about .hero-card:not(.education-hero-card)>p:not(.hero-card-date),
+body.home-page[data-ml-brand] #about .mobile-ticket:not(.mobile-teacher-ticket)>span:not(.mobile-ticket-status),
+body.home-page[data-ml-brand] #other-labs .other-lab-card :is(.other-lab-date,.other-lab-artists),
+body.home-page[data-ml-brand] #schedule-2027 .season-card:not(.education-season-card) :is(.event-date,.artists),
+body.home-page[data-ml-brand] #dancers-lab-section .lab-info h3 {
+ color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+.abo-announcement:not([hidden]) { animation:ml-abo-pop .34s cubic-bezier(.2,.8,.2,1) both; transform-origin:top right; }
+@keyframes ml-abo-pop { from{opacity:0;transform:translateY(-8px) scale(.93)} to{opacity:1;transform:translateY(0) scale(1)} }
+@media(prefers-reduced-motion:reduce) { .abo-announcement:not([hidden]) { animation:none; } }
+</style>
 </head>
 <body class="home-page" data-ml-brand="2027">
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
@@ -488,7 +519,7 @@
 </div>
 </div>
 </nav>
-<aside class="abo-announcement" aria-label="2027 Yearly Abos announcement"><button class="abo-dismiss" type="button" aria-label="Dismiss Yearly Abos announcement">×</button><span>NEW FOR 2027</span><strong>Learn more.<br> Pay less.</strong><p>Train more, save more with Multi-Lab Passes.</p><a href="/passes/#pass-options">Explore passes ↗</a></aside>
+<aside class="abo-announcement" hidden aria-label="2027 Yearly Abos announcement"><button class="abo-dismiss" type="button" aria-label="Dismiss Yearly Abos announcement">×</button><span>NEW FOR 2027</span><strong>Learn more.<br> Pay less.</strong><p>Train more, save more with Multi-Lab Passes.</p><a href="/passes/#pass-options">Explore passes ↗</a></aside>
 <main id="main-content">
 <h1 class="home-site-heading">MasteryLab Switzerland | Bachata Dance Labs &amp; Teacher Education</h1>
 <!-- Hero Section -->
@@ -568,7 +599,7 @@
 <!-- Remove only high-luminance pixels within the original template frame strokes.
      Portrait pixels and original facial features remain unchanged outside these narrow zones. -->
 <filter id="sept-template-white" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  12 12 12 0 -34.2"/></filter>
-<clipPath id="sept-frame-zone-mika-dori" clipPathUnits="userSpaceOnUse"><rect x="408" y="450" width="61" height="40"/><rect x="256" y="500" width="39" height="255"/><rect x="258" y="1000" width="40" height="320"/><rect x="1125" y="520" width="43" height="800"/></clipPath><filter id="sept-dori-frame-cleaner" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  12 12 12 0 -25.2"/></filter><clipPath id="sept-dori-white-zone" clipPathUnits="userSpaceOnUse"><rect x="922" y="165" width="56" height="36"/><rect x="1118" y="500" width="60" height="820"/></clipPath><mask id="sept-frame-clean-mika-dori" maskUnits="userSpaceOnUse" x="0" y="0" width="1448" height="2048" style="mask-type:luminance"><rect width="1448" height="2048" fill="white"/><g clip-path="url(#sept-frame-zone-mika-dori)"><image href="/media/september-2027/mika-dori.webp" width="1448" height="2048" filter="url(#sept-template-white)"/></g><g clip-path="url(#sept-dori-white-zone)"><image href="/media/september-2027/mika-dori.webp" width="1448" height="2048" filter="url(#sept-dori-frame-cleaner)"/></g></mask>
+<clipPath id="sept-frame-zone-mika-dori" clipPathUnits="userSpaceOnUse"><rect x="408" y="450" width="61" height="40"/><rect x="256" y="500" width="39" height="255"/><rect x="254" y="755" width="35" height="22"/><rect x="254" y="940" width="35" height="85"/><rect x="258" y="1000" width="40" height="320"/><rect x="1125" y="520" width="43" height="800"/></clipPath><filter id="sept-dori-frame-cleaner" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  12 12 12 0 -25.2"/></filter><clipPath id="sept-dori-white-zone" clipPathUnits="userSpaceOnUse"><rect x="922" y="165" width="56" height="36"/><rect x="1118" y="500" width="60" height="820"/><rect x="254" y="440" width="36" height="324"/><rect x="254" y="940" width="35" height="380"/></clipPath><mask id="sept-frame-clean-mika-dori" maskUnits="userSpaceOnUse" x="0" y="0" width="1448" height="2048" style="mask-type:luminance"><rect width="1448" height="2048" fill="white"/><g clip-path="url(#sept-frame-zone-mika-dori)"><image href="/media/september-2027/mika-dori.webp" width="1448" height="2048" filter="url(#sept-template-white)"/></g><g clip-path="url(#sept-dori-white-zone)"><image href="/media/september-2027/mika-dori.webp" width="1448" height="2048" filter="url(#sept-dori-frame-cleaner)"/></g></mask>
 <filter id="sept-angela-frame-cleaner" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  12 12 12 0 -22.0"/></filter><clipPath id="sept-frame-zone-angela-ramon" clipPathUnits="userSpaceOnUse"><rect x="175" y="375" width="70" height="1030"/><rect x="535" y="309" width="31" height="73"/><rect x="900" y="414" width="225" height="170"/><rect x="1035" y="449" width="84" height="930"/></clipPath><mask id="sept-frame-clean-angela-ramon" maskUnits="userSpaceOnUse" x="0" y="0" width="1448" height="2048" style="mask-type:luminance"><rect width="1448" height="2048" fill="white"/><g clip-path="url(#sept-frame-zone-angela-ramon)"><image href="/media/september-2027/angela-ramon.webp" width="1448" height="2048" filter="url(#sept-angela-frame-cleaner)"/></g></mask>
 <clipPath id="sept-frame-zone-samy" clipPathUnits="userSpaceOnUse"><rect x="247" y="440" width="908" height="53"/><rect x="249" y="478" width="45" height="844"/><rect x="1123" y="473" width="45" height="850"/></clipPath><mask id="sept-frame-clean-samy" maskUnits="userSpaceOnUse" x="0" y="0" width="1448" height="2048" style="mask-type:luminance"><rect width="1448" height="2048" fill="white"/><g clip-path="url(#sept-frame-zone-samy)"><image href="/media/september-2027/samy.webp" width="1448" height="2048" filter="url(#sept-template-white)"/></g></mask>
 <clipPath id="sept-frame-zone-michael-mayra" clipPathUnits="userSpaceOnUse"><rect x="599" y="541" width="87" height="46"/><rect x="319" y="1040" width="46" height="280"/><rect x="1145" y="540" width="38" height="780"/></clipPath><mask id="sept-frame-clean-michael-mayra" maskUnits="userSpaceOnUse" x="0" y="0" width="1448" height="2048" style="mask-type:luminance"><rect width="1448" height="2048" fill="white"/><g clip-path="url(#sept-frame-zone-michael-mayra)"><image href="/media/september-2027/michael-mayra.webp" width="1448" height="2048" filter="url(#sept-template-white)"/></g></mask>
@@ -931,6 +962,6 @@
         }
     </script>
 <script src="/script.js?v=fix1"></script>
-<script src="/abo-announcement.js" defer></script>
+<script src="/abo-announcement.js?v=20261231-pop1" defer></script>
 </body>
 </html>
