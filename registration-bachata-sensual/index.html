@@ -2,7 +2,7 @@
 
 <html lang="en">
 
-<head>
+<head><script>if(new URLSearchParams(location.search).get("track")==="teachers")document.documentElement.setAttribute("data-teacher-route","");</script>
 <script src="/clean-urls.js?v=1"></script>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
@@ -136,6 +136,13 @@
             }
         }
     
+        html:not([data-teacher-route]) .registration-page {display:none!important}
+        html[data-teacher-route] #legacy-sensual-closed {display:none!important}
+        #legacy-sensual-closed {max-width:720px;margin:120px auto 4rem;text-align:center;border:1px solid rgba(255,255,255,.24);padding:2rem 1.25rem;border-radius:12px;background:#111116}
+        #legacy-sensual-closed h1 {font-family:Anton,sans-serif;font-size:clamp(1.8rem,5vw,3rem);color:#fff}
+        #legacy-sensual-closed p {color:#ccc;line-height:1.5;margin:1rem auto}
+        #legacy-sensual-closed a {display:inline-block;margin:.3rem;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.32);padding:.8rem 1.2rem;border-radius:6px}
+        #legacy-sensual-closed a:hover {border-color:#ff4058}
         /* Teacher application follows the site's violet education identity. */
         .teacher-application .auth-benefits,
         .teacher-application #registration-benefits-divider,
@@ -185,6 +192,7 @@
             </div>
         </div>
     </nav>
+    <section id="legacy-sensual-closed" aria-label="Previous registration closed"><h1>REGISTRATION HAS MOVED</h1><p>For current Dancers Labs, please visit the dedicated event page. Teacher Education has its own application process.</p><a href="/bachata-dancers-lab/#lab-start">DANCERS LABS 2027 →</a><a href="/bachata-teachers-lab/#lab-start">TEACHER EDUCATION →</a></section>
     <main class="registration-page">
         <div class="bg-image"></div>
         <div class="bg-overlay"></div>
@@ -228,12 +236,12 @@
                     BACHATA SENSUAL LABS
                 </p>
                 <p id="teacher-application-note" hidden>Choose your preferred education date. Each Lab includes 8 hours of training for CHF 400. Submit your application and send your dance video for review. No payment is required before admission is confirmed.</p>
-                <form action="https://formsubmit.co/masterylab1.0@gmail.com" id="bsRegForm" method="POST">
+                <form action="https://formsubmit.co/masterylab1.0@gmail.com" id="bsRegForm" method="POST" inert>
                     <!-- FormSubmit Configuration -->
                     <input name="_subject" type="hidden" value="New Education Lab Registration!" />
                     <input name="_template" type="hidden" value="table" />
                     <input name="_captcha" type="hidden" value="false" />
-                    <input name="_next" type="hidden" value="https://buy.stripe.com/4gMaEZ8Oab8w83oaD8dEs0g" />
+                    <input name="_next" type="hidden" value="https://masterylab.ch/application-received/" />
                     <div class="form-group" id="teacherPassGroup" hidden>
                         <label class="form-label" for="teacherPass">Education date *</label>
                         <select class="form-input" id="teacherPass" name="teacher_pass" disabled>
@@ -269,6 +277,7 @@
                             const isTeacher = registrationParams.get('track') === 'teachers';
                             if (isTeacher) {
                                 document.body.classList.add('teacher-application');
+                                regForm.removeAttribute("inert");
                                 document.getElementById('teacherPassGroup').hidden = false;
                                 const teacherPass = document.getElementById('teacherPass');
                                 const educationDate = document.getElementById('teacherEducationDate');
@@ -286,7 +295,8 @@
                                 regForm.elements.namedItem('_subject').value = 'New Bachata Sensual Teacher Education Application';
                             }
                             regForm.addEventListener('submit', function (e) {
-                                // Let the form natively submit to formsubmit.co
+                                if (!isTeacher) { e.preventDefault(); return; }
+                                // Submit the active Teacher Education application.
 
                                 const urlParams = new URLSearchParams(window.location.search);
                                 const track = urlParams.get('track') || 'dancers';
@@ -378,28 +388,11 @@
                             </p>
                         </div>
                     </div>
-                    <!-- TWINT Option Button (First) -->
-                    <div class="twint-option-container" style="margin-top: 1.5rem; text-align: center;">
-                        <a href="https://go.twint.ch/1/e/tw?tw=acq.GQ4DcpYaS4SHNwL1x4kiZ0rPxdE1493urtldIW4gEM69VxgU6LzF9DpIJUFtzh36"
-                           target="_blank"
-                           class="twint-pay-btn"
-                           style="display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: 1.2rem; background: #000; border: 1px solid rgba(255,255,255,0.15); border-radius: 50px; text-decoration: none; box-sizing: border-box; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.5); font-family: 'Anton', sans-serif; letter-spacing: 1px;">
-                            <span style="color: #fff; font-size: 1.2rem; font-weight: 700; margin-right: 10px; text-transform: uppercase;">PAY WITH</span>
-                            <img width="140" height="46" src="/media/twint-logo.svg" alt="TWINT" style="height: 24px; width: auto;" />
-                        </a>
-                    </div>
-
-                    <div id="dancer-payment-divider" style="display: flex; align-items: center; justify-content: center; margin: 1.5rem 0 1rem 0;">
-                        <span style="height: 1px; background: rgba(255,255,255,0.1); flex-grow: 1;"></span>
-                        <span style="margin: 0 10px; font-size: 0.8rem; color: #666; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Or</span>
-                        <span style="height: 1px; background: rgba(255,255,255,0.1); flex-grow: 1;"></span>
-                    </div>
-
-                    <!-- Credit Card Submit Button (Second) -->
+                    <!-- Teacher application submission -->
                     <button class="btn btn-primary" id="submitBtn"
                         style="width: 100%; padding: 1.2rem; font-size: 1.2rem; border-radius: 50px; border: none; cursor: pointer; background: #D6001C; color: white; font-weight: 800; box-shadow: 0 10px 30px rgba(214,0,28,0.4); transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1); transform-style: preserve-3d; perspective: 1000px; position: relative;"
                         type="submit">
-                        <span style="display: block; transform: translateZ(10px);">PAY WITH CREDIT CARD</span>
+                        <span style="display: block; transform: translateZ(10px);">SUBMIT APPLICATION</span>
                     </button>
                     <style>
                         .btn-primary:hover {
@@ -413,15 +406,7 @@
                             box-shadow: 0 5px 15px rgba(0,0,0,0.3);
                         }
                     </style>
-                    <p id="payment-disclaimer"
-                        style="font-size: 0.85rem; color: #666; text-align: center; margin-top: 1.5rem; line-height: 1.4;">
-                        By proceeding, you agree to our <a href="/terms-of-service/"
-                            style="color: #ff6b6b; text-decoration: underline;">Terms &amp; Conditions</a>. <br />
-                        You will be redirected to Stripe for secure payment, or you can choose to pay directly with TWINT above. <br />
-                        <span style="display: block; margin-top: 10px; color: #ff6b6b;">(This ticket is not refundable,
-                            it
-                            can be transferred to another person or replaced with another lab from the program)</span>
-                    </p>
+                    <p id="payment-disclaimer" hidden></p>
                     <p id="teacher-application-disclaimer" hidden>By applying, you acknowledge our <a href="/terms-of-service/">Terms &amp; Conditions</a> and <a href="/privacy-policy/">Privacy Policy</a>. We will contact you after reviewing your application.</p>
                 </form>
             </div>
@@ -463,7 +448,7 @@
             const track = urlParams.get('track'); // 'teachers' or 'dancers'
             if (track === 'teachers') {
                 document.getElementById('payment-disclaimer').hidden = true;
-                document.querySelector('.twint-option-container').hidden = true;
+                
             }
 
             // Check for authentication (Optional now)
@@ -526,38 +511,17 @@
                 }
             }
 
-            // Default generic links (placeholders)
-            let finalLink = 'https://buy.stripe.com/4gMaEZ8Oab8w83oaD8dEs0g';
-
-            const stripeLinks = {
-                'dancers': {
-                    'silver': 'https://buy.stripe.com/cNi28t0hEa4scjEh1wdEs0i',
-                    'bronze': 'https://buy.stripe.com/14AdRbc0mb8w0AWeTodEs0j',
-                    'gold': 'https://buy.stripe.com/dRm7sN7K6ekI97s8v0dEs0k'
-                }
-            };
-
-            if (track && stripeLinks[track] && stripeLinks[track][level]) {
-                finalLink = stripeLinks[track][level];
-            } else if (track !== 'teachers' && stripeLinks['dancers'][level]) {
-                // Fallback if track is missing but level exists (assume dancer/generic)
-                finalLink = stripeLinks['dancers'][level];
-            }
-
-            // Update form hidden field
-            const nextInput = document.querySelector('input[name="_next"]');
-            if (nextInput && track !== 'teachers') nextInput.value = finalLink;
-
+            // Teacher applications never redirect to payment. 
             // Update submit button text based on track
             const submitBtn = document.getElementById('submitBtn');
             if (submitBtn) {
                 if (track === 'teachers') {
                     submitBtn.innerHTML = '<span style="display: block; transform: translateZ(10px);">SUBMIT APPLICATION</span>';
                 } else {
-                    submitBtn.innerHTML = '<span style="display: block; transform: translateZ(10px);">PAY WITH CREDIT CARD</span>';
+                    submitBtn.innerHTML = '<span style="display: block; transform: translateZ(10px);">SUBMIT APPLICATION</span>';
                 }
             }
-            console.log('Payment setup:', { track, level, url: finalLink });
+            
 
             // Update UI for teachers track
             if (track === 'teachers') {
