@@ -451,6 +451,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </style>
 <link rel="stylesheet" href="/brand-colors.css?v=20261231-frames2">
 <link rel="stylesheet" href="/navigation-menu.css?v=20261231-nav1">
+<link rel="stylesheet" href="/pass-dialog.css?v=20261231-center1">
 </head>
 <body class="about-page" style="background: #050505; color: white;" data-ml-brand="2027">
 <!-- Navigation -->
@@ -593,10 +594,10 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </div>
 </footer>
 <script src="/script.js?v=fix1"></script>
-<dialog id="lab-dialog" aria-labelledby="lab-dialog-title">
-<div class="lab-dialog-header"><div><span class="abo-kind">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
+<dialog id="lab-dialog" aria-labelledby="lab-dialog-title" aria-describedby="lab-dialog-help">
+<div class="lab-dialog-header"><div><span class="abo-kind" id="lab-dialog-pass">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2><p id="lab-dialog-payment"></p></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
 <p id="lab-dialog-help" class="lab-dialog-help"></p>
-<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>Five planned 2027 Labs</legend><div id="lab-options"></div></fieldset><div class="lab-dialog-footer"><strong id="lab-selection-status">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
+<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>Five planned 2027 Labs</legend><div id="lab-options"></div></fieldset><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
 </dialog>
 <script>
 (() => {
@@ -611,6 +612,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
   let active=null, selected=[];
   const limitFor = id => id.startsWith('pro') ? 3 : 4;
   const passName = id => id.startsWith('pro') ? 'Master Pro' : 'Master Elite';
+  const paymentLabels = {pro:'Pay in full · CHF 700.20 incl. fees','pro-2':'Pay in 2 installments · CHF 350.10 each',elite:'Pay in full · CHF 905.82 incl. fees','elite-2':'Pay in 2 installments · CHF 452.91 each'};
   function render() {
     options.innerHTML=labs.map(l=>'<label class="pass-lab-option"><input type="checkbox" value="'+l.id+'"><span><strong>'+l.name+'</strong><small>'+l.date+'</small></span></label>').join('');
     options.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
@@ -623,7 +625,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
   }
   document.querySelectorAll('.abo-select-button').forEach(button=>button.addEventListener('click',()=>{
     active={id:button.dataset.pass,checkout:button.dataset.checkout}; selected=[];
-    render(); help.textContent='Choose exactly '+limitFor(active.id)+' of the five planned Labs for your '+passName(active.id)+' pass.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; go.disabled=true; dialog.showModal();
+    render(); document.getElementById('lab-dialog-pass').textContent=passName(active.id); document.getElementById('lab-dialog-payment').textContent=paymentLabels[active.id] || ''; help.textContent='Choose exactly '+limitFor(active.id)+' of the five planned 2027 Labs. The October Lab is not yet confirmed.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; go.disabled=true; dialog.showModal();
   }));
   document.getElementById('close-lab-dialog').addEventListener('click',()=>dialog.close());
   form.addEventListener('submit',event=>{
