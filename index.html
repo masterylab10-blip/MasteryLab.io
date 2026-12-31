@@ -410,7 +410,18 @@
 <style id="sensual-teacher-photo-scale">
 #teacher-education .teacher-home-card .teacher-home-picture{height:clamp(330px,35vw,380px);overflow:hidden}
 #teacher-education .teacher-home-card.sensual .teacher-home-picture img{object-fit:cover;transform:scale(1.12);transform-origin:50% 16%;object-position:50% 45%}
-#teacher-education .teacher-home-card.dominican .teacher-home-picture img{transform:scale(1.20);transform-origin:50% 5%;object-position:center}
+#teacher-education .teacher-home-card.dominican .teacher-home-picture {position:relative;background:#0d0d13}
+#teacher-education .teacher-home-card.dominican .teacher-home-picture img{
+ width:auto;max-width:100%;height:100%;margin-inline:auto;object-fit:contain;
+ transform:scale(1.20);transform-origin:50% 5%;object-position:center;
+ -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 22%,#000 78%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 7%,#000 77%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent 0%,#000 22%,#000 78%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 7%,#000 77%,transparent 100%);
+ mask-composite:intersect;
+}
+#teacher-education .teacher-home-card.dominican .teacher-home-picture::after{
+ content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 78%,#0d0d13 100%);
+}
 @media(max-width:767px){
   #teacher-education .teacher-home-card .teacher-home-picture{height:clamp(275px,78vw,340px)}
   #teacher-education .teacher-home-card.sensual .teacher-home-picture img{transform:scale(1.12);transform-origin:50% 16%}
