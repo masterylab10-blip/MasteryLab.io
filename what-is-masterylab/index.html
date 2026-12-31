@@ -452,6 +452,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <link rel="stylesheet" href="/brand-colors.css?v=20261231-frames2">
 <link rel="stylesheet" href="/navigation-menu.css?v=20261231-nav1">
 <link rel="stylesheet" href="/pass-dialog.css?v=20261231-october-pending">
+<link rel="stylesheet" href="/booking-consent.css?v=20261231-1">
 </head>
 <body class="about-page" style="background: #050505; color: white;" data-ml-brand="2027">
 <!-- Navigation -->
@@ -597,7 +598,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <dialog id="lab-dialog" aria-labelledby="lab-dialog-title" aria-describedby="lab-dialog-help">
 <div class="lab-dialog-header"><div><span class="abo-kind" id="lab-dialog-pass">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2><p id="lab-dialog-payment"></p></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
 <p id="lab-dialog-help" class="lab-dialog-help"></p>
-<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>2027 Labs · four confirmed and one planned</legend><div id="lab-options"></div></fieldset><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
+<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>2027 Labs · four confirmed and one planned</legend><div id="lab-options"></div></fieldset><label class="booking-consent"><input type="checkbox" name="terms" id="passTerms" value="accepted" required><span>I agree to the <a href="/terms-of-service/" target="_blank" rel="noopener">Terms &amp; Conditions</a> and have read the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
 </dialog>
 <script>
 (() => {
@@ -610,6 +611,9 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
   ];
   const dialog=document.getElementById('lab-dialog'), options=document.getElementById('lab-options'), status=document.getElementById('lab-selection-status'), help=document.getElementById('lab-dialog-help'), form=document.getElementById('lab-selection-form'), go=document.getElementById('continue-to-checkout');
   let active=null, selected=[];
+  const terms=document.getElementById('passTerms');
+  const updateContinue=()=>{go.disabled=!active || selected.length!==limitFor(active.id) || !terms.checked;};
+  terms.addEventListener('change',updateContinue);
   const limitFor = id => id.startsWith('pro') ? 3 : 4;
   const passName = id => id.startsWith('pro') ? 'Master Pro' : 'Master Elite';
   const paymentLabels = {pro:'Pay in full · CHF 700.20 incl. fees','pro-2':'Pay in 2 installments · CHF 350.10 each',elite:'Pay in full · CHF 905.82 incl. fees','elite-2':'Pay in 2 installments · CHF 452.91 each'};
@@ -620,16 +624,16 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
       const limit=limitFor(active.id);
       options.querySelectorAll('input:not(:checked)').forEach(x=>x.disabled=x.dataset.pending==='true'||selected.length>=limit);
       status.textContent=selected.length+' of '+limit+' labs selected';
-      go.disabled=selected.length!==limit;
+      updateContinue();
     }));
   }
   document.querySelectorAll('.abo-select-button').forEach(button=>button.addEventListener('click',()=>{
-    active={id:button.dataset.pass,checkout:button.dataset.checkout}; selected=[];
+    active={id:button.dataset.pass,checkout:button.dataset.checkout}; selected=[]; terms.checked=false;
     render(); document.getElementById('lab-dialog-pass').textContent=passName(active.id); document.getElementById('lab-dialog-payment').textContent=paymentLabels[active.id] || ''; help.textContent='Choose exactly '+limitFor(active.id)+' of the four confirmed 2027 Labs. The planned October Lab will be selectable after confirmation.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; go.disabled=true; dialog.showModal();
   }));
   document.getElementById('close-lab-dialog').addEventListener('click',()=>dialog.close());
   form.addEventListener('submit',event=>{
-    event.preventDefault(); if(!active || selected.length!==limitFor(active.id) || selected.some(id=>!labs.some(l=>l.id===id&&l.bookable!==false))) return;
+    event.preventDefault(); if(!active || !terms.checked || selected.length!==limitFor(active.id) || selected.some(id=>!labs.some(l=>l.id===id&&l.bookable!==false))) return;
     const url=new URL(active.checkout); url.searchParams.set('client_reference_id','abo_'+active.id+'_'+selected.join('-')); url.searchParams.set('labs',selected.join(','));
     window.location.assign(url.href);
   });
