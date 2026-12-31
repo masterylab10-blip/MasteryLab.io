@@ -661,3 +661,24 @@ body[data-ml-detail] footer p,body[data-ml-detail] .footer p{color:#b5b5be!impor
  body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#tickets .mm-register) article{padding:14px!important}
  body[data-ml-detail] .september-ticket-grid{grid-template-columns:1fr!important;gap:10px!important}
 }
+
+/* Final 400px device test refinements: match booking gutters and nested teacher panels. */
+body[data-ml-detail] #teacher-pricing,
+body[data-ml-detail] #teacher-apply>.container{
+ width:min(var(--ml-booking-width),calc(100% - 40px))!important;max-width:var(--ml-booking-width)!important;
+ margin-inline:auto!important;padding:20px!important;background:#101014!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important;box-shadow:none!important;
+}
+body[data-ml-detail] :is(#teacher-pricing,#teacher-apply>.container):is(:hover,:focus-within){border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(#pricing,#tickets,#registration) .ml-ticket-policy{text-align:left!important}
+@media(max-width:767px){
+ body[data-ml-detail] :is(#pricing.mm-register,#tickets.mm-register,#registration .mm-register,#tickets .mm-register,.ml-booking-panel,#registration-details,#teacher-pricing,#teacher-apply>.container){
+  width:min(100%,calc(100vw - 68px))!important;max-width:calc(100vw - 68px)!important;padding:14px!important;margin-inline:auto!important;
+ }
+ body[data-ml-detail="dominican-teacher"] #educator>.container{width:100%!important;padding:0!important;}
+ body[data-ml-detail="dominican-teacher"] #dominican-dates>.container,
+ body[data-ml-detail="dominican-teacher"] :is(.curriculum,.learning-benefits){width:min(100%,calc(100vw - 68px))!important;margin-inline:auto!important;}
+ body[data-ml-detail="dominican-teacher"] #accommodations .ml-hotel-wrap{width:100%!important;max-width:calc(100vw - 28px)!important;}
+ body[data-ml-detail="dominican-teacher"]>header{height:72px!important;padding:6px 20px!important;}
+ body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark{width:126px!important;}
+ body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-wings{width:126px!important;height:60px!important;}
+}
