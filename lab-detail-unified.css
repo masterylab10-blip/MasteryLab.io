@@ -77,7 +77,7 @@ body[data-ml-detail="september"] .ml-september-artwork svg{width:100%;height:100
 }
 
 /* 2027 compact detail system – same proportions, rhythm and interaction on all eight programmes. */
-html:has(body[data-ml-detail]){font-size:16px!important;scroll-padding-top:100px}
+html:has(body[data-ml-detail]){font-size:16px!important;scroll-padding-top:0!important}
 body[data-ml-detail]{
  --ml-detail-space:clamp(26px,3.2vw,42px);
  --ml-detail-heading:clamp(1.9rem,3.4vw,2.55rem);
@@ -149,7 +149,7 @@ body[data-ml-detail] #advanced-pillars .container>div[style*="margin-bottom: 4re
 body[data-ml-detail] #festival-program-details .text-center{margin:0 auto!important}
 body[data-ml-detail] :is(#teacher-overview,#teacher-pricing,#teacher-dates) .glass-card{padding:18px!important}
 body[data-ml-detail] :is(#teacher-dates,#teacher-pricing) .section-head{margin-bottom:18px!important}
-body[data-ml-detail] :is(#registration,#tickets,#pricing,#teacher-apply,#teacher-dates,#lab-info,#bio-intro,#instructors,#artists,#levels,#pillars,#schedule,#advanced-pillars,#dominican,#educator,#educational-structure,#learning-outcomes,#dominican-dates,#registration-details){scroll-margin-top:105px!important}
+body[data-ml-detail] :is(#registration,#tickets,#pricing,#teacher-apply,#teacher-dates,#lab-info,#bio-intro,#instructors,#artists,#levels,#pillars,#schedule,#advanced-pillars,#dominican,#educator,#educational-structure,#learning-outcomes,#dominican-dates,#registration-details){scroll-margin-top:calc(var(--nav-height,85px) + 8px)!important}
 body[data-ml-detail] .lab-info-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:10px auto 0!important}
 body[data-ml-detail] .lab-info-meta span{border:1px solid var(--ml-frame-line)!important;border-radius:6px!important;padding:13px 17px!important;color:#fff!important;background:#111114!important}
 body[data-ml-detail] .lab-info-meta span:hover{border-color:var(--ml-brand-accent)!important}
