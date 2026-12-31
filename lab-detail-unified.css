@@ -1,0 +1,77 @@
+/* MasteryLab 2027: shared detail-page design only. No homepage or checkout changes. */
+body[data-ml-detail]{
+ --ml-detail-space:clamp(2.5rem,5vw,4rem);
+ --ml-detail-heading:clamp(2rem,4.3vw,3rem);
+ font-family:Outfit,Arial,sans-serif;
+}
+body[data-ml-detail] .ml-detail-heading{
+ font-family:Anton,Arial,sans-serif!important;font-weight:400!important;
+ font-size:var(--ml-detail-heading)!important;line-height:1.12!important;
+ letter-spacing:.025em!important;text-transform:uppercase!important;
+ color:#fff!important;text-shadow:none!important;
+ margin-top:0!important;margin-bottom:clamp(1.35rem,2.8vw,2rem)!important;
+}
+body[data-ml-detail] .ml-brand-artist-name{
+ font:400 clamp(1.65rem,3.4vw,2.5rem)/1.15 Anton,Arial,sans-serif!important;
+ letter-spacing:.025em!important;text-transform:uppercase;
+}
+body[data-ml-detail] :is(.bio-intro,.bio-pillars-container,.lab-section,.bio-schedule-section,.section-padding,.bio-cta-section,#dates,#accommodations,#advanced-pillars):not(.ml-lab-hero){
+ padding-block:var(--ml-detail-space)!important;
+}
+body[data-ml-detail] .lab-flow-anchor#artists{padding-top:var(--ml-detail-space)!important}
+body[data-ml-detail] .lab-flow-nav{
+ background:#0a0a0d;border-block:1px solid rgba(255,255,255,.12);
+ padding:1rem 16px;
+}
+body[data-ml-detail] .lab-flow-links{
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:.65rem;width:100%;max-width:920px;margin:0 auto;padding:0;
+}
+body[data-ml-detail] .lab-flow-links.ml-five-links{
+ grid-template-columns:repeat(5,minmax(0,1fr));max-width:1050px;
+}
+body[data-ml-detail] .lab-flow-links a{
+ font:600 .83rem/1.35 Outfit,Arial,sans-serif;letter-spacing:.065em;
+ text-transform:uppercase;color:#fff;text-decoration:none;text-align:center;
+ display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+ min-width:0;min-height:44px;padding:.7rem .65rem;border:1px solid var(--ml-control-line);
+ border-radius:5px;transition:border-color .16s,background-color .16s;
+}
+body[data-ml-detail] .lab-flow-links a:is(:hover,:focus-visible){
+ border-color:var(--ml-brand-accent)!important;background:var(--ml-brand-tint)!important;
+}
+body[data-ml-detail] .lab-flow-links a:focus-visible{outline:2px solid var(--ml-brand-accent);outline-offset:2px}
+body[data-ml-detail] .ml-lab-meta span{
+ border-color:var(--ml-frame-line)!important;box-shadow:none!important;
+}
+body[data-ml-detail] .ml-lab-meta span:hover{border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] :is(.september-date-card,.september-artist,.september-ticket-grid article,.mm-register article,.benefit-card,.adv-card,.weekend,.outcome,.pending,.education-level-item,.level-header-card,.teacher-pricing-card,.teacher-details-card,.schedule-card,.photo-frame,.ml-detail-frame){
+ border-color:var(--ml-frame-line)!important;box-shadow:none!important;
+ transition:border-color .16s ease;
+}
+body[data-ml-detail] :is(.september-date-card,.september-artist,.september-ticket-grid article,.mm-register article,.benefit-card,.adv-card,.weekend,.outcome,.pending,.education-level-item,.level-header-card,.teacher-pricing-card,.teacher-details-card,.schedule-card,.photo-frame,.ml-detail-frame):is(:hover,:focus-within){
+ border-color:var(--ml-brand-accent)!important;
+}
+body[data-ml-detail] .ml-detail-frame{border:1px solid var(--ml-frame-line)!important;border-radius:5px!important;}
+body[data-ml-detail="dominican-teacher"] .detail{padding-block:var(--ml-detail-space)!important}
+body[data-ml-detail="dominican-teacher"] :is(.curriculum,.learning-benefits,.pending){margin-top:var(--ml-detail-space)!important}
+body[data-ml-detail="dominican-teacher"] :is(#dominican,#educator,#educational-structure,#registration-details,#learning-outcomes){scroll-margin-top:120px}
+body[data-ml-detail="dominican-teacher"] .detailhero img{width:100%;height:auto;object-fit:contain}
+body[data-ml-detail="september"] .ml-lab-bg.ml-september-artwork{
+ background:radial-gradient(ellipse at center,#320b11 0,#08080c 75%);
+ opacity:.85;display:flex;justify-content:center;align-items:flex-start;
+}
+body[data-ml-detail="september"] .ml-september-artwork svg{width:100%;height:100%;display:block;}
+@media(max-width:680px){
+ body[data-ml-detail] .lab-flow-links,body[data-ml-detail] .lab-flow-links.ml-five-links{
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;
+ }
+ body[data-ml-detail] .education-flow .lab-flow-links{grid-template-columns:repeat(4,minmax(68px,1fr));overflow-x:auto;padding:2px;}
+ body[data-ml-detail] .education-flow .lab-flow-links.ml-five-links{grid-template-columns:repeat(5,minmax(65px,1fr));}
+ body[data-ml-detail] .education-flow .lab-flow-links a{font-size:.69rem;letter-spacing:0;white-space:nowrap;padding:.6rem .2rem}
+ body[data-ml-detail] .lab-flow-links a{font-size:.78rem;padding:.6rem .35rem}
+ body[data-ml-detail] .ml-detail-heading{letter-spacing:0!important}
+}
+@media(min-width:681px) and (max-width:900px){
+ body[data-ml-detail] .lab-flow-links.ml-five-links a{font-size:.74rem;padding:.55rem .25rem;letter-spacing:.025em}
+}
