@@ -42,7 +42,7 @@ window.SiteForms = (() => {
       message = document.createElement('p'); message.className = 'submission-error';
       message.setAttribute('role', 'alert'); form.append(message);
     }
-    message.textContent = 'We could not confirm your submission. Your entries are still here. Please contact masterylab1.0@gmail.com before retrying, to avoid a duplicate.';
+    message.textContent = 'We could not confirm your submission. Your entries are still here. Please contact labmastery@outlook.com before retrying, to avoid a duplicate.';
     if (button) { button.disabled = false; button.style.opacity = '1'; button.textContent = button.dataset.idleLabel || 'Try again'; }
     return message;
   }
