@@ -75,3 +75,128 @@ body[data-ml-detail="september"] .ml-september-artwork svg{width:100%;height:100
 @media(min-width:681px) and (max-width:900px){
  body[data-ml-detail] .lab-flow-links.ml-five-links a{font-size:.74rem;padding:.55rem .25rem;letter-spacing:.025em}
 }
+
+/* 2027 compact detail system – same proportions, rhythm and interaction on all eight programmes. */
+html:has(body[data-ml-detail]){font-size:16px!important;scroll-padding-top:100px}
+body[data-ml-detail]{
+ --ml-detail-space:clamp(26px,3.2vw,42px);
+ --ml-detail-heading:clamp(1.9rem,3.4vw,2.55rem);
+ --ml-detail-card-pad:clamp(16px,2vw,23px);
+ font:400 16px/1.6 Outfit,Arial,sans-serif;
+}
+body[data-ml-detail] .ml-lab-hero{
+ min-height:460px!important;height:auto!important;
+ padding:calc(var(--nav-height,85px) + 28px) 20px 34px!important;
+ margin:0!important;
+}
+body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{
+ min-height:375px!important;padding:30px 20px 34px!important;
+}
+body[data-ml-detail] .ml-lab-hero .ml-lab-inner{gap:12px;width:min(100%,1100px)}
+body[data-ml-detail] .ml-lab-hero .ml-lab-title{font:400 clamp(2.35rem,5vw,4rem)/1.07 Anton,Arial,sans-serif!important;letter-spacing:.015em!important;text-shadow:none!important;max-width:100%}
+body[data-ml-detail] .ml-lab-hero .ml-lab-kind{font:700 .76rem/1.3 Outfit,Arial,sans-serif!important;letter-spacing:.13em;color:var(--ml-brand-accent)!important}
+body[data-ml-detail] .ml-lab-hero .ml-lab-artists{font:600 clamp(1rem,1.8vw,1.25rem)/1.4 Outfit,Arial,sans-serif!important;max-width:900px;color:#fff!important;-webkit-text-fill-color:#fff!important}
+body[data-ml-detail] .ml-lab-hero .ml-lab-meta{gap:8px}
+body[data-ml-detail] .ml-lab-hero .ml-lab-meta span{font-size:.87rem;padding:.45rem .7rem}
+body[data-ml-detail] .ml-lab-hero .ml-lab-desc{font:400 1rem/1.55 Outfit,Arial,sans-serif!important;max-width:760px;color:#ddd}
+body[data-ml-detail] .ml-lab-hero .ml-lab-actions{gap:9px;margin:3px 0 0}
+body[data-ml-detail] .ml-lab-hero .ml-lab-actions a{font-size:.82rem;min-height:44px;padding:.65rem 1rem;min-width:180px}
+body[data-ml-detail] .lab-flow-nav{padding:12px 16px!important;margin:0!important;background:#0a0a0d}
+body[data-ml-detail] .lab-flow-links{gap:8px!important;max-width:920px!important}
+body[data-ml-detail] .lab-flow-links.ml-five-links{max-width:1050px!important}
+body[data-ml-detail] .lab-flow-links a{font-size:.78rem!important;min-height:44px!important;padding:.55rem .5rem!important}
+body[data-ml-detail] :is(.bio-intro,.bio-pillars-container,.lab-section,.bio-schedule-section,.section-padding,.bio-cta-section,#dates,#accommodations,#advanced-pillars,#teacher-dates,#teacher-pricing,#teacher-apply,#festival-program-details):not(.ml-lab-hero),
+body[data-ml-detail]>section:not(.ml-lab-hero),body[data-ml-detail]>main>section:not(.ml-lab-hero){
+ padding-block:var(--ml-detail-space)!important;margin-block:0!important;min-height:0!important;
+}
+body[data-ml-detail] section.container,body[data-ml-detail] section>.container,body[data-ml-detail] #dominican>.wrap{
+ width:min(1180px,calc(100% - 40px));max-width:1180px;margin-inline:auto;
+}
+body[data-ml-detail] section.bio-intro{max-width:860px}
+body[data-ml-detail] .bio-intro p{font:400 1.05rem/1.65 Outfit,Arial,sans-serif!important;margin:0 auto 15px!important;color:#ddd!important}
+body[data-ml-detail] .bio-intro>div[style*="margin: 0 auto 3rem"]{margin-bottom:0!important}
+body[data-ml-detail] :is(h2.ml-detail-heading,.teacher-pricing-title,.section-head h2){
+ font:400 var(--ml-detail-heading)/1.13 Anton,Arial,sans-serif!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+ margin-top:0!important;margin-bottom:18px!important;text-shadow:none!important;
+}
+body[data-ml-detail] .ml-brand-artist-name{font:400 clamp(1.65rem,2.7vw,2.05rem)/1.14 Anton,Arial,sans-serif!important;margin-top:0!important;margin-bottom:12px!important}
+body[data-ml-detail] .lab-flow-anchor#artists{padding-top:var(--ml-detail-space)!important;margin-bottom:0!important}
+body[data-ml-detail] :is(.bio-section-divider,.artist-section-wrapper,.bio-joint-section-inner){margin-block:18px!important;padding-bottom:0!important}
+body[data-ml-detail] :is(#artists,#instructors) .grid-2{gap:22px!important;margin-block:0 24px!important;align-items:center}
+body[data-ml-detail] :is(#artists,#instructors)>div>div[style*="margin: 3rem 0"],
+body[data-ml-detail] :is(#artists,#instructors) div[style*="height: 1px"][style*="margin: 3rem 0"]{margin-block:20px!important}
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{margin-block:0!important;gap:22px!important}
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-info p{font-size:1rem!important;line-height:1.6!important}
+body[data-ml-detail] :is(.benefits-grid,.adv-grid,.september-lineup-grid,.weekends,.outcome-grid,.learning-path){gap:14px!important}
+body[data-ml-detail] :is(.benefit-card,.adv-card,.glass-card,.education-level-item,.teacher-pricing-card,.teacher-details-card,.schedule-card,.weekend,.outcome,.pending,.september-date-card,.september-artist,.mm-register,.mm-register article,.who-for){
+ padding:var(--ml-detail-card-pad)!important;border-radius:8px!important;box-shadow:none!important;
+}
+body[data-ml-detail] :is(.benefit-card,.adv-card,.glass-card,.weekend,.outcome,.pending,.teacher-pricing-card,.teacher-details-card,.schedule-card) :is(h3,h4){
+ font-family:Anton,Arial,sans-serif!important;font-weight:400!important;font-size:clamp(1.2rem,2vw,1.5rem)!important;line-height:1.2!important;
+}
+body[data-ml-detail] .level-header-card{padding:16px 20px!important;margin-bottom:16px!important;border-radius:8px!important}
+body[data-ml-detail] .level-header-card .level-card-title{font:400 clamp(1.5rem,2.6vw,2rem)/1.15 Anton,Arial,sans-serif!important;text-shadow:none!important}
+body[data-ml-detail] .level-header-card .level-card-subtitle{font-size:.78rem!important;margin-bottom:5px!important;text-shadow:none!important}
+body[data-ml-detail] .education-level-item{margin-bottom:18px!important}
+body[data-ml-detail] .schedule-card{margin:16px auto!important;max-width:560px}
+body[data-ml-detail] .mm-register .form-grid{gap:14px!important}
+body[data-ml-detail] .mm-register label{font:500 .9rem/1.4 Outfit,Arial,sans-serif}
+body[data-ml-detail] :is(#dates,#schedule) .container > div[style*="margin-top: 3.5rem"],
+body[data-ml-detail] #dates .container > div[style*="margin:3rem auto"]{margin-top:20px!important;padding:18px!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important;background:#111114!important;box-shadow:none!important}
+body[data-ml-detail] :is(#dates,#schedule) [style*="padding: 2.5rem 2rem"]{padding:18px!important;border:1px solid var(--ml-frame-line)!important;border-radius:8px!important}
+body[data-ml-detail] :is(#dates,#schedule) [style*="padding: 2.5rem 2rem"]:hover{border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] #advanced-pillars .container>div[style*="margin-bottom: 4rem"],body[data-ml-detail] #teacher-overview .container>div[style*="margin-bottom: 3.5rem"]{margin-bottom:20px!important}
+body[data-ml-detail] #festival-program-details .text-center{margin:0 auto!important}
+body[data-ml-detail] :is(#teacher-overview,#teacher-pricing,#teacher-dates) .glass-card{padding:18px!important}
+body[data-ml-detail] :is(#teacher-dates,#teacher-pricing) .section-head{margin-bottom:18px!important}
+body[data-ml-detail] :is(#registration,#tickets,#pricing,#teacher-apply,#teacher-dates,#lab-info,#bio-intro,#instructors,#artists,#levels,#pillars,#schedule,#advanced-pillars,#dominican,#educator,#educational-structure,#learning-outcomes,#dominican-dates,#registration-details){scroll-margin-top:105px!important}
+body[data-ml-detail] .lab-info-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:10px auto 0!important}
+body[data-ml-detail] .lab-info-meta span{border:1px solid var(--ml-frame-line)!important;border-radius:6px!important;padding:13px 17px!important;color:#fff!important;background:#111114!important}
+body[data-ml-detail] .lab-info-meta span:hover{border-color:var(--ml-brand-accent)!important}
+body[data-ml-detail] .ml-detail-dates-grid{text-align:center}
+body[data-ml-detail] .ml-detail-dates-grid .lab-info-meta{margin:0 auto!important}
+body[data-ml-detail="dominican-teacher"]>header{padding:6px clamp(18px,4vw,54px);height:85px;display:flex;align-items:center;background:#08080bf5}
+body[data-ml-detail="dominican-teacher"]>header .top{width:100%;max-width:1360px}
+body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark{display:flex;width:148px;align-items:center;flex-direction:column;gap:0}
+body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-wings{width:92px;height:47px;object-fit:contain;display:block}
+body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-text{width:148px;height:27px;object-fit:contain;display:block}
+body[data-ml-detail="dominican-teacher"] .topnav a{background:#101014;border:1px solid var(--ml-control-line);border-radius:4px;color:#fff;min-height:44px;font:700 .76rem Outfit,Arial,sans-serif}
+body[data-ml-detail="dominican-teacher"] .topnav a:hover{border-color:var(--ml-brand-accent)}
+body[data-ml-detail="dominican-teacher"] .detailhero{gap:24px}
+body[data-ml-detail="dominican-teacher"] .detailhero .portrait{height:340px;border-radius:8px}
+body[data-ml-detail="dominican-teacher"] .detailhero .portrait img{height:100%;width:100%;object-fit:contain}
+body[data-ml-detail="dominican-teacher"] :is(.curriculum,.learning-benefits,.pending,.ml-detail-dates-grid){margin-top:var(--ml-detail-space)!important}
+body[data-ml-detail="dominican-teacher"] .section-head{margin-bottom:18px!important}
+body[data-ml-detail="dominican-teacher"] .learning-path{margin-bottom:18px}
+body[data-ml-detail="dominican-teacher"] .learning-path span{min-height:48px;padding:8px}
+body[data-ml-detail="dominican-teacher"] .weekend .weekend-intro{min-height:0}
+body[data-ml-detail="dominican-teacher"] .weekend .module{margin-top:12px;padding-top:12px}
+body[data-ml-detail="dominican-teacher"] .weekend .module:last-of-type{margin-bottom:14px}
+body[data-ml-detail="dominican-teacher"] .stats{margin-bottom:15px}
+body[data-ml-detail] footer{padding-block:24px!important}
+@media(max-width:767px){
+ body[data-ml-detail]{--ml-detail-space:24px;--ml-detail-heading:1.8rem;--ml-detail-card-pad:15px}
+ body[data-ml-detail] .ml-lab-hero{min-height:0!important;padding:calc(var(--nav-height,72px) + 22px) 14px 27px!important}
+ body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:0!important;padding:22px 14px 27px!important}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-inner{gap:10px}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-title{font-size:clamp(2rem,8.1vw,2.75rem)!important}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-artists{font-size:1rem!important}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-meta span{font-size:.77rem;padding:.36rem .5rem}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-desc{font-size:.91rem!important}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-actions{max-width:360px;display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+ body[data-ml-detail] .ml-lab-hero .ml-lab-actions a{min-width:0;width:100%;padding:.55rem .35rem;font-size:.72rem;letter-spacing:.04em}
+ body[data-ml-detail] .lab-flow-nav{padding:9px 10px!important}
+ body[data-ml-detail] .lab-flow-links{display:grid;grid-template-columns:repeat(4,minmax(70px,1fr))!important;gap:5px!important;overflow-x:auto;padding:2px!important}
+ body[data-ml-detail] .lab-flow-links.ml-five-links{grid-template-columns:repeat(5,minmax(61px,1fr))!important}
+ body[data-ml-detail] .lab-flow-links a{font-size:.67rem!important;letter-spacing:0!important;padding:.4rem .2rem!important;min-height:44px}
+ body[data-ml-detail] section.container,body[data-ml-detail] section>.container,body[data-ml-detail] #dominican>.wrap{width:calc(100% - 28px);max-width:1180px}
+ body[data-ml-detail] .bio-intro p{font-size:1rem!important;margin-bottom:10px!important}
+ body[data-ml-detail] :is(#artists,#instructors) .grid-2{gap:16px!important;margin-bottom:18px!important}
+ body[data-ml-detail] .ml-brand-artist-name{font-size:1.65rem!important}
+ body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{gap:16px!important}
+ body[data-ml-detail="dominican-teacher"]>header{height:70px}
+ body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark{width:105px}
+ body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-wings{width:68px;height:37px}
+ body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-text{width:105px;height:19px}
+ body[data-ml-detail="dominican-teacher"] .detailhero .portrait{height:280px}
+}
