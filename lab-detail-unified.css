@@ -445,3 +445,7 @@ body[data-ml-detail] .ml-lab-title>.ml-lab-with .ml-with-name{display:inline-blo
 @media(max-width:767px){
  body[data-ml-detail] .ml-lab-title>.ml-lab-with{font-size:.91rem!important;margin-top:8px;line-height:1.45}
 }
+
+/* Artist attribution follows the existing programme colour system. */
+body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){color:var(--ml-brand-red,#ff4054)!important;-webkit-text-fill-color:var(--ml-brand-red,#ff4054)!important;}
+body[data-ml-detail][data-ml-branch="teacher"] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){color:var(--ml-brand-violet,#c4adf5)!important;-webkit-text-fill-color:var(--ml-brand-violet,#c4adf5)!important;}
