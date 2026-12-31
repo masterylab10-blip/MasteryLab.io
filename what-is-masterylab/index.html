@@ -451,7 +451,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 </style>
 <link rel="stylesheet" href="/brand-colors.css?v=20261231-frames2">
 <link rel="stylesheet" href="/navigation-menu.css?v=20261231-nav1">
-<link rel="stylesheet" href="/pass-dialog.css?v=20261231-center1">
+<link rel="stylesheet" href="/pass-dialog.css?v=20261231-october-pending">
 </head>
 <body class="about-page" style="background: #050505; color: white;" data-ml-brand="2027">
 <!-- Navigation -->
@@ -500,7 +500,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <article class="v14-card"><div class="v14-body"><span class="v14-pill">Save 9.3%</span><h3>Master Pro</h3><p>3 Labs · 24 hours of training</p><s>Regular CHF 750</s><div class="v14-price ml-brand-price">CHF 680</div><p class="v14-saving">Save CHF 70</p><p>Pay in full or in 2 installments<br><small class="v14-fees">CHF 700.20 total incl. fees · 2 × CHF 350.10</small></p><div class="v14-passactions"><button class="v14-btn abo-select-button" type="button" data-pass="pro" data-checkout="https://buy.stripe.com/3cIcN74xUa4s1F09z4dEs1j">Choose &amp; pay in full</button><button class="v14-btn abo-select-button v14-secondary" type="button" data-pass="pro-2" data-checkout="https://buy.stripe.com/9B65kF2pMfoM4Rc12ydEs1p">Choose &amp; pay in 2 parts</button></div></div></article>
 <article class="v14-card v14-featured"><div class="v14-body"><span class="v14-pill">Save 12%</span><h3>Master Elite</h3><p>4 Labs · 32 hours of training</p><s>Regular CHF 1,000</s><div class="v14-price ml-brand-price">CHF 880</div><p class="v14-saving">Save CHF 120</p><p>Pay in full or in 2 installments<br><small class="v14-fees">CHF 905.82 total incl. fees · 2 × CHF 452.91</small></p><div class="v14-passactions"><button class="v14-btn abo-select-button" type="button" data-pass="elite" data-checkout="https://buy.stripe.com/6oU3cx5BY6Sg0AWeTodEs1k">Choose &amp; pay in full</button><button class="v14-btn abo-select-button v14-secondary" type="button" data-pass="elite-2" data-checkout="https://buy.stripe.com/3cI8wRc0m3G4fvQfXsdEs1o">Choose &amp; pay in 2 parts</button></div></div></article>
 <article class="v14-card"><div class="v14-body"><span class="v14-pill">Save 16%</span><h3>Master Complete</h3><p>5 Labs · 40 hours of training</p><s>Regular CHF 1,250</s><div class="v14-price ml-brand-price">CHF 1,050</div><p class="v14-saving">Save CHF 200</p><p>The fifth Lab is planned for October. Date and booking details to be confirmed.<br><small class="v14-fees">Planned price · subject to confirmation</small></p><button class="v14-btn" type="button" disabled>Coming soon</button></div></article>
-</div><div class="v14-factbox"><h3>Your pass. Your training.</h3><ul class="v14-learning"><li>Choose from five planned eligible Labs; the September Dominican &amp; Sensual event counts as one Lab. The proposed October Dancers Lab date is not yet confirmed.</li><li>Pay in full or 2 installments</li><li>Pass prices and savings above are before checkout fees. Current final payments are shown on each available pass.</li><li>Teacher Education &amp; Show Team Lab excluded</li></ul></div></div></section>
+</div><div class="v14-factbox"><h3>Your pass. Your training.</h3><ul class="v14-learning"><li>Choose from four confirmed eligible Labs. The September Dominican &amp; Sensual event counts as one Lab. A fifth Dancers Lab is planned for October and will become selectable once confirmed.</li><li>Pay in full or 2 installments</li><li>Pass prices and savings above are before checkout fees. Current final payments are shown on each available pass.</li><li>Teacher Education &amp; Show Team Lab excluded</li></ul></div></div></section>
 <!-- NEW PHILOSOPHY -->
 <section class="about-philosophy" style="padding: 100px 0; border-top: 1px solid rgba(255,255,255,0.05);">
 <div class="container">
@@ -534,7 +534,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <div class="container text-center">
 <div class="about-programmes-heading">
 <h2 id="about-programmes-title" class="glow-white-premium">OUR LABS 2027</h2>
-<p>Choose from five planned Dance Labs with our Multi-Lab Passes.<span class="about-separate-booking">Teacher Education and Show Team Lab are booked separately.</span></p>
+<p>Four confirmed Dance Labs are currently bookable with our Multi-Lab Passes. The planned October Lab will be available after confirmation.<span class="about-separate-booking">Teacher Education and Show Team Lab are booked separately.</span></p>
 </div>
 <a class="btn btn-outline ticket-shape" href="/#schedule-2027">VIEW FULL 2027 CALENDAR</a>
 </div>
@@ -597,7 +597,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <dialog id="lab-dialog" aria-labelledby="lab-dialog-title" aria-describedby="lab-dialog-help">
 <div class="lab-dialog-header"><div><span class="abo-kind" id="lab-dialog-pass">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2><p id="lab-dialog-payment"></p></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
 <p id="lab-dialog-help" class="lab-dialog-help"></p>
-<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>Five planned 2027 Labs</legend><div id="lab-options"></div></fieldset><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
+<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>2027 Labs · four confirmed and one planned</legend><div id="lab-options"></div></fieldset><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
 </dialog>
 <script>
 (() => {
@@ -606,7 +606,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
     {id:'mm-vol3-may',name:'M&M Technique Lab Vol. 3',date:'14–16 May 2027 (Lab weekend)'},
     {id:'styling-june',name:'Men & Ladies Styling Lab',date:'26–27 June 2027'},
     {id:'mm-vol2-september',name:'Dominican & Sensual Lab',date:'17–19 September 2027'},
-    {id:'dancers-oct',name:'Bachata Dancers Lab · Aitor & Sara, Ale & Xidan (planned)',date:'Proposed: 30–31 October 2027 · date and line-up to be confirmed'},
+    {id:'dancers-oct',name:'Bachata Dancers Lab · Aitor & Sara, Ale & Xidan (planned)',date:'Proposed: 30–31 October 2027 · date and line-up to be confirmed',bookable:false},
   ];
   const dialog=document.getElementById('lab-dialog'), options=document.getElementById('lab-options'), status=document.getElementById('lab-selection-status'), help=document.getElementById('lab-dialog-help'), form=document.getElementById('lab-selection-form'), go=document.getElementById('continue-to-checkout');
   let active=null, selected=[];
@@ -614,22 +614,22 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
   const passName = id => id.startsWith('pro') ? 'Master Pro' : 'Master Elite';
   const paymentLabels = {pro:'Pay in full · CHF 700.20 incl. fees','pro-2':'Pay in 2 installments · CHF 350.10 each',elite:'Pay in full · CHF 905.82 incl. fees','elite-2':'Pay in 2 installments · CHF 452.91 each'};
   function render() {
-    options.innerHTML=labs.map(l=>'<label class="pass-lab-option"><input type="checkbox" value="'+l.id+'"><span><strong>'+l.name+'</strong><small>'+l.date+'</small></span></label>').join('');
+    options.innerHTML=labs.map(l=>'<label class="pass-lab-option'+(l.bookable===false?' is-pending':'')+'"><input type="checkbox" value="'+l.id+'"'+(l.bookable===false?' disabled data-pending="true"':'')+'><span><strong>'+l.name+'</strong><small>'+l.date+'</small>'+(l.bookable===false?'<small class="pass-pending-label">COMING SOON · NOT YET BOOKABLE</small>':'')+'</span></label>').join('');
     options.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
-      selected=[...options.querySelectorAll('input:checked')].map(x=>x.value);
+      selected=[...options.querySelectorAll('input:checked:not([data-pending])')].map(x=>x.value);
       const limit=limitFor(active.id);
-      options.querySelectorAll('input:not(:checked)').forEach(x=>x.disabled=selected.length>=limit);
+      options.querySelectorAll('input:not(:checked)').forEach(x=>x.disabled=x.dataset.pending==='true'||selected.length>=limit);
       status.textContent=selected.length+' of '+limit+' labs selected';
       go.disabled=selected.length!==limit;
     }));
   }
   document.querySelectorAll('.abo-select-button').forEach(button=>button.addEventListener('click',()=>{
     active={id:button.dataset.pass,checkout:button.dataset.checkout}; selected=[];
-    render(); document.getElementById('lab-dialog-pass').textContent=passName(active.id); document.getElementById('lab-dialog-payment').textContent=paymentLabels[active.id] || ''; help.textContent='Choose exactly '+limitFor(active.id)+' of the five planned 2027 Labs. The October Lab is not yet confirmed.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; go.disabled=true; dialog.showModal();
+    render(); document.getElementById('lab-dialog-pass').textContent=passName(active.id); document.getElementById('lab-dialog-payment').textContent=paymentLabels[active.id] || ''; help.textContent='Choose exactly '+limitFor(active.id)+' of the four confirmed 2027 Labs. The planned October Lab will be selectable after confirmation.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; go.disabled=true; dialog.showModal();
   }));
   document.getElementById('close-lab-dialog').addEventListener('click',()=>dialog.close());
   form.addEventListener('submit',event=>{
-    event.preventDefault(); if(!active || selected.length!==limitFor(active.id)) return;
+    event.preventDefault(); if(!active || selected.length!==limitFor(active.id) || selected.some(id=>!labs.some(l=>l.id===id&&l.bookable!==false))) return;
     const url=new URL(active.checkout); url.searchParams.set('client_reference_id','abo_'+active.id+'_'+selected.join('-')); url.searchParams.set('labs',selected.join(','));
     window.location.assign(url.href);
   });

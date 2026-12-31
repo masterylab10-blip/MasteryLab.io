@@ -55,3 +55,9 @@ body:has(#lab-dialog[open]) {overflow:hidden}
   #lab-dialog .lab-dialog-help{margin:6px 0 8px}
   #lab-dialog .lab-dialog-footer{margin-top:10px;padding-top:8px}
 }
+
+/* A proposed Lab remains legible but unavailable for purchase. */
+#lab-dialog .pass-lab-option.is-pending {opacity:.8!important;border-style:dashed!important;cursor:not-allowed}
+#lab-dialog .pass-lab-option.is-pending strong {color:#d7d7dc}
+#lab-dialog .pass-lab-option.is-pending small {color:#b6b6bf}
+#lab-dialog .pass-lab-option .pass-pending-label {font-size:.72rem;font-weight:700;letter-spacing:.055em;color:#ff7385!important;margin-top:5px}
