@@ -29,7 +29,8 @@ window.SiteForms = (() => {
       emailBody.set('_subject', 'MasteryLab submission — '+window.location.pathname+' — '+(emailBody.get('submission_id') || ''));
       emailBody.set('_captcha', 'false');
       emailBody.set('Archive status', 'Original Sheet receiver unavailable; submission delivered by email.');
-      const response = await fetch('https://formsubmit.co/ajax/masterylab1.0@gmail.com', {method:'POST',body:emailBody,signal:controller.signal});
+      const fallbackRecipient = options.form?.id === 'bsRegForm' ? 'labmastery@outlook.com' : 'masterylab1.0@gmail.com';
+      const response = await fetch('https://formsubmit.co/ajax/' + fallbackRecipient, {method:'POST',body:emailBody,signal:controller.signal});
       if (!response.ok) throw failure;
       const receipt = await response.json();
       if (!(receipt.success === true || receipt.success === 'true')) throw failure;
