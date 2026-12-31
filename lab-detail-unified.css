@@ -305,3 +305,8 @@ body[data-ml-detail] :is(#technique-lab,#show-team-lab,#technique-lab-vol-2):hov
  body[data-ml-detail="dominican-teacher"] .detailhero>div:first-child{grid-column:1;grid-row:2}
  body[data-ml-detail] .ml-standard-overview{margin-bottom:18px}
 }
+
+body[data-ml-detail] .september-artist-portrait{height:290px!important;background-image:none!important;display:flex;align-items:center;justify-content:center;overflow:hidden}
+body[data-ml-detail] .september-artist-portrait img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
+body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{width:min(1000px,calc(100% - 40px))!important}
+@media(max-width:767px){body[data-ml-detail] .september-artist-portrait{height:230px!important}body[data-ml-detail] :is(#micka-gloria,#ramon-angela) .lab-content{width:calc(100% - 28px)!important}}
