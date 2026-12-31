@@ -449,3 +449,13 @@ body[data-ml-detail] .ml-lab-title>.ml-lab-with .ml-with-name{display:inline-blo
 /* Artist attribution follows the existing programme colour system. */
 body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){color:var(--ml-brand-red,#ff4054)!important;-webkit-text-fill-color:var(--ml-brand-red,#ff4054)!important;}
 body[data-ml-detail][data-ml-branch="teacher"] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){color:var(--ml-brand-violet,#c4adf5)!important;-webkit-text-fill-color:var(--ml-brand-violet,#c4adf5)!important;}
+
+/* Three-level heading: Lab title / restrained with / prominent artist names. */
+body[data-ml-detail] .ml-lab-title>.ml-lab-with{margin-top:9px;max-width:1050px;line-height:1.2!important;}
+body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:first-child{display:block;margin:0 auto 5px;font:500 .94rem/1.2 Outfit,Arial,sans-serif!important;color:#fff!important;-webkit-text-fill-color:#fff!important;}
+body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){font:600 clamp(1.35rem,2.3vw,1.85rem)/1.24 Outfit,Arial,sans-serif!important;letter-spacing:.005em;}
+@media(max-width:767px){
+ body[data-ml-detail] .ml-lab-title>.ml-lab-with{margin-top:7px;}
+ body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:first-child{font-size:.82rem!important;margin-bottom:4px;}
+ body[data-ml-detail] .ml-lab-title>.ml-lab-with>.ml-with-name:not(:first-child){font-size:clamp(1.06rem,4.6vw,1.32rem)!important;line-height:1.3!important;}
+}
