@@ -593,30 +593,30 @@
 <p>Have questions about our Labs, Teacher Education or Multi-Lab Passes? We're happy to help.</p>
 <div class="contact-direct-links">
 <a class="btn btn-outline ticket-shape" href="https://wa.me/41778050286?text=Hello%20MasteryLab%21%20I%20have%20a%20question." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
+<a class="btn btn-outline ticket-shape" href="mailto:masterylab1.0@gmail.com">SEND AN EMAIL ↗</a>
 </div>
 </div>
 <div class="contact-form-container">
-<form action="https://formsubmit.co/labmastery@outlook.com" id="contactForm" method="POST">
-<input name="_subject" type="hidden" value="New Submission from MasteryLab Website"/>
-<input name="_captcha" type="hidden" value="false"/>
-<input name="_next" type="hidden" value="https://masterylab.ch/contact-thank-you"/>
+<form action="https://script.google.com/macros/s/AKfycbxUaFnmfkgTgiF_23Q-HYoimKIK-kU8Qt9bAUU6GzV7FY4rAd529HnRVYodeE9vG0vFwQ/exec" id="contactForm" method="POST">
+<div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label for="contact-website">Leave blank</label><input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off"/></div>
+<input name="submission_id" type="hidden" id="contact-reference" value=""/>
 <p class="contact-form-note">Send us a message. Fields marked * are required.</p>
 <div class="grid-2 contact-fields">
 <div class="form-group">
 <label class="form-label" for="contact-first">First name *</label>
-<input class="form-input" id="contact-first" name="first_name" placeholder="First name" required type="text" autocomplete="given-name"/>
+<input class="form-input" id="contact-first" maxlength="100" name="first_name" placeholder="First name" required type="text" autocomplete="given-name"/>
 </div>
 <div class="form-group">
 <label class="form-label" for="contact-last">Last name *</label>
-<input class="form-input" id="contact-last" name="last_name" placeholder="Last name" required type="text" autocomplete="family-name"/>
+<input class="form-input" id="contact-last" maxlength="100" name="last_name" placeholder="Last name" required type="text" autocomplete="family-name"/>
 </div>
 <div class="form-group">
 <label class="form-label" for="contact-email">Email address *</label>
-<input class="form-input" id="contact-email" name="email" placeholder="you@example.com" required type="email" autocomplete="email"/>
+<input class="form-input" id="contact-email" maxlength="254" name="email" placeholder="you@example.com" required type="email" autocomplete="email"/>
 </div>
 <div class="form-group">
 <label class="form-label" for="contact-phone">Phone <span>(optional)</span></label>
-<input class="form-input" id="contact-phone" name="phone" placeholder="+41 79 000 00 00" type="tel" autocomplete="tel"/>
+<input class="form-input" id="contact-phone" maxlength="80" name="phone" placeholder="+41 79 000 00 00" type="tel" autocomplete="tel"/>
 </div>
 </div>
 <div class="form-group">
@@ -633,7 +633,7 @@
 </div>
 <div class="form-group">
 <label class="form-label" for="contact-message">Your message *</label>
-<textarea class="form-input" id="contact-message" name="message" placeholder="Tell us how we can help..." required rows="4"></textarea>
+<textarea class="form-input" id="contact-message" maxlength="5000" name="message" placeholder="Tell us how we can help..." required rows="4"></textarea>
 </div>
 <p class="contact-data-note">We'll use your details to respond to your enquiry. <a href="/privacy-policy/">Privacy Policy</a>.</p>
 <div class="text-center">
@@ -833,43 +833,54 @@
             observer.observe(section);
         });
 
-        // Dual Submission: Google Sheets + FormSubmit.co
+        // Dedicated contact receiver. Only a verified archive receipt completes the form.
         const contactForm = document.getElementById('contactForm');
-        const googleScriptURL = 'https://script.google.com/macros/s/AKfycbxWGH0S2tI1Pa03TKZs0tCN9-bJA8ZFefqKB5NXEnrWn1YW2e48tcaKNphN3DuC_Z7D/exec';
-
         if (contactForm) {
-            contactForm.addEventListener('submit', async function (e) {
-                e.preventDefault();
-                const btn = document.getElementById('contactSubmitBtn');
-                const originalText = btn.innerText;
-                btn.innerText = 'Sending...';
-                btn.disabled = true;
-
-                const formData = new FormData(contactForm);
-                const data = new URLSearchParams();
-                for (const pair of formData) {
-                    data.append(pair[0], pair[1]);
+            let previousPayload = '';
+            let reference = '';
+            let busy = false;
+            contactForm.addEventListener('submit', async function (event) {
+                event.preventDefault();
+                if (busy) return;
+                if (!contactForm.reportValidity()) return;
+                const button = document.getElementById('contactSubmitBtn');
+                const originalText = button.textContent;
+                const data = new URLSearchParams(new FormData(contactForm));
+                data.delete('submission_id');
+                const signature = data.toString();
+                if (!reference || signature !== previousPayload) {
+                    reference = crypto.randomUUID();
+                    previousPayload = signature;
                 }
-                data.append('timestamp', new Date().toISOString());
-
+                data.set('submission_id', reference);
+                document.getElementById('contact-reference').value = reference;
+                const oldError = contactForm.querySelector('.submission-error');
+                if (oldError) oldError.remove();
+                busy = true;
+                button.disabled = true;
+                button.textContent = 'Sending…';
+                const controller = new AbortController();
+                const timeout = setTimeout(() => controller.abort(), 25000);
                 try {
-                    const receipt = await SiteForms.submit(googleScriptURL, {
-                        method: 'POST',
-                        body: data,
-                        mode: 'cors',
-                        keepalive: true
+                    const response = await fetch(contactForm.action, {
+                        method:'POST',body:data,mode:'cors',credentials:'omit',signal:controller.signal
                     });
-                    if (receipt.delivery === 'email') {
-                        window.location.assign(contactForm.querySelector('[name="_next"]').value);
-                        return;
-                    }
-                } catch (err) {
-                    SiteForms.error(contactForm, btn);
-                    btn.innerText = originalText;
-                    return;
+                    if (!response.ok) throw new Error('Contact receiver unavailable');
+                    const result = await response.json();
+                    if (result.result !== 'success' || result.reference !== reference) throw new Error('No confirmed receipt');
+                    window.location.assign('/contact-thank-you/');
+                } catch (error) {
+                    const note = document.createElement('p');
+                    note.className = 'submission-error contact-data-note';
+                    note.setAttribute('role','alert');
+                    note.textContent = 'We could not confirm receipt. Your entries are still here. Please contact us by email or WhatsApp before retrying.';
+                    contactForm.querySelector('.text-center').before(note);
+                    button.disabled = false;
+                    button.textContent = originalText;
+                    busy = false;
+                } finally {
+                    clearTimeout(timeout);
                 }
-
-                contactForm.submit();
             });
         }
     </script>
