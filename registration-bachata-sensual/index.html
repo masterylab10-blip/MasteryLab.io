@@ -272,7 +272,7 @@
                         const regForm = document.getElementById('bsRegForm');
 
                         // Master Registration Handler
-                        const googleScriptURL = 'https://script.google.com/macros/s/AKfycbxU27erApehiGH1835Er5GUun9rX0m4uzjIYLUMRGZQTheEUqbTPfVQL1dcJ9r2qWM1/exec';
+                        const googleScriptURL = 'https://script.google.com/macros/s/AKfycbzOHsD8mtyAClCwDHPQTy8fw_1SSHPffTqcU99GALtB-WoiN7TlbeUpU5C6HaqbBBr4ww/exec';
 
                         if (regForm) {
                             const registrationParams = new URLSearchParams(window.location.search);
@@ -328,7 +328,19 @@
                                 data.append('type', track === 'teachers' ? 'TEACHER' : 'BSL');
 
                                 e.preventDefault();
-                            SiteForms.dual(regForm, googleScriptURL, data, btn);
+                            if (btn.disabled) return;
+                            btn.dataset.idleLabel = 'SUBMIT APPLICATION';
+                            btn.disabled=true; btn.textContent='SAVING APPLICATION…';
+                            if (!regForm.dataset.submissionReference) regForm.dataset.submissionReference=crypto.randomUUID();
+                            data.set('submission_id',regForm.dataset.submissionReference);
+                            data.set('service','teacher_sensual'); data.set('terms','accepted');
+                            const dates={february:'2027-02-27',june:'2027-06-12',gold:'2027-10-09','both-labs':'2027-02-27,2027-06-12'};
+                            data.set('education_date',dates[teacherPass]||'');
+                            data.set('address',[formData.get('address'),formData.get('city')].filter(Boolean).join(', '));
+                            SiteForms.submit(googleScriptURL,{body:data,requireArchive:true}).then(receipt=>{
+                              if(!receipt.archive||receipt.submissionId!==data.get('submission_id'))throw Error('Archive not confirmed');
+                              window.location.assign(new URL('/application-received/',window.location.origin).href);
+                            }).catch(()=>SiteForms.error(regForm,btn));
 
 
                                 e.preventDefault();

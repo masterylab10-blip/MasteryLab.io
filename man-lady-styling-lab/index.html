@@ -297,6 +297,9 @@
             btn.disabled = true;
 
             const formData = new FormData(form);
+            formData.set('service','styling');
+            if (!form.dataset.submissionReference) form.dataset.submissionReference=crypto.randomUUID();
+            formData.set('submission_id',form.dataset.submissionReference);
             if (document.getElementById('ticketTypeInput').value === 'Regular Couple') {
                 formData.set('partner_name', [formData.get('partner_first_name'), formData.get('partner_last_name')].join(' ').trim());
                 // Also include a compact partner summary for legacy receivers that store a notes field.
@@ -305,7 +308,7 @@
                 formData.set('notes', 'Partner details:\n' + partnerSummary);
             }
 
-            const googleScriptURL = 'https://script.google.com/macros/s/AKfycbzb8BlBMh5BwOl_Z7QuOdTVWJpjReASpqP4SYn18P4l839fNlZTWo2thNy4gzr2f7aNSA/exec';
+            const googleScriptURL = 'https://script.google.com/macros/s/AKfycbzOHsD8mtyAClCwDHPQTy8fw_1SSHPffTqcU99GALtB-WoiN7TlbeUpU5C6HaqbBBr4ww/exec';
 
             const ticketType = document.getElementById('ticketTypeInput').value;
             const checkout = {
@@ -317,8 +320,8 @@
                 msg.textContent = 'Please email labmastery@outlook.com for this ticket’s booking details.';
                 return;
             }
-            SiteForms.submit(googleScriptURL, {body: formData})
-                .then(() => { const next = new URL(checkout); next.searchParams.set('client_reference_id', formData.get('submission_id')); next.searchParams.set('prefilled_email', formData.get('email')); window.location.assign(next.href); })
+            SiteForms.submit(googleScriptURL, {body: formData, requireArchive:true})
+                .then(receipt => { if (!receipt.archive || receipt.submissionId!==formData.get('submission_id')) throw Error('Archive not confirmed'); const next = new URL(checkout); next.searchParams.set('client_reference_id', formData.get('submission_id')); next.searchParams.set('prefilled_email', formData.get('email')); window.location.assign(next.href); })
                 .catch(() => SiteForms.error(form, btn));
 
         }

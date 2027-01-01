@@ -1,6 +1,6 @@
 'use strict';
 window.MMRegistration = (() => {
-  const receiver = 'https://script.google.com/macros/s/AKfycbxqC3P4HnDN4mciabiBoxaUfYOEtRyQZT2RDB1H-4vvrpsNda1QCymGk9FJ2KcT_jY2/exec';
+  const receiver = 'https://script.google.com/macros/s/AKfycbzOHsD8mtyAClCwDHPQTy8fw_1SSHPffTqcU99GALtB-WoiN7TlbeUpU5C6HaqbBBr4ww/exec';
   const tickets = {
     couple:'https://buy.stripe.com/bJebJ34xU1xWdnIbHcdEs1c',
     follower:'https://buy.stripe.com/28E28t5BY1xW3N87qWdEs1d',
@@ -55,11 +55,12 @@ window.MMRegistration = (() => {
       reference ||= crypto.randomUUID();
       const data = new URLSearchParams(new FormData(form));
       if (select.value === 'couple') data.set('partner_name', `${data.get('partner_first_name')} ${data.get('partner_last_name')}`);
-      data.set('submission_id', reference); data.set('event', 'M&M Technique Lab Vol. 3 — 14–16 May 2027 (Lab weekend)');
+      data.set('service','mm'); data.set('submission_id', reference); data.set('event', 'M&M Technique Lab Vol. 3 — 14–16 May 2027 (Lab weekend)');
       button.dataset.idleLabel = 'CONTINUE TO STRIPE →'; button.disabled = true; button.textContent='SAVING REGISTRATION…';
       try {
         if (receiver.startsWith('__')) throw new Error('Receiver setup pending');
-        await SiteForms.submit(receiver, {body:data,requireArchive:true});
+        const receipt=await SiteForms.submit(receiver, {body:data,requireArchive:true});
+        if (!receipt.archive || receipt.submissionId!==reference) throw new Error('Archive not confirmed');
         const checkout = new URL(tickets[select.value]);
         checkout.searchParams.set('client_reference_id', reference);
         checkout.searchParams.set('prefilled_email', data.get('email'));

@@ -120,7 +120,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <link rel="stylesheet" href="/pass-dialog.css?v=20261231-october-pending">
 <link rel="stylesheet" href="/booking-consent.css?v=20261231-1">
 <link rel="stylesheet" href="/page-consistency.css?v=20261231-1">
-</head>
+<script src="/site-forms.js?v=registrations20270101"></script></head>
 <body class="pass-page" data-ml-brand="2027">
 <nav class="navbar">
 <div class="container">
@@ -188,7 +188,7 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
 <dialog id="lab-dialog" aria-labelledby="lab-dialog-title" aria-describedby="lab-dialog-help">
 <div class="lab-dialog-header"><div><span class="abo-kind" id="lab-dialog-pass">YOUR PASS</span><h2 id="lab-dialog-title">Choose your labs</h2><p id="lab-dialog-payment"></p></div><button id="close-lab-dialog" type="button" aria-label="Close">×</button></div>
 <p id="lab-dialog-help" class="lab-dialog-help"></p>
-<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>2027 Labs · four confirmed and one planned</legend><div id="lab-options"></div></fieldset><label class="booking-consent"><input type="checkbox" name="terms" id="passTerms" value="accepted" required><span>I agree to the <a href="/terms-of-service/" target="_blank" rel="noopener">Terms &amp; Conditions</a> and have read the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
+<form id="lab-selection-form" method="dialog"><fieldset class="pass-labs"><legend>2027 Labs · four confirmed and one planned</legend><div id="lab-options"></div></fieldset><fieldset class="pass-contact" style="margin:14px 0;padding:12px;border:1px solid #555;border-radius:8px"><legend style="font-weight:bold">Your details</legend><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px"><label>First name<input name="first_name" required maxlength="300" autocomplete="given-name"></label><label>Family name<input name="last_name" required maxlength="300" autocomplete="family-name"></label><label>Email<input name="email" required maxlength="254" type="email" autocomplete="email"></label><label>Phone / WhatsApp<input name="phone" required maxlength="300" type="tel" autocomplete="tel"></label></div><style>#lab-dialog .pass-contact label{display:block;color:#eee;font-size:.9rem}#lab-dialog .pass-contact input{box-sizing:border-box;display:block;width:100%;border:1px solid #555;border-radius:6px;background:#17171c;color:white;padding:10px;margin-top:5px;font:inherit}</style></fieldset><label class="booking-consent"><input type="checkbox" name="terms" id="passTerms" value="accepted" required><span>I agree to the <a href="/terms-of-service/" target="_blank" rel="noopener">Terms &amp; Conditions</a> and have read the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label><div class="lab-dialog-footer"><strong id="lab-selection-status" role="status" aria-live="polite" aria-atomic="true">0 selected</strong><button id="continue-to-checkout" class="pass-action" type="submit" disabled>Continue to Stripe</button></div></form>
 </dialog>
 <script>
 (() => {
@@ -255,11 +255,19 @@ body.pass-page{background:#0b0b0d;color:#f7f5f2}
     render(); document.getElementById('lab-dialog-pass').textContent=passName(active.id); help.textContent='Choose exactly '+limitFor(active.id)+' of the four confirmed 2027 Labs. The planned October Lab will be selectable after confirmation.'; status.textContent='0 of '+limitFor(active.id)+' labs selected'; updateContinue(); dialog.showModal();
   }));
   document.getElementById('close-lab-dialog').addEventListener('click',()=>dialog.close());
-  form.addEventListener('submit',event=>{
-    event.preventDefault(); if(!active || !terms.checked || selected.length!==limitFor(active.id) || selected.some(id=>!labs.some(l=>l.id===id&&l.bookable!==false))) return;
+  let passSaving=false,passReference='',passSignature='';
+  form.addEventListener('submit',async event=>{
+    event.preventDefault(); if(passSaving || !active || !terms.checked || selected.length!==limitFor(active.id) || selected.some(id=>!labs.some(l=>l.id===id&&l.bookable!==false)) || !form.reportValidity()) return;
     const plan=planFor(); if(!plan || !plan.checkout) return;
-    const url=new URL(plan.checkout); url.searchParams.set('client_reference_id','abo_'+plan.id+'_'+selected.join('-')); url.searchParams.set('labs',selected.join(','));
-    window.location.assign(url.href);
+    const data=new URLSearchParams(new FormData(form)); const chosen=selected.join(',');
+    const signature=plan.id+'|'+chosen+'|'+data.get('email');
+    if(!passReference||passSignature!==signature){passSignature=signature;passReference='abo_'+plan.id+'_'+selected.join('-')+'_'+crypto.randomUUID().replace(/-/g,'');}
+    data.set('service','pass'); data.set('ticket',plan.id); data.set('selected_labs',chosen); data.set('terms','accepted');data.set('submission_id',passReference);
+    passSaving=true;go.dataset.idleLabel='CONTINUE TO CHECKOUT';go.disabled=true;go.textContent='SAVING REGISTRATION…';
+    try{const reply=await SiteForms.submit('https://script.google.com/macros/s/AKfycbzOHsD8mtyAClCwDHPQTy8fw_1SSHPffTqcU99GALtB-WoiN7TlbeUpU5C6HaqbBBr4ww/exec',{body:data,requireArchive:true});
+      if(!reply.archive||reply.submissionId!==passReference)throw Error('Archive not confirmed');
+      const url=new URL(plan.checkout);url.searchParams.set('client_reference_id',passReference);url.searchParams.set('prefilled_email',data.get('email'));url.searchParams.set('labs',chosen);window.location.assign(url.href);
+    }catch(error){passSaving=false;SiteForms.error(form,go);}
   });
 })();
 </script>

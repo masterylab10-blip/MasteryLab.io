@@ -1,6 +1,6 @@
 'use strict';
 window.DancersRegistration = (() => {
-  const receiver = 'https://script.google.com/macros/s/AKfycbxqC3P4HnDN4mciabiBoxaUfYOEtRyQZT2RDB1H-4vvrpsNda1QCymGk9FJ2KcT_jY2/exec';
+  const receiver = 'https://script.google.com/macros/s/AKfycbzOHsD8mtyAClCwDHPQTy8fw_1SSHPffTqcU99GALtB-WoiN7TlbeUpU5C6HaqbBBr4ww/exec';
   const tickets = {
     couple:'https://buy.stripe.com/5kQ28tfcy5OcgzUdPkdEs1i',
     solo:'https://buy.stripe.com/aFa6oJggC3G43N8eTodEs1h'
@@ -47,7 +47,8 @@ window.DancersRegistration = (() => {
       button.dataset.idleLabel = 'CONTINUE TO STRIPE →'; button.disabled = true; button.textContent='SAVING REGISTRATION…';
       try {
         if (receiver.startsWith('__')) throw new Error('Receiver setup pending');
-        await SiteForms.submit(receiver, {body:data,requireArchive:true});
+        const receipt=await SiteForms.submit(receiver, {body:data,requireArchive:true});
+        if (!receipt.archive || receipt.submissionId!==reference) throw new Error('Archive not confirmed');
         const checkout = new URL(tickets[select.value]);
         checkout.searchParams.set('client_reference_id', reference);
         checkout.searchParams.set('prefilled_email', data.get('email'));
