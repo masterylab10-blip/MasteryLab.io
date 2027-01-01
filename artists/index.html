@@ -85,8 +85,6 @@
                 margin-bottom: 2rem;
             }
         }
-    
-        .artist-program-links{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
         .flyer-artist-photo{width:100%;max-width:340px;aspect-ratio:.86;background-image:url('/media/dominican-sensual-lab-2027.webp');background-repeat:no-repeat;background-size:500% auto;background-position:var(--portrait-x) 29%;background-color:#0a0a0f;border-radius:16px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
     </style>
 <script src="/site-forms.js?v=20261013"></script>
@@ -165,11 +163,7 @@
 <style id="artist-specialties">
 .artists-page .artist-specialty{font:700 .92rem/1.45 Outfit,sans-serif;color:var(--artist-accent,#ff4054);text-transform:uppercase;letter-spacing:.07em;margin:.3rem 0 1.25rem!important}
 </style>
-<style id="artist-programme-link-layout">
-.artists-page .artist-program-links{display:flex;flex-wrap:wrap;gap:.6rem;align-items:stretch;margin-top:1.25rem}
-.artists-page .artist-program-links .btn{min-height:44px;padding:.7rem .95rem;font:700 .78rem/1.35 Outfit,sans-serif;letter-spacing:.035em;white-space:normal;text-align:center;display:inline-flex;align-items:center;justify-content:center;max-width:100%;border-radius:5px}
-@media(max-width:480px){.artists-page .artist-program-links{gap:.5rem}.artists-page .artist-program-links .btn{flex:1 1 100%}}
-</style>
+
 <style id="artists-alternate-chronological">
 @media(min-width:901px){.artists-page .artists-profiles .artist-section-wrapper:nth-child(even) .grid-2>.image-collage{order:2}.artists-page .artists-profiles .artist-section-wrapper:nth-child(even) .grid-2>div:not(.image-collage){order:1}}
 </style>
@@ -187,7 +181,8 @@
 .ml-profile-links .ml-artist-social:hover,.ml-profile-links .ml-artist-social:focus-visible{color:var(--ml-brand-red,#ff4054)}
 .teacher-artist .ml-profile-links .ml-artist-social:hover,.teacher-artist .ml-profile-links .ml-artist-social:focus-visible{color:#c4adf5}
 @media(max-width:767px){.ml-profile-links{gap:.5rem .85rem}.ml-profile-links .ml-artist-social{font-size:.94rem}}
-[id^="artist-"]{scroll-margin-top:calc(var(--nav-height,85px) + 16px)}
+html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px)!important}
+.artists-page .image-collage[id^="artist-"]{scroll-margin-top:0!important}
 </style>
 </head>
 
@@ -242,21 +237,21 @@
             <!-- Ale & Xidan -->
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
-                    <div class="image-collage">
+                    <div class="image-collage" id="artist-ale-xidan">
                         <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/ale-xidan.webp" alt="Ale &amp; Xidan" />
                     </div>
                     <div>
                         
-                        <h2 id="artist-ale-xidan" class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
+                        <h2 class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
                             ALE & XIDAN</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/aleyxidan/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="/artists/#artist-xidan">Xidan – artist profile ↗</a></div>
                         
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 1.5rem;">
-                            Ale & Xidan bring a fresh energy and creative partnerwork styling to the Bachata Dancers Lab.
+                            Ale & Xidan are Bachata artists known for their fresh energy and creative partnerwork styling.
                         </p>
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #aaa; margin-bottom: 2rem; border-left: 2px solid #D6001C; padding-left: 1.2rem;">
                             Known for their dynamic classes and outstanding social dance skills, they teach styling, connection, and high-energy partnerwork.
                         </p>
-                        <div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dancers-lab/#lab-start">Dancers Lab · Feb</a> <a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a> <a class="btn btn-outline" href="/bachata-dancers-lab-october-2027/#lab-start">Dancers Lab · Oct (Proposed)</a></div>
+                        
                     </div>
                 </div>
             </div>
@@ -265,12 +260,12 @@
 <!-- Aitor & Sara -->
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
-                    <div class="image-collage">
+                    <div class="image-collage" id="artist-aitor-sara">
                         <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/aitor-sara.webp" alt="Aitor &amp; Sara" />
                     </div>
                     <div>
                         
-                        <h2 id="artist-aitor-sara" class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
+                        <h2 class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
                             AITOR & SARA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/aitorysara_official/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
                         
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 1.5rem;">
@@ -279,7 +274,7 @@
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #aaa; margin-bottom: 2rem; border-left: 2px solid #D6001C; padding-left: 1.2rem;">
                             Their training focuses on clean leader-follower technique, advanced sensual body waves, styling, social dance secrets, and creative musical flow.
                         </p>
-                        <div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dancers-lab/#lab-start">Dancers Lab · Feb</a> <a class="btn btn-outline" href="/bachata-dancers-lab-october-2027/#lab-start">Dancers Lab · Oct (Proposed)</a></div>
+                        
                     </div>
                 </div>
             </div>
@@ -288,12 +283,12 @@
 <!-- Xidan -->
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
-                    <div class="image-collage">
+                    <div class="image-collage" id="artist-xidan">
                         <img decoding="async" loading="lazy" width="865" height="1300" src="/media/artists-2027/xidan.webp" alt="Xidan" />
                     </div>
                     <div>
                         
-                        <h2 id="artist-xidan" class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
+                        <h2 class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
                             XIDAN</h2>
                         
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 1.5rem;">
@@ -302,25 +297,25 @@
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #aaa; margin-bottom: 2rem; border-left: 2px solid #D6001C; padding-left: 1.2rem;">
                             With a smooth and modern style inspired by Bachata Sensual and other dance influences, Xidan guides students to move with fluid styling, control, and authentic expression.
                         </p>
-                        <div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dancers-lab/#lab-start">Dancers Lab · Feb</a> <a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a> <a class="btn btn-outline" href="/bachata-dancers-lab-october-2027/#lab-start">Dancers Lab · Oct (Proposed)</a></div>
+                        
                     </div>
                 </div>
             </div>
 
             
 <!-- Christina &amp; Rebeca -->
-            <div class="artist-section-wrapper teacher-artist"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage"><img decoding="async" loading="lazy" width="868" height="1300" src="/media/artists-2027/christina-rebeca.webp" alt="Christina &amp; Rebeca" /></div><div ><h2 id="artist-christina-rebeca" class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">CHRISTINA &amp; REBECA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/christinayrebeca/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="https://beacons.ai/christina_lagatita" target="_blank" rel="noopener noreferrer">Christina ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">International Bachata educators, Christina &amp; Rebeca bring complementary approaches to teaching methodology, role switching and body movement.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their 2027 Teacher Education programme explores pedagogy, biomechanics, movement analysis and progressive teaching across three educational weekends.</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-teachers-lab/#lab-start">Sensual Teacher Education</a></div></div></div></div>
+            <div class="artist-section-wrapper teacher-artist"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-christina-rebeca"><img decoding="async" loading="lazy" width="868" height="1300" src="/media/artists-2027/christina-rebeca.webp" alt="Christina &amp; Rebeca" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">CHRISTINA &amp; REBECA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/christinayrebeca/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="https://beacons.ai/christina_lagatita" target="_blank" rel="noopener noreferrer">Christina ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">International Bachata educators, Christina &amp; Rebeca bring complementary approaches to teaching methodology, role switching and body movement.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work combines pedagogy, biomechanics, movement analysis and progressive teaching.</p></div></div></div>
 
             
 <!-- Michael & Mayra -->
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
-                    <div class="image-collage">
+                    <div class="image-collage" id="artist-michael-mayra">
                         <img decoding="async" fetchpriority="high" width="1000" height="1250" src="/media/artists-2027/michael-mayra.webp" alt="Michael &amp; Mayra" />
                     </div>
                     <div>
                         
-                        <h2 id="artist-michael-mayra" class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
+                        <h2 class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
                             MICHAEL & MAYRA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/michaelymayra/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="https://www.instagram.com/michaelmrad_bachata/" target="_blank" rel="noopener noreferrer">Michael ↗</a><a class="ml-artist-social" href="https://www.instagram.com/mayracigliutti/" target="_blank" rel="noopener noreferrer">Mayra ↗</a></div>
                         
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 1.5rem;">
@@ -329,7 +324,7 @@
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #aaa; margin-bottom: 2rem; border-left: 2px solid #D6001C; padding-left: 1.2rem;">
                             They focus on connection mechanics, styling, and body movement, providing students with standard-defining technical precision.
                         </p>
-                        <div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/michael-mayra-2027/#lab-start">Bachata Technique Lab · May</a> <a class="btn btn-outline" href="/michael-mayra-show-team-2027/#lab-start">Bachata Show Team Lab · May</a> <a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a></div>
+                        
                     </div>
                 </div>
             </div>
@@ -339,12 +334,12 @@
 <!-- Angela Mariano -->
             <div class="artist-section-wrapper teacher-artist">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
-                    <div class="image-collage">
+                    <div class="image-collage" id="artist-angela-mariano">
                         <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-mariano.webp" alt="Angela Mariano" />
                     </div>
                     <div>
                         
-                        <h2 id="artist-angela-mariano" class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
+                        <h2 class="glow-white-premium ml-brand-artist-name" style="font-family: 'Anton'; font-size: 3rem; margin-bottom: 0.5rem; line-height: 1;">
                             ÁNGELA MARIANO</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/_angela_mariano_/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
                         
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 1.5rem;">
@@ -353,31 +348,31 @@
                         <p style="font-size: 1.1rem; line-height: 1.8; color: #aaa; margin-bottom: 2rem; border-left: 2px solid #D6001C; padding-left: 1.2rem;">
                             She is a renowned ladies style specialist whose Dominican Bachata curriculum focuses on authentic rhythm, hip movements, cultural roots, and connection.
                         </p>
-                        <p style="color:#c4adf5;font-weight:700;margin:0 0 .8rem;">19–20 June 2027 · 11–12 September 2027</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dominican-teacher-education/#lab-start">Dominican Teacher Education</a> <a class="btn btn-outline" href="/man-lady-styling-lab/#lab-start">Bachata Men &amp; Ladies Styling Lab · Jun</a> <a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a></div>
+                        
                     </div>
                 </div>
             </div>
 
             
 <!-- Gloria &amp; Micka -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage"><img decoding="async" loading="lazy" width="1000" height="1124" src="/media/artists-2027/gloria-micka.webp" alt="Gloria &amp; Micka" /></div><div><h2 id="artist-gloria-micka" class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">GLORIA &amp; MICKA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/gloriaymicka/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Gloria is known for her refined Sensual Bachata movement and styling, while Micka brings distinctive Bachata Fusion, footwork and men's styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">At the Bachata Men &amp; Ladies Styling Lab, Gloria explores sensuality and flow, while Micka develops musicality, expression and Fusion styling.</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/man-lady-styling-lab/#lab-start">Bachata Men &amp; Ladies Styling Lab · Jun</a></div></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-gloria-micka"><img decoding="async" loading="lazy" width="1000" height="1124" src="/media/artists-2027/gloria-micka.webp" alt="Gloria &amp; Micka" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">GLORIA &amp; MICKA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/gloriaymicka/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Gloria is known for her refined Sensual Bachata movement and styling, while Micka brings distinctive Bachata Fusion, footwork and men's styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Gloria's style emphasizes sensuality and flow, while Micka's approach draws on musicality, expression and Fusion styling.</p></div></div></div>
 
 <!-- Angela Mariano &amp; Ramon -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage"><img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-ramon.webp" alt="Angela Mariano &amp; Ramon (composite portrait)" /></div><div><h2 id="artist-angela-ramon" class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">ANGELA MARIANO &amp; RAMON</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/_angela_mariano_/" target="_blank" rel="noopener noreferrer">Angela Mariano ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Angela Mariano and Ramon bring Dominican Bachata technique, rhythmic expression, cultural understanding and styling to MasteryLab's 2027 programmes.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Train Dominican roots, footwork and styling in June, and explore Dominican Bachata partnerwork at the September Bachata Dominican &amp; Sensual Lab.</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/man-lady-styling-lab/#lab-start">Bachata Men &amp; Ladies Styling Lab · Jun</a> <a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a></div></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-angela-ramon"><img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-ramon.webp" alt="Angela Mariano &amp; Ramon (composite portrait)" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">ANGELA MARIANO &amp; RAMON</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/_angela_mariano_/" target="_blank" rel="noopener noreferrer">Angela Mariano ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Angela Mariano and Ramon specialize in Dominican Bachata technique, rhythmic expression, cultural understanding and styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work focuses on Dominican roots, footwork, styling and partnerwork.</p></div></div></div>
 
             
 <!-- Mika &amp; Dori -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage"><img decoding="async" loading="lazy" width="866" height="1300" src="/media/artists-2027/mika-dori.webp" alt="Mika &amp; Dori" /></div><div ><h2 id="artist-mika-dori" class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">MIKA &amp; DORI</h2><p class="artist-specialty">Live Musicians</p><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Mika &amp; Dori bring live musical instruments and musical education to MasteryLab's September Bachata Dominican &amp; Sensual Lab.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their live musical exploration connects rhythm, musical interpretation and dance, deepening the educational experience through the relationship between music and movement.</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a></div></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-mika-dori"><img decoding="async" loading="lazy" width="866" height="1300" src="/media/artists-2027/mika-dori.webp" alt="Mika &amp; Dori" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">MIKA &amp; DORI</h2><p class="artist-specialty">Live Musicians</p><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Mika &amp; Dori are live musicians who combine musical performance and education.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their live musical exploration connects rhythm, musical interpretation and dance, deepening the educational experience through the relationship between music and movement.</p></div></div></div>
 
             
 <!-- Samy El Magico -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage"><img decoding="async" loading="lazy" width="867" height="1300" src="/media/artists-2027/samy-el-magico.webp" alt="Samy El Magico" /></div><div><h2 id="artist-samy-el-magico" class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">SAMY EL MAGICO</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/samyelmagico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Samy El Magico joins the international artist line-up for the Bachata Dominican &amp; Sensual Lab in September 2027.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">His Dominican session focuses on footwork breakdown, rhythmic interpretation and the practical application of musicality through movement.</p><div class="artist-program-links" aria-label="Upcoming MasteryLab programmes"><a class="btn btn-outline" href="/bachata-dominican-sensual-lab-2027/#lab-start">Bachata Dominican &amp; Sensual Lab · Sep</a></div></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-samy-el-magico"><img decoding="async" loading="lazy" width="867" height="1300" src="/media/artists-2027/samy-el-magico.webp" alt="Samy El Magico" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">SAMY EL MAGICO</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/samyelmagico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Samy El Magico is an artist whose work connects Dominican culture, rhythm and musical expression.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">His approach focuses on footwork, rhythmic interpretation and musical expression through movement.</p></div></div></div>
 
         </div>
     </section>
 
     <!-- Footer -->
-    <aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Train more, save more with our Multi-Lab Passes.</p></div><a class="ml-button" href="/passes/">Explore passes ↗</a></aside>
+    
 <footer>
 <div class="container">
 <div class="footer-logo text-primary">MASTERYLAB</div>

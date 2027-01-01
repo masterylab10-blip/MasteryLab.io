@@ -704,3 +704,8 @@ body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{display:i
 body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social:is(:hover,:focus-visible){color:var(--ml-brand-accent,#ff4054)!important;-webkit-text-fill-color:var(--ml-brand-accent,#ff4054)!important;text-decoration:underline!important;text-underline-offset:3px}
 body[data-ml-detail] .ml-artist-copy .ml-profile-bar:is(:hover,:focus-within){border-color:var(--ml-brand-accent,#ff4054)}
 @media(max-width:767px){body[data-ml-detail] .ml-artist-copy .ml-profile-bar{gap:1px 6px;padding:4px 6px}body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{font-size:.82rem!important;padding:0 5px}}
+
+/* Artist profile links: one compact row on every screen; overflow is scrollable rather than wrapping. */
+body[data-ml-detail] .ml-artist-copy .ml-profile-bar{flex-wrap:nowrap!important;gap:8px;justify-content:safe center;max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{flex:0 0 auto;white-space:nowrap!important;padding:0 4px!important}
+@media(max-width:767px){body[data-ml-detail] .ml-artist-copy .ml-profile-bar{gap:clamp(3px,1vw,7px);padding:3px 4px!important}body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{font-size:clamp(.72rem,3.05vw,.82rem)!important;padding:0 2px!important;letter-spacing:-.015em}}
