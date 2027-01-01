@@ -721,3 +721,7 @@ body[data-ml-detail] .ml-standard-date-section .ml-standard-fact>p{margin:0!impo
 body[data-ml-detail] .ml-standard-date-section .ml-standard-fact .ml-date-apply{margin-top:4px!important;min-height:44px!important}
 body[data-ml-detail] .ml-standard-date-section .ml-date-note{margin:8px auto 0!important;line-height:1.35!important}
 @media(max-width:767px){body[data-ml-detail] .ml-standard-date-section{padding-block:16px!important}body[data-ml-detail] .ml-standard-date-section .ml-standard-facts{gap:7px!important}body[data-ml-detail] .ml-standard-date-section .ml-standard-fact{padding:8px 10px!important;gap:2px!important}body[data-ml-detail] .ml-standard-date-section .ml-standard-fact>strong{font-size:1rem!important}body[data-ml-detail] .ml-standard-date-section .ml-standard-fact>p{font-size:.88rem!important}}
+
+/* Visible red profile links; the teacher cards retain their violet frame accent. */
+body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{color:#ff4054!important;-webkit-text-fill-color:#ff4054!important;text-decoration:underline!important;text-underline-offset:3px}
+body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social:is(:hover,:focus-visible){color:#ff8492!important;-webkit-text-fill-color:#ff8492!important}
