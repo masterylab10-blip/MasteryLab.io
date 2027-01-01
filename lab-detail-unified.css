@@ -725,3 +725,8 @@ body[data-ml-detail] .ml-standard-date-section .ml-date-note{margin:8px auto 0!i
 /* Visible red profile links; the teacher cards retain their violet frame accent. */
 body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social{color:#ff4054!important;-webkit-text-fill-color:#ff4054!important;text-decoration:underline!important;text-underline-offset:3px}
 body[data-ml-detail] .ml-artist-copy .ml-profile-bar .ml-artist-social:is(:hover,:focus-visible){color:#ff8492!important;-webkit-text-fill-color:#ff8492!important}
+
+/* Keep every profile link within one visible line on narrow phones. */
+body[data-ml-detail] .ml-profile-bar .ml-profile-mobile,body[data-ml-detail] .ml-profile-bar .ml-profile-compact{display:none!important}
+@media(max-width:767px){body[data-ml-detail] .ml-artist-copy .ml-profile-bar:has(>a:nth-child(4)){gap:clamp(3px,1.1vw,8px)!important;justify-content:center!important}body[data-ml-detail] .ml-artist-copy .ml-profile-bar:has(>a:nth-child(4)) .ml-artist-social{font-size:clamp(.75rem,3.3vw,.82rem)!important;padding:0 1px!important}body[data-ml-detail] .ml-profile-bar:has(>a:nth-child(4)) .ml-profile-desktop{display:none!important}body[data-ml-detail] .ml-profile-bar:has(>a:nth-child(4)) .ml-profile-mobile{display:inline!important}}
+@media(max-width:350px){body[data-ml-detail] .ml-profile-bar:has(>a:nth-child(4)) .ml-profile-mobile:has(+.ml-profile-compact){display:none!important}body[data-ml-detail] .ml-profile-bar:has(>a:nth-child(4)) .ml-profile-compact{display:inline!important}}
