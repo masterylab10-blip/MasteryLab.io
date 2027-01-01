@@ -157,3 +157,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* MasteryLab full winged wordmark in the existing header; nav dimensions stay unchanged. */
 .navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark {content:url('/media/masterylab-header-wings-optimized.webp');width:148px;height:70px;max-width:46vw;max-height:calc(var(--nav-height) - 12px);object-fit:contain;object-position:center;}
 @media(max-width:767px){.navbar img.logo-wordmark,.home-page .navbar img.logo-wordmark{width:126px;height:60px;}}
+
+/* Phone-only centered wordmark with an independent, accessible menu control. */
+@media(max-width:767px){
+ body[data-ml-brand] .navbar:has(.mobile-menu-btn):not(:has(.nav-links a:only-child)) > .container{display:grid;grid-template-columns:minmax(44px,1fr) auto minmax(44px,1fr);gap:0;align-items:center}
+ body[data-ml-brand] .navbar:has(.mobile-menu-btn):not(:has(.nav-links a:only-child)) .logo{grid-column:2;grid-row:1;justify-self:center}
+ body[data-ml-brand] .navbar:has(.mobile-menu-btn):not(:has(.nav-links a:only-child)) .mobile-menu-btn{grid-column:3;grid-row:1;justify-self:end;width:44px;height:44px;padding:11px 10px;border-color:transparent;background:transparent}
+ body[data-ml-brand] .navbar:has(.mobile-menu-btn):not(:has(.nav-links a:only-child)) .mobile-menu-btn span{width:22px;margin:4px auto}
+}
