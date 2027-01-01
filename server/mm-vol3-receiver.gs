@@ -3,7 +3,7 @@ const MM_SHEET_ID = '1RRQr5cs3DJ0LzrW2w9ZBTU-AyOQAkA3c_39MmbXWSss';
 const MM_TICKETS = {couple:{amount:480,label:'Regular Couple'},follower:{amount:250,label:'Regular Solo — Follower'},leader:{amount:250,label:'Regular Solo — Leader'}};
 const DANCERS_SHEET_ID = '1JbEl2qeZDTqTfnhFonCA3XM1dAdYS3u9AiC5w00s9zc';
 const SHOES_SHEET_ID = '1G-tRM9FeNTfdj6jv2jSB3jVJ56GnCm9JPeKgiwPSBfw';
-function doGet() {return reply({service:'MasteryLab registration receiver',ready:true,version:2});}
+function doGet() {let shoesReady=false;try{const sheet=SpreadsheetApp.openById(SHOES_SHEET_ID).getSheetByName('Website Orders'); shoesReady=!!sheet && sheet.getRange(1,20).getValue()==='Source';}catch(error){}return reply({service:'MasteryLab registration receiver',ready:true,version:3,shoesReady,shoesUnitPrice:129,shoesCurrency:'CHF'});}
 function doPost(e) {
  const lock=LockService.getScriptLock();
  if (!lock.tryLock(20000)) return reply({result:'error',message:'Please try later.'});
@@ -42,15 +42,39 @@ function validPerson(p,prefix) {
 }
 function personSummary(p,prefix) {return ['first_name','last_name','dance_role','role','phone','email','address'].map(k=>k.replace(/_/g,' ')+': '+(p[prefix+k] || '')).join('\n');}
 function saveShoeOrder(p) {
- const ref=String(p.submission_id || ''), qty=Number(p.qty);
- if (!/^[a-zA-Z0-9_-]{12,80}$/.test(ref) || !Number.isInteger(qty) || qty<1 || qty>20 || !['fullName','whatsapp','shoeModel','size','address','city','zipCode','country'].every(k=>String(p[k] || '').trim()) || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(p.email || '')) || !['TWINT 🇨🇭','Bank Transfer (IBAN)'].includes(p.paymentMethod)) return reply({result:'error',message:'Please check order details.'});
+ const ref=String(p.submission_id || ''), qty=Number(p.qty), size=String(p.size || '');
+ const model=String(p.shoeModel || ''), email=String(p.email || '').trim(), pay=String(p.paymentMethod || '');
+ if (!/^[a-zA-Z0-9_-]{12,80}$/.test(ref) || !Number.isInteger(qty) || qty<1 || qty>10 ||
+     !['Pure White','Pink Low','Shadow Black','Stealth Edition'].includes(model) || !/^(38|39|40|41|42|43|44|45)$/.test(size) ||
+     !['TWINT 🇨🇭','Bank Transfer (IBAN)'].includes(pay) ||
+     !['fullName','whatsapp','address','city','zipCode','country'].every(k=>String(p[k] || '').trim().length>0 && String(p[k]).length<=300) ||
+     !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length>254 ||
+     !['Switzerland','Germany','France','Italy','Austria','Liechtenstein','Other'].includes(String(p.country)) ||
+     p.consent!=='yes' || String(p.notes || '').length>1000)
+   return reply({result:'error',message:'Please check order details.'});
  const sheet=SpreadsheetApp.openById(SHOES_SHEET_ID).getSheetByName('Website Orders');
- if (sheet.getLastRow()>1 && sheet.getRange(2,2,sheet.getLastRow()-1,1).createTextFinder(ref).matchEntireCell(true).findNext()) return reply({result:'success',orderId:'PM-'+ref,duplicate:true});
+ if (!sheet || sheet.getRange(1,20).getValue()!=='Source') return reply({result:'error',message:'Order archive unavailable.'});
  const safe=v=> /^[=+\-@]/.test(String(v)) ? "'"+String(v).slice(0,1000) : String(v).slice(0,1000);
- const orderId='PM-'+ref;
- const row=[new Date(),ref,orderId,...['fullName','email','whatsapp','shoeModel','size'].map(k=>safe(p[k])),qty,100,qty*100,safe(p.paymentMethod),...['address','city','zipCode','country','notes'].map(k=>safe(p[k] || '')),'PENDING — not paid','PENDING'];
- sheet.appendRow(row);const rowNumber=sheet.getLastRow();
- try {MailApp.sendEmail({to:'masterylab1.0@gmail.com',subject:'Shoe order — '+orderId,body:'Order: '+orderId+'\n'+Object.keys(p).filter(k=>k!=='_honey').map(k=>k+': '+p[k]).join('\n')+'\nTotal: CHF '+qty*100+'\nPayment status: NOT VERIFIED.',name:'MasteryLab'});sheet.getRange(rowNumber,19).setValue('SENT');} catch(error){sheet.getRange(rowNumber,19).setValue('FAILED — check mail quota');}
- return reply({result:'success',orderId:orderId,submissionId:ref});
+ const orderId='PM-'+ref, total=qty*129;
+ if (sheet.getLastRow()>1) {
+   const found=sheet.getRange(2,2,sheet.getLastRow()-1,1).createTextFinder(ref).matchEntireCell(true).findNext();
+   if (found) {
+     const saved=sheet.getRange(found.getRow(),4,1,14).getDisplayValues()[0];
+     const same=String(saved[0])===String(p.fullName) && String(saved[1])===email &&
+       String(saved[2])===String(p.whatsapp) && String(saved[3])===model && String(saved[4])===size && Number(saved[5])===qty &&
+       String(saved[8])===pay && String(saved[9])===String(p.address) &&
+       String(saved[10])===String(p.city) && String(saved[11])===String(p.zipCode) &&
+       String(saved[12])===String(p.country) && String(saved[13])===String(p.notes || '');
+     if (!same) return reply({result:'error',message:'Order details differ from an existing reference. Contact MasteryLab.'});
+     return reply({result:'success',archive:true,orderId:orderId,submissionId:ref,totalPrice:total,currency:'CHF',duplicate:true});
+   }
+ }
+ const row=[new Date(),ref,orderId,safe(p.fullName),safe(email),safe(p.whatsapp),safe(model),safe(size),qty,129,total,safe(pay),...['address','city','zipCode','country','notes'].map(k=>safe(p[k] || '')),'PENDING — not paid','PENDING','Website'];
+ sheet.appendRow(row); const rowNumber=sheet.getLastRow();
+ try {
+   MailApp.sendEmail({to:'labmastery@outlook.com',subject:'Shoe order — '+orderId,body:'Order ID: '+orderId+'\nCustomer: '+p.fullName+'\nEmail: '+email+'\nPhone: '+p.whatsapp+'\nModel: '+model+'\nSize: '+size+'\nQuantity: '+qty+'\nTotal: CHF '+total+'\nPreferred payment: '+pay+'\nAddress: '+p.address+', '+p.zipCode+' '+p.city+', '+p.country+'\nNotes: '+(p.notes || '')+'\nOrder pending availability confirmation. Payment not verified.',name:'MasteryLab'});
+   sheet.getRange(rowNumber,19).setValue('SENT');
+ } catch(error) {sheet.getRange(rowNumber,19).setValue('FAILED — check mail quota');}
+ return reply({result:'success',archive:true,orderId:orderId,submissionId:ref,totalPrice:total,currency:'CHF'});
 }
 function reply(data) {return ContentService.createTextOutput(JSON.stringify(data)).setMimeType(ContentService.MimeType.JSON);}

@@ -354,12 +354,12 @@
 
                         </div>
 
-                    <!-- Right: Order Form with TWINT Checkout -->
+                    <!-- Right: website order request and WhatsApp fallback -->
                     <div>
-                        <h2 style="font-family: 'Anton', sans-serif; font-size: 2.2rem; color: #fff; margin-top: 0; margin-bottom: 1.5rem; letter-spacing: 1px;">ORDER YOUR SHOES</h2><div id="manual-order-notice" style="background:rgba(255,42,95,.09);border:1px solid rgba(255,42,95,.35);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;"><h3 style="font-family:Anton,sans-serif;color:#fff;margin:0 0 .5rem;">ORDER VIA WHATSAPP</h3><p style="color:#ddd;line-height:1.6;">All models are CHF 129 per pair. Please contact MasteryLab with your chosen model, size and quantity. We will confirm your order and provide payment instructions. Please do not make a payment before receiving confirmation.</p><a class="btn btn-primary" id="manual-whatsapp-link" href="https://wa.me/41778050286?text=Hello%20MasteryLab%2C%20I%20would%20like%20to%20order%20Pana%20Mio%20Pure%20White%20dance%20shoes%20%28CHF%20129%20per%20pair%29." target="_blank" rel="noopener" style="display:inline-flex;margin-top:.8rem;">ORDER VIA WHATSAPP</a><a class="order-back" href="/dance-outfit/">← Back to collection</a></div>
+                        <h2 style="font-family: 'Anton', sans-serif; font-size: 2.2rem; color: #fff; margin-top: 0; margin-bottom: 1.5rem; letter-spacing: 1px;">ORDER YOUR SHOES</h2><p id="website-order-status" role="status" style="color:#ddd;line-height:1.6">Checking website ordering availability…</p><div id="manual-order-notice" style="background:rgba(255,42,95,.09);border:1px solid rgba(255,42,95,.35);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;"><h3 style="font-family:Anton,sans-serif;color:#fff;margin:0 0 .5rem;">ORDER VIA WHATSAPP</h3><p style="color:#ddd;line-height:1.6;">All models are CHF 129 per pair. Please contact MasteryLab with your chosen model, size and quantity. We will confirm your order and provide payment instructions. Please do not make a payment before receiving confirmation.</p><a class="btn btn-primary" id="manual-whatsapp-link" href="https://wa.me/41778050286?text=Hello%20MasteryLab%2C%20I%20would%20like%20to%20order%20Pana%20Mio%20Pure%20White%20dance%20shoes%20%28CHF%20129%20per%20pair%29." target="_blank" rel="noopener" style="display:inline-flex;margin-top:.8rem;">ORDER VIA WHATSAPP</a><a class="order-back" href="/dance-outfit/">← Back to collection</a></div>
                         <form id="orderForm" method="POST" hidden style="display:none;">
                             <input type="hidden" id="selectedShoeModel" value="Pure White">
-                            <input type="hidden" id="selectedPaymentMethod" value="TWINT 🇨🇭">
+                            
 
                             <div class="form-group">
                                 <label class="form-label" for="fullName">Full Name</label>
@@ -382,14 +382,14 @@
                                     <label class="form-label" for="size">Shoe Size (EU)</label>
                                     <select class="form-input" id="size" required="" style="-webkit-appearance: none; appearance: none; cursor: pointer;">
                                         <option disabled="" selected="" value="">Select EU Size</option>
-                                        <option value="38">EU 38 (Low Stock)</option>
+                                        <option value="38">EU 38</option>
                                         <option value="39">EU 39</option>
                                         <option value="40">EU 40</option>
                                         <option value="41">EU 41</option>
                                         <option value="42">EU 42</option>
                                         <option value="43">EU 43</option>
                                         <option value="44">EU 44</option>
-                                        <option value="45">EU 45 (Only 8 left)</option>
+                                        <option value="45">EU 45</option>
                                     </select>
                                 </div>
                                 <div class="form-group">
@@ -398,39 +398,7 @@
                                 </div>
                             </div>
 
-                            <!-- Payment Method Selector (TWINT & Bank Transfer ONLY) -->
-                            <div class="form-group" style="margin-bottom: 1.5rem;">
-                                <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
-                                    <span>Select Payment Method</span>
-                                    <span style="color: #00d26a; font-size: 0.8rem; font-weight: 600;">🔒 Official Swiss Payment</span>
-                                </label>
-
-                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
-                                    <!-- TWINT Option -->
-                                    <div onclick="selectPayment('TWINT 🇨🇭', this)" class="payment-option-card active" style="background: rgba(0, 210, 106, 0.12); border: 2px solid #00d26a; border-radius: 16px; padding: 1.2rem 1rem; cursor: pointer; transition: all 0.25s; text-align: center; position: relative;">
-                                        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.4rem;">
-                                            <img width="140" height="46" src="/media/twint-logo.svg" alt="TWINT" style="height: 26px; width: auto; margin-bottom: 2px;">
-                                            <div style="font-weight: 700; color: #fff; font-size: 1.05rem;">TWINT 🇨🇭</div>
-                                            <span style="background: #00d26a; color: #000; font-size: 0.65rem; font-weight: 800; padding: 2px 8px; border-radius: 12px; text-transform: uppercase;">Instant App Pay</span>
-                                        </div>
-                                    </div>
-
-                                    <!-- Bank Transfer Option -->
-                                    <div onclick="selectPayment('Bank Transfer (IBAN)', this)" class="payment-option-card" style="background: rgba(255,255,255,0.04); border: 1.5px solid rgba(255,255,255,0.15); border-radius: 16px; padding: 1.2rem 1rem; cursor: pointer; transition: all 0.25s; text-align: center;">
-                                        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.4rem;">
-                                            <span style="font-size: 1.6rem;">🏦</span>
-                                            <div style="font-weight: 700; color: #fff; font-size: 1.05rem;">Bank Transfer</div>
-                                            <span style="color: #aaa; font-size: 0.75rem;">Swiss IBAN (Wire)</span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Dynamic Bank Details Box (IBAN ONLY) -->
-                                <div id="bankDetailsBox" style="display: none; background: rgba(255, 42, 95, 0.08); border: 1.5px dashed rgba(255, 42, 95, 0.4); border-radius: 14px; padding: 1.2rem; margin-bottom: 1rem;">
-                                    <div style="font-size: 0.85rem; color: #ff2a5f; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.4rem;">Swiss Bank Account (IBAN):</div>
-                                    <div style="color: #fff; font-size: 1.15rem; font-weight: 800; font-family: monospace; letter-spacing: 1.5px;">CH04 0027 8278 1399 6040 T</div>
-                                </div>
-                            </div>
+                            <div class="form-group"><label class="form-label" for="selectedPaymentMethod">Preferred payment method</label><select class="form-input" id="selectedPaymentMethod" required><option value="TWINT 🇨🇭">TWINT</option><option value="Bank Transfer (IBAN)">Bank transfer</option></select><p style="color:#bbb;font-size:.9rem">Payment instructions will follow after order confirmation.</p></div>
 
                             <div class="form-group">
                                 <label class="form-label" for="address">Shipping Address</label>
@@ -463,11 +431,11 @@
 
                             <div class="form-group" style="margin-bottom: 2rem;">
                                 <label class="form-label" for="notes">Additional Notes (Optional)</label>
-                                <textarea class="form-input" id="notes" placeholder="Any delivery instructions, gate codes, or questions..." rows="2" style="font-family: inherit; resize: vertical; min-height: 50px; padding: 0.8rem;"></textarea>
+                                <textarea class="form-input" id="notes" placeholder="Optional delivery instructions or questions" rows="2" style="font-family: inherit; resize: vertical; min-height: 50px; padding: 0.8rem;"></textarea>
                             </div>
 
-                            <button class="btn btn-primary" id="submitBtn" style="width: 100%; border-radius: 50px; font-family: 'Anton', sans-serif; font-size: 1.35rem; letter-spacing: 1.5px; padding: 1.2rem; background: #ff2a5f; border-color: #ff2a5f; box-shadow: 0 0 25px rgba(255, 42, 95, 0.45); cursor: pointer;" type="submit">
-                                <span id="submitBtnText">COMPLETE ORDER & PAY WITH TWINT (129 CHF)</span>
+                            <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="shoe-honey">Leave blank</label><input id="shoe-honey" tabindex="-1" autocomplete="off"></div><p style="color:#ddd;line-height:1.6"><label><input id="order-consent" type="checkbox" required> I agree to the use of my details to process this order. <a href="/privacy-policy/" style="color:#fff;text-decoration:underline">Privacy policy</a>.</label></p><button class="btn btn-primary" id="submitBtn" style="width: 100%; border-radius: 50px; font-family: 'Anton', sans-serif; font-size: 1.35rem; letter-spacing: 1.5px; padding: 1.2rem; background: #ff2a5f; border-color: #ff2a5f; box-shadow: 0 0 25px rgba(255, 42, 95, 0.45); cursor: pointer;" type="submit">
+                                <span id="submitBtnText">SUBMIT ORDER REQUEST (CHF 129)</span>
                             </button>
 
                         </form>
@@ -483,220 +451,79 @@
         </div>
     </main>
 
-    <!-- Success Modal Overlay with Dynamic TWINT / Bank Transfer Instructions -->
+    <!-- Confirmed archive receipt -->
     <div class="success-overlay" id="successOverlay">
         <div class="success-card" style="max-width: 620px; padding: 3rem 2.5rem;">
             <div class="success-icon">👟🇨🇭</div>
-            <h2 style="font-family: 'Anton', sans-serif; font-size: 2.4rem; color: #fff; margin-top: 0; margin-bottom: 0.5rem; letter-spacing: 1px;">ORDER REGISTERED!</h2>
+            <h2 style="font-family: 'Anton', sans-serif; font-size: 2.4rem; color: #fff; margin-top: 0; margin-bottom: 0.5rem; letter-spacing: 1px;">ORDER REQUEST RECEIVED</h2>
             <p style="color: #ff2a5f; font-weight: 700; font-size: 1.3rem; margin-bottom: 1.5rem;" id="successOrderId">Order ID: PM-123456</p>
 
-            <!-- TWINT Success Content -->
-            <div id="twintSuccessBox" style="background: rgba(0, 210, 106, 0.12); border: 1.5px solid #00d26a; border-radius: 18px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: center;">
-                <div style="font-weight: 800; color: #00d26a; font-size: 1.2rem; margin-bottom: 0.6rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
-                    <img width="140" height="46" src="/media/twint-logo.svg" alt="TWINT" style="height: 24px; width: auto;"> <span>Instant TWINT Payment:</span>
-                </div>
-                <p style="color: #eee; font-size: 0.95rem; margin: 0 0 1.2rem; line-height: 1.5;">
-                    Your order is recorded! Click the button below to send <strong id="successTotalChfTwint" style="color: #fff; font-size: 1.1rem;" class="ml-brand-price">129.00 CHF</strong> directly in your <strong>TWINT app</strong>:
-                </p>
-                <a id="twintDirectPayLink" href="https://go.twint.ch/1/e/tw?tw=acq.GQ4DcpYaS4SHNwL1x4kiZ0rPxdE1493urtldIW4gEM69VxgU6LzF9DpIJUFtzh36" target="_blank" class="btn" style="background: #00d26a; color: #000; font-family: 'Anton'; font-size: 1.2rem; letter-spacing: 1px; padding: 0.9rem 2rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 0 25px rgba(0,210,106,0.5);">
-                    <span>📲 PAY NOW WITH TWINT</span>
-                </a>
-            </div>
-
-            <!-- Bank Transfer Success Content (IBAN ONLY) -->
-            <div id="bankSuccessBox" style="display: none; background: rgba(255, 42, 95, 0.1); border: 1.5px solid #ff2a5f; border-radius: 18px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: left;">
-                <div style="font-weight: 800; color: #ff2a5f; font-size: 1.15rem; margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;">
-                    <span>🏦</span> <span>Swiss Bank Transfer (IBAN):</span>
-                </div>
-                <div style="background: rgba(0,0,0,0.6); border: 1px solid rgba(255,42,95,0.3); padding: 1.2rem; border-radius: 12px; margin-bottom: 0.8rem;">
-                    <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.3rem;">IBAN:</div>
-                    <div style="color: #fff; font-family: monospace; font-size: 1.25rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.8rem;">CH04 0027 8278 1399 6040 T</div>
-                    <div style="color: #aaa; font-size: 0.8rem; text-transform: uppercase;">Amount:</div>
-                    <div style="color: #ff2a5f; font-weight: 800; font-size: 1.2rem;" id="successTotalChfBank" class="ml-brand-price">129.00 CHF</div>
-                </div>
-                <p style="color: #bbb; font-size: 0.85rem; margin: 0;">Please include your Order ID as the reference when making the transfer.</p>
-            </div>
-
-            <p style="color: #aaa; line-height: 1.5; font-size: 0.95rem;">
-                Your order is saved. Our organizers will review it and contact you.
+            <p style="color:#fff;font-size:1.1rem">Order total: <strong id="successTotalChf">CHF 129</strong></p><p style="color: #aaa; line-height: 1.5; font-size: 0.95rem;">
+                Your order request has been saved. We will confirm availability and payment instructions. Please wait for confirmation before paying.
             </p>
             <button class="success-btn" id="successCloseBtn">RETURN TO COLLECTION</button>
         </div>
     </div>
 
     <script>
+        const SHOE_PRICE=129;
+        const shoeReceiver="https://script.google.com/macros/s/AKfycbxqC3P4HnDN4mciabiBoxaUfYOEtRyQZT2RDB1H-4vvrpsNda1QCymGk9FJ2KcT_jY2/exec";
+        let checkoutReady=false;
         function selectModel(modelName, imgSrc, btn) {
-            const mainImage = document.getElementById('mainShoeImg');
-            const thumb = btn.querySelector('img');
-            if (thumb?.getAttribute('srcset')) mainImage.srcset = thumb.getAttribute('srcset');
-            else mainImage.removeAttribute('srcset');
-            mainImage.src = thumb?.getAttribute('src') || imgSrc;
-            const contact = document.getElementById('manual-whatsapp-link');
-            if (contact) contact.href = 'https://wa.me/41778050286?text=' + encodeURIComponent('Hello MasteryLab, I would like to order Pana Mio ' + modelName + ' dance shoes (CHF 129 per pair). Please let me know how to confirm my order.');
-            document.getElementById('shoeModelLabel').textContent = modelName.toUpperCase();
-            document.getElementById('selectedShoeModel').value = modelName;
-            if (document.getElementById('model-unavailable') && document.querySelector('.model-thumb-btn.active') !== btn) document.getElementById('model-unavailable').hidden = true;
-
-            document.querySelectorAll('.model-thumb-btn').forEach(b => {
-                b.classList.toggle('active', b === btn);
-                b.setAttribute('aria-pressed', String(b === btn));
-            });
-        }
-
-        function selectPayment(paymentName, card) {
-            document.getElementById('selectedPaymentMethod').value = paymentName;
-            const bankBox = document.getElementById('bankDetailsBox');
-
-            document.querySelectorAll('.payment-option-card').forEach(c => {
-                c.style.borderColor = 'rgba(255,255,255,0.15)';
-                c.style.background = 'rgba(255,255,255,0.04)';
-            });
-
-            if (paymentName.includes('TWINT')) {
-                card.style.borderColor = '#00d26a';
-                card.style.background = 'rgba(0, 210, 106, 0.12)';
-                if (bankBox) bankBox.style.display = 'none';
-            } else {
-                card.style.borderColor = '#ff2a5f';
-                card.style.background = 'rgba(255, 42, 95, 0.12)';
-                if (bankBox) bankBox.style.display = 'block';
-            }
+            const mainImage=document.getElementById('mainShoeImg'), thumb=btn.querySelector('img');
+            if(thumb?.getAttribute('srcset')) mainImage.srcset=thumb.getAttribute('srcset'); else mainImage.removeAttribute('srcset');
+            mainImage.src=thumb?.getAttribute('src') || imgSrc;
+            document.getElementById('shoeModelLabel').textContent=modelName.toUpperCase();
+            document.getElementById('selectedShoeModel').value=modelName;
+            if(document.querySelector('.model-thumb-btn.active')!==btn) document.getElementById('model-unavailable').hidden=true;
+            document.querySelectorAll('.model-thumb-btn').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});
             updateTotal();
         }
-
-        function updateTotal() {
-            const qty = parseInt(document.getElementById('qty').value || 1, 10);
-            const total = qty * 129;
-            const method = document.getElementById('selectedPaymentMethod').value;
-            const btnText = document.getElementById('submitBtnText');
-            if (btnText) {
-                if (method.includes('TWINT')) {
-                    btnText.textContent = `COMPLETE ORDER & PAY WITH TWINT (${total} CHF)`;
-                } else {
-                    btnText.textContent = `CONFIRM ORDER & VIEW BANK IBAN (${total} CHF)`;
-                }
-            }
+        function updateTotal(){
+            const form=document.getElementById('orderForm'), model=document.getElementById('selectedShoeModel').value;
+            const size=document.getElementById('size').value, raw=Number(document.getElementById('qty').value);
+            const qty=Number.isInteger(raw)&&raw>=1&&raw<=10?raw:1;
+            document.getElementById('submitBtnText').textContent='SUBMIT ORDER REQUEST (CHF '+(qty*SHOE_PRICE)+')';
+            const msg='Hello MasteryLab, I would like to order Pana Mio '+model+' dance shoes (CHF 129 per pair).'+(size?' EU size '+size+'.':'')+' Quantity: '+qty+'. Please let me know availability and how to confirm my order.';
+            document.getElementById('manual-whatsapp-link').href='https://wa.me/41778050286?text='+encodeURIComponent(msg);
+            return form;
         }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const form = document.getElementById('orderForm');
-            const modelKeys = ['white','pink','shadow','stealth'];
-            const requestedModel = new URLSearchParams(window.location.search).get('model');
-            const modelIndex = modelKeys.indexOf(requestedModel);
-            if (requestedModel && modelIndex < 0) document.getElementById('model-unavailable').hidden = false;
-            const modelButtons = document.querySelectorAll('.model-thumb-btn');
-            if (modelButtons[modelIndex < 0 ? 0 : modelIndex]) modelButtons[modelIndex < 0 ? 0 : modelIndex].click();
-            const submitBtn = document.getElementById('submitBtn');
-            const overlay = document.getElementById('successOverlay');
-            const successOrderId = document.getElementById('successOrderId');
-            const successCloseBtn = document.getElementById('successCloseBtn');
-            const successTotalChfTwint = document.getElementById('successTotalChfTwint');
-            const successTotalChfBank = document.getElementById('successTotalChfBank');
-            const twintSuccessBox = document.getElementById('twintSuccessBox');
-            const bankSuccessBox = document.getElementById('bankSuccessBox');
-
-            // GOOGLE SHEET APP SCRIPT WEB APP ENDPOINT
-            const googleSheetUrl = "https://script.google.com/macros/s/AKfycbxqC3P4HnDN4mciabiBoxaUfYOEtRyQZT2RDB1H-4vvrpsNda1QCymGk9FJ2KcT_jY2/exec";
-            // Only enable direct orders when the deployed receiver confirms the new price.
-            let checkoutReady = false;
-            fetch(googleSheetUrl, {method:'GET', credentials:'omit', cache:'no-store'})
-              .then(response => { if (!response.ok) throw new Error('Checkout unavailable'); return response.json(); })
-              .then(result => {
-                if (result.result === 'success' && result.currency === 'CHF' && Number(result.unitPrice) === 129) {
-                  checkoutReady = true;
-                  document.getElementById('manual-order-notice').hidden = true;
-                  document.getElementById('manual-order-notice').style.display = 'none';
-                  form.hidden = false; form.style.removeProperty('display');
-                  updateTotal();
-                }
-              }).catch(() => { /* keep the manual enquiry option available */ });
-
-
-            if (form) {
-                form.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    if (!checkoutReady) return;
-
-                    submitBtn.classList.add('btn-loading');
-                    submitBtn.disabled = true;
-
-                    const qty = parseInt(document.getElementById('qty').value || 1, 10);
-                    const totalChf = qty * 129;
-                    const paymentMethod = document.getElementById('selectedPaymentMethod').value;
-
-                    const orderData = {
-                        service: "shoes",
-                        submission_id: form.dataset.reference ||= crypto.randomUUID(),
-                        shoeModel: document.getElementById('selectedShoeModel').value,
-                        paymentMethod: paymentMethod,
-                        fullName: document.getElementById('fullName').value,
-                        email: document.getElementById('email').value,
-                        whatsapp: document.getElementById('whatsapp').value,
-                        size: document.getElementById('size').value,
-                        qty: qty,
-                        unitPrice: "129 CHF",
-                        totalPrice: totalChf + " CHF",
-                        address: document.getElementById('address').value,
-                        city: document.getElementById('city').value,
-                        zipCode: document.getElementById('zipCode').value,
-                        country: document.getElementById('country').value,
-                        notes: document.getElementById('notes').value
-                    };
-
-
-
-                    SiteForms.submit(googleSheetUrl, {
-                        requireArchive: true,
-                        method: 'POST',
-                        mode: 'cors',
-                        cache: 'no-cache',
-                        headers: {
-                            'Content-Type': 'application/json'
-                        },
-                        body: JSON.stringify(orderData)
-                    })
-                    .then(response => {
-                        successOrderId.textContent = response.orderId ? "Order ID: " + response.orderId : "Order received — reference will follow by email";
-                        if (successTotalChfTwint) successTotalChfTwint.textContent = totalChf.toFixed(2) + " CHF";
-                        if (successTotalChfBank) successTotalChfBank.textContent = totalChf.toFixed(2) + " CHF";
-
-                        if (paymentMethod.includes('TWINT')) {
-                            if (twintSuccessBox) twintSuccessBox.style.display = 'block';
-                            if (bankSuccessBox) bankSuccessBox.style.display = 'none';
-                        } else {
-                            if (twintSuccessBox) twintSuccessBox.style.display = 'none';
-                            if (bankSuccessBox) bankSuccessBox.style.display = 'block';
-                        }
-
-                        overlay.style.display = 'flex';
-                        setTimeout(() => {
-                            overlay.style.opacity = '1';
-                            const card = overlay.querySelector('.success-card');
-                            if(card) card.style.transform = 'translateY(0)';
-                        }, 50);
-
-                        submitBtn.classList.remove('btn-loading');
-                        submitBtn.disabled = false;
-                        form.reset();
-                    })
-                    .catch(error => {
-                        submitBtn.classList.remove('btn-loading');
-                        SiteForms.error(form, submitBtn);
-                    });
-                });
-            }
-
-            if (successCloseBtn) {
-                successCloseBtn.addEventListener('click', () => {
-                    overlay.style.opacity = '0';
-                    const card = overlay.querySelector('.success-card');
-                    if(card) card.style.transform = 'translateY(20px)';
-                    setTimeout(() => {
-                        overlay.style.display = 'none';
-                        window.location.href='/dance-outfit/';
-                    }, 400);
-                });
-            }
+        document.addEventListener('DOMContentLoaded',()=>{
+            const form=document.getElementById('orderForm'), button=document.getElementById('submitBtn'), label=document.getElementById('submitBtnText');
+            const status=document.getElementById('website-order-status'), overlay=document.getElementById('successOverlay');
+            const models=['white','pink','shadow','stealth'], requested=new URLSearchParams(location.search).get('model'), idx=models.indexOf(requested);
+            const buttons=document.querySelectorAll('.model-thumb-btn');
+            if(buttons[idx<0?0:idx]) buttons[idx<0?0:idx].click();
+            if(requested&&idx<0) document.getElementById('model-unavailable').hidden=false;
+            ['size','qty'].forEach(id=>document.getElementById(id).addEventListener('input',updateTotal));
+            let busy=false, reference='', previousSignature='';
+            function showError(message){status.textContent=message;status.setAttribute('role','alert');}
+            fetch(shoeReceiver,{method:'GET',credentials:'omit',cache:'no-store'})
+              .then(response=>{if(!response.ok) throw new Error('Checkout unavailable');return response.json();})
+              .then(r=>{if(r.ready!==true||r.shoesReady!==true||r.shoesCurrency!=='CHF'||r.shoesUnitPrice!==SHOE_PRICE)throw new Error('Order archive unavailable');checkoutReady=true;form.hidden=false;form.style.removeProperty('display');status.textContent='Order directly below. We will confirm availability and payment instructions before you pay.';updateTotal();})
+              .catch(()=>{status.textContent='Website ordering is temporarily unavailable. Please use WhatsApp instead.';});
+            form.addEventListener('submit',async e=>{
+                e.preventDefault();if(!checkoutReady||busy||!form.reportValidity())return;
+                const qty=Number(document.getElementById('qty').value);
+                if(!Number.isInteger(qty)||qty<1||qty>10)return;
+                const value=id=>document.getElementById(id).value;
+                const data={service:'shoes',shoeModel:value('selectedShoeModel'),paymentMethod:value('selectedPaymentMethod'),fullName:value('fullName').trim(),email:value('email').trim(),whatsapp:value('whatsapp').trim(),size:value('size'),qty,address:value('address').trim(),city:value('city').trim(),zipCode:value('zipCode').trim(),country:value('country'),notes:value('notes'),consent:document.getElementById('order-consent').checked?'yes':'no',_honey:value('shoe-honey')};
+                const signature=JSON.stringify(data);
+                if(reference&&signature!==previousSignature){showError('The details were changed after an unconfirmed attempt. Please contact MasteryLab before submitting again, to avoid a duplicate order.');return;}
+                reference ||= crypto.randomUUID();previousSignature=signature;
+                data.submission_id=reference;
+                busy=true;button.disabled=true;label.textContent='SENDING…';
+                try{
+                    const receipt=await SiteForms.submit(shoeReceiver,{body:new URLSearchParams(Object.entries(data)),requireArchive:true});
+                    if(receipt.result!=='success'||receipt.archive!==true||receipt.submissionId!==reference||receipt.orderId!=='PM-'+reference||receipt.totalPrice!==qty*SHOE_PRICE||receipt.currency!=='CHF') throw new Error('Unexpected receipt');
+                    document.getElementById('successOrderId').textContent='Order ID: '+receipt.orderId;
+                    document.getElementById('successTotalChf').textContent='CHF '+receipt.totalPrice;
+                    overlay.style.display='flex';overlay.style.opacity='1';const card=overlay.querySelector('.success-card');if(card)card.style.transform='translateY(0)';
+                    reference='';previousSignature='';form.reset();form.hidden=true;form.style.display='none';checkoutReady=false;status.textContent='Your order request has been received. Please wait for MasteryLab to confirm it.';
+                }catch(error){showError('We could not confirm your order. Your details are still here. Retry with the same details, or contact MasteryLab before retrying to avoid duplicates.');}
+                finally{busy=false;button.disabled=false;updateTotal();}
+            });
+            document.getElementById('successCloseBtn').addEventListener('click',()=>location.assign('/dance-outfit/'));
         });
     </script>
 <aside class="ml-pass-promo" aria-label="Yearly Abos now available"><div><strong>Yearly Abos are now available</strong><p>Train more, save more with our Multi-Lab Passes.</p></div><a class="ml-button" href="/passes/#pass-options">Explore passes ↗</a></aside>
