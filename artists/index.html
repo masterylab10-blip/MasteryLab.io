@@ -181,8 +181,11 @@
 .ml-profile-links .ml-artist-social:hover,.ml-profile-links .ml-artist-social:focus-visible{color:var(--ml-brand-red,#ff4054)}
 .teacher-artist .ml-profile-links .ml-artist-social:hover,.teacher-artist .ml-profile-links .ml-artist-social:focus-visible{color:#c4adf5}
 @media(max-width:767px){.ml-profile-links{gap:.5rem .85rem}.ml-profile-links .ml-artist-social{font-size:.94rem}}
-html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px)!important}
-.artists-page .image-collage[id^="artist-"]{scroll-margin-top:0!important}
+html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px)!important;scroll-behavior:auto!important}
+.artists-page .image-collage[id^="artist-"]{scroll-margin-top:0!important;--portrait-max:580px}
+.artists-page .image-collage[id^="artist-"] img{width:min(100%,calc(var(--portrait-max) * var(--portrait-ratio)))!important;height:auto!important;aspect-ratio:var(--portrait-ratio);max-height:var(--portrait-max)!important;object-fit:contain}
+@media(max-width:900px){.artists-page .image-collage[id^="artist-"]{--portrait-max:490px}}
+@media(max-width:480px){.artists-page .image-collage[id^="artist-"]{--portrait-max:440px}}
 </style>
 </head>
 
@@ -238,7 +241,7 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
                     <div class="image-collage" id="artist-ale-xidan">
-                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/ale-xidan.webp" alt="Ale &amp; Xidan" />
+                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/ale-xidan.webp" alt="Ale &amp; Xidan" style="--portrait-ratio:0.800000" />
                     </div>
                     <div>
                         
@@ -261,7 +264,7 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
                     <div class="image-collage" id="artist-aitor-sara">
-                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/aitor-sara.webp" alt="Aitor &amp; Sara" />
+                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/aitor-sara.webp" alt="Aitor &amp; Sara" style="--portrait-ratio:0.800000" />
                     </div>
                     <div>
                         
@@ -284,7 +287,7 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
                     <div class="image-collage" id="artist-xidan">
-                        <img decoding="async" loading="lazy" width="865" height="1300" src="/media/artists-2027/xidan.webp" alt="Xidan" />
+                        <img decoding="async" loading="lazy" width="865" height="1300" src="/media/artists-2027/xidan.webp" alt="Xidan" style="--portrait-ratio:0.665385" />
                     </div>
                     <div>
                         
@@ -304,14 +307,14 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
 
             
 <!-- Christina &amp; Rebeca -->
-            <div class="artist-section-wrapper teacher-artist"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-christina-rebeca"><img decoding="async" loading="lazy" width="868" height="1300" src="/media/artists-2027/christina-rebeca.webp" alt="Christina &amp; Rebeca" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">CHRISTINA &amp; REBECA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/christinayrebeca/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="https://beacons.ai/christina_lagatita" target="_blank" rel="noopener noreferrer">Christina ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">International Bachata educators, Christina &amp; Rebeca bring complementary approaches to teaching methodology, role switching and body movement.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work combines pedagogy, biomechanics, movement analysis and progressive teaching.</p></div></div></div>
+            <div class="artist-section-wrapper teacher-artist"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-christina-rebeca"><img decoding="async" loading="lazy" width="868" height="1300" src="/media/artists-2027/christina-rebeca.webp" alt="Christina &amp; Rebeca" style="--portrait-ratio:0.667692" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">CHRISTINA &amp; REBECA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/christinayrebeca/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="ml-artist-social" href="https://beacons.ai/christina_lagatita" target="_blank" rel="noopener noreferrer">Christina ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">International Bachata educators, Christina &amp; Rebeca bring complementary approaches to teaching methodology, role switching and body movement.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work combines pedagogy, biomechanics, movement analysis and progressive teaching.</p></div></div></div>
 
             
 <!-- Michael & Mayra -->
             <div class="artist-section-wrapper">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
                     <div class="image-collage" id="artist-michael-mayra">
-                        <img decoding="async" fetchpriority="high" width="1000" height="1250" src="/media/artists-2027/michael-mayra.webp" alt="Michael &amp; Mayra" />
+                        <img decoding="async" fetchpriority="high" width="1000" height="1250" src="/media/artists-2027/michael-mayra.webp" alt="Michael &amp; Mayra" style="--portrait-ratio:0.800000" />
                     </div>
                     <div>
                         
@@ -335,7 +338,7 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
             <div class="artist-section-wrapper teacher-artist">
                 <div class="grid-2" style="align-items: center; gap: 4rem;">
                     <div class="image-collage" id="artist-angela-mariano">
-                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-mariano.webp" alt="Angela Mariano" />
+                        <img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-mariano.webp" alt="Angela Mariano" style="--portrait-ratio:0.800000" />
                     </div>
                     <div>
                         
@@ -355,18 +358,18 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
 
             
 <!-- Gloria &amp; Micka -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-gloria-micka"><img decoding="async" loading="lazy" width="1000" height="1124" src="/media/artists-2027/gloria-micka.webp" alt="Gloria &amp; Micka" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">GLORIA &amp; MICKA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/gloriaymicka/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Gloria is known for her refined Sensual Bachata movement and styling, while Micka brings distinctive Bachata Fusion, footwork and men's styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Gloria's style emphasizes sensuality and flow, while Micka's approach draws on musicality, expression and Fusion styling.</p></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-gloria-micka"><img decoding="async" loading="lazy" width="1000" height="1124" src="/media/artists-2027/gloria-micka.webp" alt="Gloria &amp; Micka" style="--portrait-ratio:0.889680" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">GLORIA &amp; MICKA</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/gloriaymicka/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Gloria is known for her refined Sensual Bachata movement and styling, while Micka brings distinctive Bachata Fusion, footwork and men's styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Gloria's style emphasizes sensuality and flow, while Micka's approach draws on musicality, expression and Fusion styling.</p></div></div></div>
 
 <!-- Angela Mariano &amp; Ramon -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-angela-ramon"><img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-ramon.webp" alt="Angela Mariano &amp; Ramon (composite portrait)" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">ANGELA MARIANO &amp; RAMON</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/_angela_mariano_/" target="_blank" rel="noopener noreferrer">Angela Mariano ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Angela Mariano and Ramon specialize in Dominican Bachata technique, rhythmic expression, cultural understanding and styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work focuses on Dominican roots, footwork, styling and partnerwork.</p></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-angela-ramon"><img decoding="async" loading="lazy" width="1000" height="1250" src="/media/artists-2027/angela-ramon.webp" alt="Angela Mariano &amp; Ramon (composite portrait)" style="--portrait-ratio:0.800000" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">ANGELA MARIANO &amp; RAMON</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/_angela_mariano_/" target="_blank" rel="noopener noreferrer">Angela Mariano ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Angela Mariano and Ramon specialize in Dominican Bachata technique, rhythmic expression, cultural understanding and styling.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their work focuses on Dominican roots, footwork, styling and partnerwork.</p></div></div></div>
 
             
 <!-- Mika &amp; Dori -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-mika-dori"><img decoding="async" loading="lazy" width="866" height="1300" src="/media/artists-2027/mika-dori.webp" alt="Mika &amp; Dori" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">MIKA &amp; DORI</h2><p class="artist-specialty">Live Musicians</p><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Mika &amp; Dori are live musicians who combine musical performance and education.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their live musical exploration connects rhythm, musical interpretation and dance, deepening the educational experience through the relationship between music and movement.</p></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-mika-dori"><img decoding="async" loading="lazy" width="866" height="1300" src="/media/artists-2027/mika-dori.webp" alt="Mika &amp; Dori" style="--portrait-ratio:0.666154" /></div><div ><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">MIKA &amp; DORI</h2><p class="artist-specialty">Live Musicians</p><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Mika &amp; Dori are live musicians who combine musical performance and education.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">Their live musical exploration connects rhythm, musical interpretation and dance, deepening the educational experience through the relationship between music and movement.</p></div></div></div>
 
             
 <!-- Samy El Magico -->
-            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-samy-el-magico"><img decoding="async" loading="lazy" width="867" height="1300" src="/media/artists-2027/samy-el-magico.webp" alt="Samy El Magico" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">SAMY EL MAGICO</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/samyelmagico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Samy El Magico is an artist whose work connects Dominican culture, rhythm and musical expression.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">His approach focuses on footwork, rhythmic interpretation and musical expression through movement.</p></div></div></div>
+            <div class="artist-section-wrapper"><div class="grid-2" style="align-items:center;gap:4rem;"><div class="image-collage" id="artist-samy-el-magico"><img decoding="async" loading="lazy" width="867" height="1300" src="/media/artists-2027/samy-el-magico.webp" alt="Samy El Magico" style="--portrait-ratio:0.666923" /></div><div><h2 class="glow-white-premium ml-brand-artist-name" style="font-family:Anton;font-size:3rem;margin-bottom:.5rem;line-height:1;">SAMY EL MAGICO</h2><div class="ml-profile-links"><a class="ml-artist-social" href="https://www.instagram.com/samyelmagico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p style="font-size:1.1rem;line-height:1.8;color:#ccc;margin-bottom:1.5rem;">Samy El Magico is an artist whose work connects Dominican culture, rhythm and musical expression.</p><p style="font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2rem;border-left:2px solid #D6001C;padding-left:1.2rem;">His approach focuses on footwork, rhythmic interpretation and musical expression through movement.</p></div></div></div>
 
         </div>
     </section>
@@ -407,5 +410,9 @@ html:has(body.artists-page){scroll-padding-top:calc(var(--nav-height,85px) + 8px
 </div>
 </footer>
     <script src="/script.js?v=fix1"></script>
+<script>
+// Keep deep-linked portraits aligned after fonts and images settle, without interrupting manual scrolling.
+(()=>{let observer,timer,cancelled=false;const stop=()=>{cancelled=true;observer?.disconnect();clearTimeout(timer)};const align=()=>{if(cancelled||!location.hash.startsWith('#artist-'))return;const t=document.getElementById(location.hash.slice(1));if(t?.classList.contains('image-collage'))t.scrollIntoView({block:'start',behavior:'instant'})};const start=()=>{observer?.disconnect();clearTimeout(timer);cancelled=false;if(!location.hash.startsWith('#artist-'))return;requestAnimationFrame(align);if(window.ResizeObserver){observer=new ResizeObserver(()=>requestAnimationFrame(align));document.querySelectorAll('.artist-section-wrapper').forEach(card=>observer.observe(card))}document.fonts?.ready.then(()=>requestAnimationFrame(align));timer=setTimeout(()=>{observer?.disconnect()},4000)};window.addEventListener('load',align,{once:true});window.addEventListener('hashchange',start);['wheel','touchstart','pointerdown','keydown'].forEach(e=>window.addEventListener(e,stop,{passive:true}));start()})();
+</script>
 </body>
 </html>
