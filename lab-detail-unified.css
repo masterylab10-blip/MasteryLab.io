@@ -685,3 +685,15 @@ body[data-ml-detail] :is(#pricing,#tickets,#registration) .ml-ticket-policy{text
 
 /* Single booking action: full-row center on desktop and mobile. */
 body[data-ml-detail] .ml-lab-hero .ml-lab-actions > a:only-child{grid-column:1 / -1;justify-self:center;margin-inline:auto;width:min(100%,220px);min-width:0}
+
+/* Keep the lab heading immediately below the navigation, without empty hero space. */
+body[data-ml-detail] .ml-lab-hero{min-height:0!important;align-items:flex-start!important;padding-top:calc(var(--nav-height,85px) + 12px)!important}
+body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{min-height:0!important;padding-top:12px!important}
+@media(max-width:767px){
+ body[data-ml-detail] .ml-lab-hero{padding-top:calc(var(--nav-height,72px) + 8px)!important}
+ body[data-ml-detail] .ml-lab-hero.ml-after-sticky-nav{padding-top:8px!important}
+ body[data-ml-detail] .navbar .container,body[data-ml-detail="dominican-teacher"]>header .top{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0!important}
+ body[data-ml-detail] .navbar .logo,body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark{grid-column:2;grid-row:1;justify-self:center}
+ body[data-ml-detail] .navbar .nav-links,body[data-ml-detail="dominican-teacher"] .topnav{grid-column:3;grid-row:1;justify-self:end;justify-content:flex-end;min-width:0}
+ body[data-ml-detail] .navbar .nav-links > a,body[data-ml-detail="dominican-teacher"] .topnav > a{font-size:.68rem!important;white-space:nowrap;padding-inline:6px!important;min-height:44px}
+}
