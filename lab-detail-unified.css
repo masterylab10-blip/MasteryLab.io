@@ -737,3 +737,6 @@ body[data-ml-detail] a.ml-standard-fact.ml-date-link:is(:hover,:focus-visible){b
 body[data-ml-detail] a.ml-standard-fact.ml-date-link:focus-visible{outline:2px solid var(--ml-brand-accent);outline-offset:2px}
 body[data-ml-detail] .ml-date-link .ml-date-action{color:var(--ml-brand-accent);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:767px){body[data-ml-detail="dominican-teacher"] #dominican-dates>.container{width:100%!important;padding-inline:20px!important;box-sizing:border-box!important}}
+
+/* Match the 380px shared container breakpoint on Dominican Teacher Education. */
+@media(max-width:380px){body[data-ml-detail="dominican-teacher"] #dominican-dates>.container{padding-inline:16px!important}}
