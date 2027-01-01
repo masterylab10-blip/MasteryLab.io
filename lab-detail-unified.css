@@ -682,3 +682,6 @@ body[data-ml-detail] :is(#pricing,#tickets,#registration) .ml-ticket-policy{text
  body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark{width:126px!important;}
  body[data-ml-detail="dominican-teacher"] .ml-compact-wordmark .ml-compact-wings{width:126px!important;height:60px!important;}
 }
+
+/* Single booking action: full-row center on desktop and mobile. */
+body[data-ml-detail] .ml-lab-hero .ml-lab-actions > a:only-child{grid-column:1 / -1;justify-self:center;margin-inline:auto;width:min(100%,220px);min-width:0}
